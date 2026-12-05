@@ -1,0 +1,52 @@
+{
+ "id": "kavalan",
+ "language": "Kavalan (kava1241)",
+ "source": "C. Collingwood, 'Visit to the Kibalan Village of Sano Bay, North-East Coast of Formosa. Including a Vocabulary of the Dialect', Trans. Ethnological Society of London n.s. 6 (1868), 135-143, 362-363",
+ "verdict": "mentioned",
+ "check1": {
+  "works_checked": [
+   "P. J.-k. Li, C. Joby & E. Zeitoun, 'Word Lists and Dictionaries of Formosan Languages', ch. 5 of the Brill Handbook of Formosan Languages (author PDF from Academia Sinica, read and text-searched)",
+   "Zeitoun & De Busser, 'Historiography of the Formosan Languages since 1990', ch. 4 of the same handbook (text-searched)",
+   "P. J.-k. Li, 'Tsuchida's Materials on Formosan Languages' (2023) (text-searched)",
+   "Terrien de Lacouperie, 'Formosa Notes on MSS., Races and Languages' (1887), in the archive.org reprint volume (text-searched)",
+   "Collingwood, Rambles of a Naturalist on the Shores and Waters of the China Sea (1868), archive.org full text",
+   "Fix & Shufelt / Reed College Formosa bibliography: page returned 403; entry seen only in search snippets",
+   "Li & Tsuchida, Kavalan Dictionary (2006), introduction: not seen"
+  ],
+  "finding": "The handbook chapter on Formosan word lists names only two noteworthy Western lists of the late Qing period, Bullock (1874) and Taintor (1874, Kabaran/Kavalan and Atayal), and cites Li & Tsuchida 2006 p. 1 for Taintor's usefulness; Collingwood does not appear in its text or bibliography, nor in the historiography chapter or Li's account of Tsuchida's materials. Terrien de Lacouperie 1887 mentions the Kabaran vocabulary (Taintor's) but not Collingwood. The same vocabulary is reprinted as the Appendix of Collingwood's book Rambles of a Naturalist (1868, p. 434 ff., 'Vocabulary of words used by the natives of Sau-o Bay'), with a Keelung Chinese list added. The Reed College Formosa bibliography lists the article with its vocabulary (search snippet only), as a historical source."
+ },
+ "check2": [
+  {
+   "form": "ma-roo-nah-nee",
+   "query": "\"ma-roo-nah-nee\" (alone and with pa-na-ni-yan, bun-ga-rôu, ma-too-mal + Kibalan Formosa)",
+   "result": "no hits"
+  },
+  {
+   "form": "pa-na-ni-yan",
+   "query": "as above",
+   "result": "no hits"
+  },
+  {
+   "form": "vai-va-lam / ta-roo-ang",
+   "query": "\"vai-va-lam\" OR \"ta-roo-ang\" Formosa Collingwood",
+   "result": "no hits other than scans of Collingwood's own book"
+  },
+  {
+   "form": "ma-too-mal",
+   "query": "as above",
+   "result": "no hits"
+  }
+ ],
+ "check3": "Searches for Collingwood 1868 with Kavalan/Kibalan/Kabalan and 'word list' or 'vocabulary' found the article only in historical bibliographies of nineteenth-century Formosa (Reed College list; a 2006 blog copy of it). No linguistic work citing it for Kavalan data was found.",
+ "earliest_other_record": "E. C. Taintor's Kabaran (Kavalan) vocabulary, in 'The Aborigines of Northern Formosa', published 1874 (per the handbook chapter). Collingwood's list was collected 13 June 1866 and printed 1868, so it is earlier.",
+ "who_to_ask": "Paul Jen-kuei Li (Academia Sinica), co-author of the Kavalan Dictionary; Douglas Fix (Reed College) for the bibliography side.",
+ "urls": [
+  "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/15dd18ae715c173d7511dd1d47e77f90.pdf",
+  "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/9cd6eab8e542a39593a3f5f7b47e3c94.pdf",
+  "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/3b9b04d8d7129cf4ba9ce7e98787ad13.pdf",
+  "https://formosa.aa-ken.jp/wp-content/uploads/2023/03/TsuMat.pdf",
+  "https://archive.org/download/cu31924024005807/cu31924024005807_djvu.txt",
+  "https://archive.org/download/cu31924023552510/cu31924023552510_djvu.txt"
+ ],
+ "summary": "The article is listed in historical bibliographies of Formosa and the list is reprinted in Collingwood's own 1868 book, but the standard survey of Formosan word lists starts Western records of Kavalan with Taintor 1874 and does not mention it. The Kavalan Dictionary's introduction could not be checked, so use by Li and Tsuchida is not ruled out."
+}

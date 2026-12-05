@@ -1,0 +1,47 @@
+{
+ "id": "timor",
+ "language": "Uab Meto (uabm1237)",
+ "source": "W. van Hogendorp, 'Vervolg der Beschryving van het Eiland Timor', Verhandelingen van het Bataviaasch Genootschap 2 (1780)",
+ "verdict": "mentioned",
+ "check1": {
+  "works_checked": [
+   "K. Sherlock, A Bibliography of Timor (ANU, 1980), full text searched",
+   "O. Edwards, Rote-Meto Comparative Dictionary (ANU Press 2021), references list",
+   "E. F. Kleian, 'Lijst van woorden in het Maleisch, Hollandsch, Rottineesch en Timoreesch', TBG 37 (1894): whole volume text-searched",
+   "Edwards, Metathesis and Unmetathesis in Amarasi (2020) and Hägerdal, Lords of the Land, Lords of the Sea (2012): downloads failed, not seen",
+   "Middelkoop 1950 and Jonker 1906: not seen"
+  ],
+  "finding": "Sherlock lists Hogendorp's Beschrijving (VBG 1:192-214, 1779; 2:405-434, 1780; reprinted 1825-26; French version in Malte-Brun's Annales des Voyages 6, 1810; extracts in De Nederlandsche Hermes 1829) and calls it symbolically significant, but the entry sits outside his Linguistics section and says nothing of a word list. The Rote-Meto Comparative Dictionary's references contain no Hogendorp and nothing on Meto earlier than Jonker 1906. TBG vol. 37, which contains Kleian's 1894 Timorese list, has no occurrence of 'Hogendorp'. A bookseller's contents note for VBG vol. 2 (search snippet) describes the piece as 'met Timoreesche woorden'."
+ },
+ "check2": [
+  {
+   "form": "Oussi nenou",
+   "query": "\"Oussi nenou\" Timor",
+   "result": "no hits"
+  },
+  {
+   "form": "Liakalyko",
+   "query": "\"Liakalyko\" OR \"Kasse mouty\" OR \"Auk bekenou\" OR \"Nay Suffa\" Timor",
+   "result": "no hits"
+  },
+  {
+   "form": "Sisi maka toua",
+   "query": "\"Sisi maka toua\" OR \"Atony mnassi\" OR \"Pnauw kalyko\"",
+   "result": "no hits"
+  },
+  {
+   "form": "Kasse mouty / Auk bekenou",
+   "query": "as above",
+   "result": "no hits"
+  }
+ ],
+ "check3": "Hogendorp's description is cited by historians and anthropologists of Timor (Sherlock; Fox cites Hogendorp 1780: 430 on the Bajau; the crocodile story). Dutch and English searches pairing Hogendorp with woordenlijst, Timoreesch, Dawan, Meto, Kleian, Jonker, Middelkoop, Marsden, Crawfurd or Müller found no work that cites or reuses the word list. The 1810 French translation in Malte-Brun was not examined; it may carry the list.",
+ "earliest_other_record": "Not established from works opened: the earliest Meto sources seen were Kleian 1894 and Jonker 1906. From memory, unverified: Salomon Müller's Timorese word list in the Land- en Volkenkunde volumes (1839-44) and material from the Freycinet expedition (collected 1818). Either would be decades later than 1780.",
+ "who_to_ask": "Owen Edwards (Leiden; Rote-Meto Comparative Dictionary) or Hein Steinhauer; Hans Hägerdal for VOC-period sources.",
+ "urls": [
+  "https://openresearch-repository.anu.edu.au/bitstream/1885/133346/1/RSPAS_A_Bibliography_of_Timor.pdf",
+  "https://press-files.anu.edu.au/downloads/press/n8704/pdf/references.pdf",
+  "https://kitlv-docs.library.leiden.edu/open/Metamorfoze/TBG/MMKITLV01_PDF_TS2332_1894_37.pdf"
+ ],
+ "summary": "Hogendorp's description of Timor is a well-known historical source, but no linguistic work on Meto that could be checked lists or uses its word list, and its spellings appear nowhere else online. Key Dutch works (Middelkoop, Jonker) and Edwards 2020 were not seen, so this is 'mentioned', not a firm 'unknown to linguists'."
+}

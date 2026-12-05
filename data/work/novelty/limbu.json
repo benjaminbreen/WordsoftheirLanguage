@@ -1,0 +1,29 @@
+{
+ "id": "limbu",
+ "language": "Limbu (limb1266)",
+ "source": "A. Campbell, 'On the Tribes around Darjeeling', Trans. Ethnological Society of London 7 (1869), 157-159",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "A. Campbell, 'Note on the Limboos, and other Hill-Tribes hitherto undescribed', JASB 9(1) (1840), 595-615: full text (archive.org biostor-280324) compared with the 1869 transcription",
+   "G. A. Grierson, Linguistic Survey of India vol. III part I (1909), Limbu 'Authorities' list, read in archive.org text",
+   "Glottolog reference entry for Campbell 1840 (search result)"
+  ],
+  "finding": "The 1869 vocabulary is a reprint of the 'Limboo Vocabulary' in Campbell's 1840 JASB paper: same English headwords in the same order, same spellings. 298 of the 316 forms in our transcription occur letter-for-letter (ignoring diacritics) in the 1840 text; the other 18 differ by a letter or two (e.g. 1869 'magsgen' vs 1840 'magyeu', 'pootang' vs 'potang', 'tohsong' vs 'toksong'), i.e. misprints or OCR. The 1840 paper is the first item in Grierson's Limbu authorities and is indexed in Glottolog as a Limbu vocabulary. Grierson also notes Dalton 1872 'contains a Limbu vocabulary compiled from Campbell and Hodgson'. Grierson does not list the 1869 paper itself."
+ },
+ "check2": [
+  {
+   "form": "menzegāba / shingophreu / netuádry / nedengbá / lakshokpa",
+   "query": "\"menzegāba\" OR \"shingophreu\" OR \"netuádry\" OR \"nedengbá\" OR \"lakshokpa\" Limbu",
+   "result": "no web hits, but shingophreu, nétuádry, nedengbá and lakshokpa all stand in the 1840 JASB text"
+  }
+ ],
+ "check3": "The 1869 paper is cited for ethnography (e.g. a North Bengal University paper on Darjeeling Limbus; Wikipedia's Campbell bibliography gives the vocabulary section as 'On the Limboos of Nipal and Sikim, with Vocabulary', J. Ethnological Society 1869). The linguistic literature cites the 1840 printing.",
+ "earliest_other_record": "The same list in JASB 1840 is the earliest printing. Next: Hodgson, 'On the Aborigines of the Sub-Himalayas', JASB 16 (1847) (per Grierson). Kirkpatrick's 1811 Nepal account has a 'Limbooa' list, from memory, not checked.",
+ "who_to_ask": "",
+ "urls": [
+  "https://archive.org/download/biostor-280324/biostor-280324_djvu.txt",
+  "https://archive.org/download/in.ernet.dli.2015.76299/2015.76299.Linguistic-Survey-Of-India-Vol-Iii--Part-I_djvu.txt"
+ ],
+ "summary": "The 1869 list is Campbell's own 1840 JASB Limbu vocabulary reprinted word for word, and the 1840 paper heads Grierson's list of Limbu authorities and is in Glottolog. It adds no new data and should be attributed to 1840 (collected by then, not 'before 1869')."
+}

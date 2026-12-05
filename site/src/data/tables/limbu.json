@@ -34,7 +34,7 @@
  "provenance": {
   "collector": "A. Campbell",
   "place": "Darjeeling",
-  "heard": "before 1869"
+  "heard": "by 1840"
  },
  "scan": {
   "ia": "jstor-3014347",
@@ -44,7 +44,7 @@
   "rights": "Public domain scan; image via Internet Archive"
  },
  "transcription": "Transcribed from the scan; spellings kept as printed",
- "about": "An English–Limbu vocabulary of about two hundred words with numerals, printed by A. Campbell to close his account of the Limboos among the tribes around Darjeeling.",
+ "about": "A reprint, with small differences in spelling, of the ‘Limboo Vocabulary’ Campbell printed in the Journal of the Asiatic Society of Bengal in 1840.",
  "pages": [
   {
    "leaf": 14,
@@ -184,7 +184,7 @@
    "gloss": "ask",
    "section": "Limboo Vocabulary. Two Hundred Words.",
    "concepts": [
-    "ASK (REQUEST)"
+    "ASK (INQUIRE)"
    ],
    "box": {
     "page": 0,
@@ -2916,7 +2916,7 @@
    "gloss": "needle",
    "section": "Limboo Vocabulary. Two Hundred Words.",
    "concepts": [
-    "NEEDLE (FOR SEWING)"
+    "NEEDLE (CLASSIFIER)"
    ],
    "box": {
     "page": 1,

@@ -1,0 +1,43 @@
+{
+ "id": "meriam",
+ "language": "Meriam Mir (meri1244)",
+ "source": "'Some Account of the Natives of Murray's Island in Torres' Straits. From the Journal of a Naval Officer', United Service Journal 1834 part II, pp. 194-202",
+ "verdict": "not_found",
+ "check1": {
+  "works_checked": [
+   "S. H. Ray, Reports of the Cambridge Anthropological Expedition to Torres Straits, vol. III Linguistics (1907), Introduction pp. 1-3 (history of records of the Eastern language), read in the archive.org full text; whole volume text-searched for 'United Service' and 'Naval Officer'",
+   "Glottolog reference pages for Wilson 1835 and Ray 1907 (seen as search results only)",
+   "Ray & Haddon, A Study of the Languages of Torres Straits (1893-97): not seen"
+  ],
+  "finding": "Ray's survey of early Miriam records lists Flinders (1802 words), T. B. Wilson (1822 vocabulary lost in 1829; a few words from memory printed 1835), Brockett 1836, Wemyss 1837, King 1837 (Lewis/Ireland vocabulary), Jukes 1847, Macgillivray 1852 and later missionaries. It does not mention the 1834 United Service Journal article; the strings 'United Service' and 'Naval Officer' do not occur anywhere in the volume's OCR text. By Ray's account the 1834 list (68 words, heard 1833) would be the earliest printed Miriam vocabulary of any size, earlier than Wilson's remembered words (1835) and King's (1837)."
+ },
+ "check2": [
+  {
+   "form": "Demorupick",
+   "query": "\"Demorupick\" (alone, and with Klimsick/Ippeouka + Murray Island)",
+   "result": "no hits"
+  },
+  {
+   "form": "Klimsick",
+   "query": "\"Klimsick\" OR \"Peraperé\" OR \"Isimere\" Murray Island vocabulary 1834",
+   "result": "no hits"
+  },
+  {
+   "form": "Ippeouka",
+   "query": "\"Demorupick\" OR \"Klimsick\" OR \"Ippeouka\" Murray Island",
+   "result": "no hits"
+  },
+  {
+   "form": "Peraperé / Isimere",
+   "query": "as above",
+   "result": "no hits"
+  }
+ ],
+ "check3": "Searching the article title with 'United Service Journal' 1834 returned no linguistic or anthropological citation. One search result (South Australian passenger-records site, passengers.history.sa.gov.au/node/895627; the page would not load, so this rests on the search snippet) attaches to the ship Mangles, sailed from Sydney 3 June 1833, an 'account of visit and description of island by Surgeon Rutherford in United Services Journal, Part 2, 1834, page 194'. That matches the article's page and the 4 June 1833 departure and is a lead on the author's identity, not verified. Searches combining Mangles/Rutherford/United Service Journal with Haddon, Shnukal or Mullins found nothing.",
+ "earliest_other_record": "Flinders's isolated words (1792/1802, printed 1814); T. B. Wilson's handful of words remembered from an 1822 vocabulary (printed 1835); first substantial list otherwise known to Ray is King 1837 (John Ireland's vocabulary, 532 items).",
+ "who_to_ask": "Nick Piper (author of the 2013 Meriam Mir sketch grammar) or AIATSIS library (Torres Strait language bibliography); Anna Shnukal for Torres Strait historical sources.",
+ "urls": [
+  "https://archive.org/download/reports190703cambuoft/reports190703cambuoft_djvu.txt"
+ ],
+ "summary": "Ray's 1907 history of Miriam records, the standard source list, omits the 1834 article, and none of its distinctive spellings turn up anywhere else. If the 1833 date holds, it predates every vocabulary Ray knew apart from stray words in Flinders."
+}
