@@ -1,0 +1,38 @@
+{
+ "id": "knox",
+ "language": "Sinhala (Kandyan colloquial)",
+ "source": "Robert Knox, An Historical Relation of the Island Ceylon, London 1681; words heard 1660-79",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "D. W. Ferguson, 'Robert Knox's Sinhalese Vocabulary', Journal of the Ceylon Branch of the Royal Asiatic Society 14, no. 47 (1896), pp. 155-200: introduction read in the Internet Archive full text (journalofceylonb14roya); author and pages confirmed on BioStor.",
+   "Richard Boyle, Knox's Words (2004): known only from search snippets (Sunday Observer, Daily Mirror), not seen."
+  ],
+  "finding": "Ferguson prints Knox's manuscript vocabulary found in Robert Hooke's papers (British Library, Sloane 1039, ff. 162-165) and states that 'for the purpose of comparison, and in order to make Knox's list as complete as possible' he added after it 'those given in the Historical Relation', numbered and cross-referenced, with identifications helped by Sinhalese scholars (Wickremasinghe, Ranasinha, H. C. P. Bell and others). He describes the words as the everyday speech of the Kandyan Sinhalese. The word-list pages themselves are unreadable in the OCR (tables scanned sideways), so individual forms could not be matched."
+ },
+ "check2": [
+  {
+   "form": "Rodgura, Pianannah, Taurcoi, Gindere, Auspio, Polaha, Caupoudi, Banglale, Colading",
+   "query": "grep of the Internet Archive full text of JCBRAS vol. 14",
+   "result": "No matches; the vocabulary tables are garbled in the OCR, so this is not evidence of absence."
+  },
+  {
+   "form": "Rodgura / Pianannah / Taurcoi / Narra cauda",
+   "query": "Knox 1681 Sinhalese vocabulary \"Rodgura\" OR \"Pianannah\" OR \"Taurcoi\" OR \"Narra cauda\" Ferguson",
+   "result": "No hits with the forms. A snippet from a Journal of the Royal Asiatic Society note on Sinhalese 'watura' (water) cites Ferguson's list of Knox's words and Knox's form for 'water' (our 'Deure'); article not opened."
+  },
+  {
+   "form": "Dio loco / Auspio / Caupoudi / Banglale / Colading",
+   "query": "Knox Sinhalese \"Dio loco\" OR \"Auspio\" OR \"Caupoudi\" OR \"Banglale\" OR \"Colading\"",
+   "result": "No hits with the forms; results pointed to Boyle's Knox's Words and press pieces on Knox's vocabulary."
+  }
+ ],
+ "check3": "Searches on Ferguson + Knox's Sinhalese vocabulary + JCBRAS 1896, and on Knox + Sinhala vocabulary + linguistic study, found Ferguson 1896, a JRAS note using it for the history of the word for 'water', a British Journal for the History of Science article naming the Sinhalese vocabulary as one of the studied aspects of the book (snippet only), and Boyle's Knox's Words (2004) on words Knox brought into English. A press piece gives 736 as the total of manuscript plus book words (not verified).",
+ "earliest_other_record": "Sinhala has its own written record from inscriptions of the last centuries BCE and a continuous literature, so Knox is not an early attestation of the language; his list is the earliest substantial English record of spoken Sinhala.",
+ "who_to_ask": "",
+ "urls": [
+  "https://biostor.org/reference/309254",
+  "https://archive.org/stream/journalofceylonb14roya/journalofceylonb14roya_djvu.txt"
+ ],
+ "summary": "Knox's Sinhala words are well known: D. W. Ferguson published them with identifications in JCBRAS 14 (1896), pp. 155-200, alongside Knox's longer manuscript vocabulary from Hooke's papers. Later writers on Sinhala and on Knox (a JRAS note, Boyle 2004) use Ferguson's list."
+}

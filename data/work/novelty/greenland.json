@@ -1,0 +1,42 @@
+{
+ "id": "greenland",
+ "language": "Kalaallisut (Greenlandic)",
+ "source": "Greenlandic word list in Adam Olearius, The Voyages and Travells of the Ambassadors, trans. John Davies (London, 1662; 2nd ed. 1669), from the German edition of 1656",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "J. C. Pilling, Bibliography of the Eskimo Language (Smithsonian, 1887): Internet Archive full text read",
+   "Birgitte Jacobsen, 'Oqaatsit i tid og rum. Historie og status', LexicoNordica 4 (1997), 41-64: PDF read",
+   "David Scheffel, 'Adam Olearius's \"About the Greenlanders\"', Polar Record 23 (1987), 701-711: abstract only",
+   "W. Thalbitzer, Fra Grønlandsforskningens første dage (Copenhagen, 1932): catalogue record only, not read",
+   "Flemming Nielsen article in Forum for Bibelsk Eksegese and a study on core.ac.uk: search extracts only (core.ac.uk returned 403)"
+  ],
+  "finding": "Pilling 1887 lists every edition with the location of the vocabulary: Paris 1656 ('Greenland vocabulary, 106 words ... The earliest account of the Eskimo language'), Schleswig 1656, London 1662 ('Greenland vocabulary, pp. 71-72') and London 1669 ('Greenland vocabulary, pp. 53-54'), and also Bartholin's 'Vocabula Groenlandica'. Jacobsen 1997, section 2.1, names Olearius 1656 with Davis 1586, Bartholin and Resen 1687 as the Greenlandic word lists that precede the dictionaries, the last three taken from the Greenlanders brought to Denmark. Search extracts add that the list has about 100 words with German glosses and is counted the second-oldest surviving Greenlandic word list after Davis."
+ },
+ "check2": [
+  {
+   "form": "Kablunassouin",
+   "query": "\"Kablunassouin\" OR \"Kajoictuinas\" OR \"Suwigming\" Greenland Olearius (one combined web search)",
+   "result": "No page with these spellings; results were Scheffel 1987 and unrelated Greenland texts."
+  },
+  {
+   "form": "Kajoictuinas",
+   "query": "same combined search",
+   "result": "No hits."
+  },
+  {
+   "form": "Suwigming",
+   "query": "same combined search",
+   "result": "No hits. These are the English edition's spellings; studies use the German 1656 forms, which I did not compare."
+  }
+ ],
+ "check3": "Searches for Olearius + Greenlandic word list + Thalbitzer/Bartholin/Resen found Pilling, Jacobsen 1997, Scheffel 1987 (translation of the Greenland chapter from the German), Thalbitzer 1932, and Petersen and Rischel's 1985 edition of Resen's list. Olearius met the Greenlanders at Gottorp (Scheffel's abstract gives 1656; a search extract says four were captured in 1654).",
+ "earliest_other_record": "John Davis's list of about 40 West Greenlandic words, collected 1586 (Jacobsen 1997; word count from a search extract). Bartholin's and Resen's lists come from the same captives as Olearius's.",
+ "who_to_ask": "Not needed for the verdict; for the English edition's variant spellings, the Greenlandic section at the University of Copenhagen or Ilisimatusarfik.",
+ "urls": [
+  "https://archive.org/stream/bibliographyofes00pill/bibliographyofes00pill_djvu.txt",
+  "https://tidsskrift.dk/lexn/article/download/18882/16526/43072",
+  "https://www.cambridge.org/core/journals/polar-record/article/abs/adam-oleariuss-about-the-greenlanders/A29AB1E07A866FDE2D734B7A3A112D1D"
+ ],
+ "summary": "Olearius's list is a standard early source for Greenlandic: Pilling 1887 lists the German, French and both English editions with the page of the vocabulary, and Jacobsen 1997 names it among the four pre-dictionary word lists. The English edition's spellings returned no web hits, so the literature evidently works from the German 1656 text."
+}

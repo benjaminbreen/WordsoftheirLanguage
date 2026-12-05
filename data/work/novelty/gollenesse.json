@@ -1,0 +1,75 @@
+{
+ "id": "gollenesse",
+ "language": "Malayalam (Malabar/Kerala names, titles, castes, places and festivals in Dutch spelling, explained in Dutch)",
+ "source": "\"Een Mallabars woordenboek\", appendix to J. V. Stein van Gollenesse's memoir for Reinicus Siersma (1743), Nationaal Archief, VOC 1.04.02 inv. 2601 (old number Koloniaal Archief 2493), fol. 161-191",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "Ph. S. van Ronkel, 'De eerste Europeesche Tamilspraakkunst en het eerste Malabaarsche glossarium', Mededeelingen der Nederlandsche Akademie van Wetenschappen, afd. Letterkunde, Nieuwe Reeks 5 no. 11 (1942), pp. 543-598 - read in full text (KNAW Digital Library PDF)",
+   "F. W. Stapel, Corpus Diplomaticum Neerlando-Indicum vol. 5 (= BKI 96, 1938) pp. 288, 297 and vol. 6 (1955) p. 19 - Google Books snippets only",
+   "H. K. s'Jacob, De Nederlanders in Kerala 1663-1701 (RGP Kleine serie 43, 1976), p. xviii - Google Books snippets only",
+   "M. de Lannoy, The Kulasekhara Perumals of Travancore (Leiden 1997), pp. vi, 63, 213 - Google Books snippets only",
+   "Journal of Kerala Studies 13 (1986) p. 3 - snippet only; author of the article not seen",
+   "J. Gommans, L. Bes, G. Kruijtzer, Dutch Sources on South Asia vol. 1 (2001) p. 58 - snippet only",
+   "X. S. Thani Nayagam (ed.), Tamil Studies Abroad (1968) p. 18, and A Reference Guide to Tamil Studies (1966) p. 111 - snippets only",
+   "Gregory James, Tamil Lexicography (1991/2017) p. 274 - snippet only",
+   "International Journal of Dravidian Linguistics 2003 p. 85 and 2009 pp. 13, 18 - snippets only; article authors not seen",
+   "Indo-Iranian Journal 24-25 (1982) p. 266 - snippet only",
+   "J. B. Mailaparambil, Leiden thesis 2007, p. 55 n. 122 (from the earlier check; not re-opened)",
+   "Not seen inside: Mailaparambil, Lords of the Sea (2012); Koshy 1989; Singh 2010; Das Gupta; KCHR publications; any Malayalam translation. Combined Google Books queries for Ronkel/glossarium with these authors returned nothing."
+  ],
+  "finding": "The glossary was printed in full in 1942. Van Ronkel says F. W. Stapel found it in the Rijksarchief in 'Overgecomen Brieven 1744, 12de boek', fol. 161-191, Koloniaal Archief 2493 (the volume now numbered VOC 2601; his list of the volume's contents and folios matches). His Bijlage II, pp. 554-594, is a transcription of the whole glossary A-X under the heading 'Het Glossarium (In het H.S. \"Een Mallabars Woordenboek\")', with a facsimile of fol. 191, the closing 'Accordeert, P. D. Swouse, Clerq', and 119 explanatory notes (pp. 595-598). E. Hulshoff Pol helped decipher the text. He notes that the 1908 Madras printing lacks it. Stapel had already quoted it in Corpus Diplomaticum notes in 1938 ('marambins betekend rijxgroten'; Betoer) and again in the 1955 volume (the Payenchery Nairo entry). s'Jacob 1976 p. xviii describes it as an appendix to the Amsterdam chamber's copy of the memoir, K.A. 2493 fol. 161ro-191vo. De Lannoy 1997 calls it 'the Malabar Glossary or Dictionary, compiled in 1743' and 'extremely valuable' (p. vi) and lists van Ronkel in the bibliography; a 1986 Journal of Kerala Studies article cites van Ronkel p. 590. Tamil-studies bibliographies list the 1942 article; Tamil Studies Abroad (1968, p. 18) says the 'Malabar Dictionary' 'does not deserve this name' and that van Ronkel overrated it. IJDL 2009 p. 13 calls the 'Malabar Glossary' an important source for the language and culture of Malabar."
+ },
+ "check2": [
+  {
+   "form": "Angecaijmaals",
+   "query": "\"Angecaijmaals\" (web search; Google Books volume feed; Google Books search)",
+   "result": "Web: nothing. Google Books: one hit, the 1942 Mededeelingen fascicle = van Ronkel's edition (headword 'Angecaijmaals (15)'). This is quotation of the glossary."
+  },
+  {
+   "form": "Poedoewaipoe",
+   "query": "\"Poedoewaipoe\" (web search; Google Books feed, also Poedoewaijpoe/Poedoewaypoe)",
+   "result": "No hits anywhere. Van Ronkel prints it as 'PoedoewaiPoe (106)' in the PDF text layer, which explains the miss."
+  },
+  {
+   "form": "Peroembaddappoe",
+   "query": "\"Peroembaddappoe\" (web search; Google Books feed)",
+   "result": "Web: nothing. Google Books matched it loosely to hundreds of books on Perumpadappu (Cochin State Manual, gazetteers, Koshy 1989); none shown to use this Dutch spelling. Van Ronkel has 'Peroembaddapoe (105)'. Not evidence either way."
+  },
+  {
+   "form": "Moetadawil",
+   "query": "\"Moetadawil\" (web search; Google Books search)",
+   "result": "General VOC usage, not the glossary: Valentyn (1726; Google Books copy dated 1758) p. 78, and the 1716-17 Zamorin expedition diary (Madras Dutch Records, 1910) p. 107. Also a headword in van Ronkel 1942."
+  },
+  {
+   "form": "Ainicoettij (Nambeddij)",
+   "query": "\"Ainicoettij Nambeddij\" OR \"Ainicoettij\" (web search; Google Books search)",
+   "result": "General VOC usage: the 1908 Madras printing of the memoir body (p. 102), the 1910 expedition diary, and Generale Missiven 1737-1743 (RGP, 1960/2004) p. 539. No quotation of the glossary entry found."
+  },
+  {
+   "form": "Melpattollicaar, Tiroemoenbenmaare, Chinen ananja, Calembenaddoe (extra forms)",
+   "query": "each in quotation marks, Google Books volume feed",
+   "result": "Each returns only the 1942 Mededeelingen fascicle (van Ronkel). 'Narangaporottoe' returns only de Lannoy 1997 (a name also in VOC letters, so not proof he quotes the glossary)."
+  },
+  {
+   "form": "\"Mallabars woordenboek\" / \"Mallabaars woordenboek\" (title)",
+   "query": "Google Books search",
+   "result": "Stapel 1938 (BKI 96 pp. 288, 297), Stapel 1955 (p. 19), van Ronkel 1942, s'Jacob 1976 p. xviii, IJDL 2003 p. 85 (a bibliography entry)."
+  }
+ ],
+ "check3": "Citations found: Stapel 1938 and 1955 (quotes entries in treaty notes); van Ronkel 1942 (full edition with notes); Thani Nayagam 1966 and 1968; s'Jacob 1976 p. xviii; Indo-Iranian Journal 1982; Journal of Kerala Studies 1986; Gregory James 1991; de Lannoy 1997; Gommans, Bes and Kruijtzer 2001 no. 442; IJDL 2003 and 2009; Mailaparambil 2007 (cites the manuscript, not van Ronkel). No Malayalam or English translation of the glossary was found, and no sign that Galletti (1911) or the Madras editors knew the Hague copy. Other copies: (a) s'Jacob p. xviii calls K.A. 2493 the copy received by the Amsterdam chamber, with the woordenboek as its appendix, and in the preceding sentence mentions a Zeeland chamber copy of the memoir with an appendix; the snippet does not show whether the Zeeland copy has the woordenboek, so the Zeeland series of overgekomen brieven for 1744 should be checked. (b) Tamil Nadu Archives Dutch Records no. 371: nothing new; the 1908 print from it lacks the glossary, and van Ronkel confirms that, but nobody I found says whether the volume itself ever held it. (c) Arsip Nasional Jakarta, British Library (Mackenzie, India Office): one web search found no catalogue entry for any copy of the memoir; the catalogues themselves were not searched.",
+ "earliest_other_record": "Not a first record of a language. The same Dutch spellings of Malabar names occur earlier in print in Valentyn, Oud en Nieuw Oost-Indien (1726) and in Canter Visscher, Mallabaarse Brieven (1743), and in VOC letters throughout. Van Ronkel calls this the oldest known 'Malabar' glossary.",
+ "who_to_ask": "Not needed for the verdict. For the Zeeland copy and a collation with van Ronkel's text: Lennart Bes (Leiden) or the Nationaal Archief VOC staff; Mark de Lannoy for its use in Travancore history.",
+ "urls": [
+  "https://dwc.knaw.nl/DL/publications/PU00009733.pdf",
+  "https://dwc.knaw.nl/toegangen/digital-library-knaw/?pagetype=publist&search_author=PE00002638",
+  "https://www.google.com/books/feeds/volumes/kaIW6yckLrEC",
+  "https://www.google.com/books/feeds/volumes/ELUcMwEACAAJ",
+  "https://www.google.com/search?tbm=bks&q=%22Mallabaars+woordenboek%22",
+  "https://www.google.com/search?tbm=bks&q=%22Mallabars+woordenboek%22",
+  "https://www.google.com/search?tbm=bks&q=%22Malabar+Glossary%22+%22Stein+van+Gollenesse%22",
+  "https://www.google.com/search?tbm=bks&q=%22Malabar+Dictionary%22+%22Stein+van+Gollenesse%22",
+  "https://www.google.com/books/edition/_/pKjZAAAAMAAJ"
+ ],
+ "summary": "The glossary is published: Ph. S. van Ronkel printed the whole text from this same manuscript, with a facsimile and 119 notes, in the Mededeelingen of the Netherlands Academy in 1942 (NR 5 no. 11, pp. 554-598), after F. W. Stapel found it and quoted it in the Corpus Diplomaticum in 1938. It has been cited since by s'Jacob (1976), de Lannoy (1997) and Tamil and Dravidian bibliographies, so the project's edition is a new transcription with identifications, not a first publication."
+}

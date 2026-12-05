@@ -40,3 +40,14 @@ works in `data/work/voc_register/fates.json` (light pass; "unknown" = nothing fo
 - Madras copy (Tamil Nadu Archives, Dutch Records vol. 371) apparently never had the glossary (press list records no attachment) - inference.
 - Literature (`data/work/voc_register/gollenesse/lit_check.md`): no edition or translation found, but the glossary is CITED from the Hague copy in J.B. Mailaparambil, The Ali Rajas of Cannanore (PhD Leiden 2007), p. 55 n. 122 (Lords of the Sea, Brill 2012). Not checked: Koshy, Singh, de Lannoy, Malekandathil, Kurup, KCHR Malayalam translations.
 - Modern identifications (`ids_reviewed.jsonl`): 187 high / 62 medium / 123 low / 19 none. Proposed from knowledge + entry context; adversarial review checked internal consistency, only 2 web verifications. Malayalam script shown for high only. Needs specialist review.
+
+## Correction, 2026-12-05: the Van Gollenesse glossary was printed in 1942
+The glossary is not unpublished. Ph. S. van Ronkel, "De eerste Europeesche Tamilspraakkunst en het eerste
+Malabaarsche glossarium", Mededeelingen der Nederlandsche Akademie van Wetenschappen, afd. Letterkunde,
+Nieuwe Reeks 5 no. 11 (1942), pp. 543-598, prints it in full from the same manuscript (then Koloniaal
+Archief 2493, fol. 161-191), with a facsimile of fol. 191 and 119 notes. He credits F. W. Stapel with
+finding it. https://dwc.knaw.nl/DL/publications/PU00009733.pdf (text saved as
+data/work/voc_register/gollenesse/ronkel1942_text.txt). It is also used by Stapel (Corpus Diplomaticum),
+s'Jacob (1976) and de Lannoy (1997). The earlier statements above that no edition was found are wrong.
+The site's table remains a separate transcription with an English translation and modern identifications;
+it has not been collated against van Ronkel's text.

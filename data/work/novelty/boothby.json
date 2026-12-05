@@ -1,0 +1,41 @@
+{
+ "id": "boothby",
+ "language": "Malagasy (south-west, St Augustine's Bay)",
+ "source": "Richard Boothby, A Briefe Discovery or Description of the most famous island of Madagascar, London 1646 (reissued 1647), pp. 19-20; words written down c. 1630",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "A. and G. Grandidier (eds.), Collection des ouvrages anciens concernant Madagascar, vol. III (Paris, 1905): full text read from the Internet Archive scan (collectiondesouv03gran).",
+   "Wikipedia, 'Documentation of the Malagasy language' (opened).",
+   "Lexicons of Early Modern English (LEME), University of Toronto, lexicon 417 (opened).",
+   "Not seen: G. Ferrand's Essai de phonétique comparée (1909), O. Dahl, K. A. Adelaar; searches pairing their names with Boothby returned nothing."
+  ],
+  "finding": "Grandidier vol. III prints a French translation of Boothby's tract, including the whole word list (around pp. 401-402), and adds a modern Malagasy identification in brackets after each word, e.g. 'Lemboshe [Lambosina], le dos', 'Pingbara [Ampingaratra], un fusil', 'Humeray [Amaray], demain', 'Ose [Osy] ou Angomba [Anomby]'. The Wikipedia article lists Boothby among the early sources (after Houtman 1603 and Martin de Vitré 1603, before Cauche 1651 and Flacourt 1658) and tabulates 19 of his forms against standard Malagasy, treating them as early Vezo. LEME catalogues the list as a Malagasy glossary and cites Alston XIV.233 and the 1745 reprint in Osborne's Collection of Voyages (Harleian collection)."
+ },
+ "check2": [
+  {
+   "form": "Lemboshe, Pingbara, Charaqua, Humeray, Angomba",
+   "query": "grep of the Internet Archive full text of Grandidier, Collection des ouvrages anciens concernant Madagascar, vol. III",
+   "result": "All five present with bracketed Malagasy equivalents. 'Anatnicke' and 'nooroon' did not match, probably OCR ('Xooroon no zefî' is printed)."
+  },
+  {
+   "form": "Lemboshe / Pingbara / Charaqua / Anatnicke",
+   "query": "\"Boothby\" \"Lemboshe\" OR \"Pingbara\" OR \"Charaqua\" OR \"Anatnicke\" Madagascar",
+   "result": "No web hits with the forms."
+  },
+  {
+   "form": "Codez / Cowhee / Hoboqua / Kambo temba / Fala tanga",
+   "query": "Boothby Madagascar \"Tona\" \"Codez\" OR \"Cowhee\" OR \"Hoboqua\" OR \"Kambo temba\" OR \"Fala tanga\"",
+   "result": "No web hits with the forms. (Wikipedia's table does reproduce Lemboshe, Fala tanga, Humeray, Sowkee and others, seen by opening the article.)"
+  }
+ ],
+ "check3": "Searches on Boothby + Malagasy vocabulary + St Augustine Bay + Ferrand/Grandidier/Adelaar/Dahl found the Wikipedia article, LEME, and the Grandidier volumes. Grandidier also cites C. Staniland Wake's note on Davenant and Boothby, Antananarivo Annual 1877, pp. 98-101 (not seen). No modern comparative-linguistic paper using Boothby's forms was found.",
+ "earliest_other_record": "Frederick de Houtman's Dutch-Malagasy vocabulary in his Spraeck ende Woord-boeck, Amsterdam 1603, and François Martin de Vitré's numerals from St Augustine's Bay, also 1603 (both as listed in the Wikipedia article).",
+ "who_to_ask": "",
+ "urls": [
+  "https://archive.org/stream/collectiondesouv03gran/collectiondesouv03gran_djvu.txt",
+  "https://en.wikipedia.org/wiki/Documentation_of_the_Malagasy_language",
+  "http://leme.library.utoronto.ca/lexicons/417/"
+ ],
+ "summary": "Boothby's list is known: Grandidier's Collection des ouvrages anciens concernant Madagascar, vol. III (1905), reprints it in French with a Malagasy identification for each word, and Wikipedia's survey of Malagasy documentation tabulates his forms. It is the earliest English list of Malagasy but comes after Houtman's of 1603."
+}

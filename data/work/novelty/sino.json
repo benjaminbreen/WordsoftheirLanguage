@@ -1,0 +1,39 @@
+{
+ "id": "sino",
+ "language": "Three lists printed as 'Popo and Jelakufi People' (forms are Hausa), 'Awŭsa People' (closest to Ga-Dangme?) and 'Dahomi' (Fon); table ids sino_popo, sino_hausa, sino_fon",
+ "source": "Alexander Crummell's word lists from recaptured Africans landed at Sino (Sinoe), Liberia, presented by J. P. Lesley, Proceedings of the American Philosophical Society 9 (1862), pp. 1-5 (meeting of 3 January 1862)",
+ "verdict": "not_found",
+ "check1": {
+  "works_checked": [
+   "P. E. H. Hair, The Early Study of Nigerian Languages (1967): the standard list of early Hausa sources. Not seen inside: the Internet Archive copy (earlystudyofnige0000hair) is lending-only and its search-inside endpoint returned nothing usable; web searches combining Hair's title with Crummell/Liberia/1862 returned no hit linking them.",
+   "Sharla M. Fett, 'Zora Neale Hurston's Barracoon and Africatown's Sister Settlement' (AAIHS Black Perspectives, 25 July 2018), opened and read; her book Recaptured Africans (2017) not seen inside.",
+   "Stanford Encyclopedia of Philosophy and Boston University missiology entries on Crummell appeared in results but were not opened; search snippets gave no mention of the vocabularies."
+  ],
+  "finding": "No specialist source list for Hausa, Ga-Dangme or Fon was found to include this note, but the main candidate (Hair 1967) could not be read. Fett's blog post describes the Bogota shipmates: embarked at Ouidah in 1860, 383 survivors sent via Key West to Liberia and landed in Sinoe County, called 'Dahomeans' by their hosts. That matches Lesley's 'about four hundred' recaptives at Sino and the Bight of Benin languages in the lists, so the informants were very probably the Bogota group; the post does not mention Crummell or any word list. No discussion of the possibly misplaced column headings was found anywhere."
+ },
+ "check2": [
+  {
+   "form": "Bok-koi / Tok-quos / Hai-ko-li / Hal-lis-si (first column)",
+   "query": "\"Bok-koi\" OR \"Tok-quos\" OR \"Hai-ko-li\" OR \"Hal-lis-si\" Crummell Hausa",
+   "result": "No hits containing any of the forms; only general Hausa pages."
+  },
+  {
+   "form": "Don-kus-so / De-din-ne / Em-mo-ti (second column); An-nu-ku-mi / Weᶜ-di-ve (third column)",
+   "query": "\"Don-kus-so\" OR \"De-din-ne\" OR \"An-nu-ku-mi\" OR \"Weᶜ-di-ve\" OR \"Em-mo-ti\" Africa vocabulary",
+   "result": "No hits containing any of the forms."
+  },
+  {
+   "form": "Jelakufi (heading)",
+   "query": "\"Jelakufi\"",
+   "result": "No hits at all for the word."
+  }
+ ],
+ "check3": "Four searches on Crummell + Lesley + American Philosophical Society + vocabularies/recaptured Africans/Sino(e), with and without Hausa, Popo, Dahomi, Fon, Ewe, Hair, Fett, Moses, Oldfield. The only hits for the note were the source itself (the biostor/Internet Archive scan of the Proceedings). No later work citing it for linguistic content, and none in the Crummell or recaptive literature, turned up. Not checked: W. J. Moses's biography of Crummell, Fett's book, Hair 1967, and Google Scholar citation counts.",
+ "earliest_other_record": "All three languages have much earlier records, so the lists matter for their setting rather than as first attestations. From memory, not checked here: Fon/Allada Gbe in the Doctrina Christiana of 1658; Ga words in P. de Marees 1602 and a Ga grammar by C. Protten 1764; Hausa vocabularies from the 1790s-1810s and J. F. Schön's Hausa vocabulary of 1843. Koelle's Polyglotta Africana (1854) covers all three.",
+ "who_to_ask": "Sharla M. Fett (Occidental College) on the Bogota recaptives in Sinoe; Paul Newman (Indiana University) or Philip Jaggar (SOAS) for Hausa; M. E. Kropp Dakubu's successors at the Institute of African Studies, Legon, for Ga-Dangme; the American Philosophical Society Library for Lesley's papers and any Crummell manuscript.",
+ "urls": [
+  "https://www.aaihs.org/zora-neale-hurstons-barracoon-and-africatowns-sister-settlement/",
+  "https://archive.org/advancedsearch.php?q=%22early+study+of+nigerian+languages%22&fl%5B%5D=identifier&fl%5B%5D=title&rows=10&output=json"
+ ],
+ "summary": "No use or mention of Crummell's Sino word lists was found in work on Hausa, Ga-Dangme, Fon, Crummell or the Liberian recaptives, and nobody appears to have discussed the column headings; Hair 1967 and Fett's book could not be read, so this rests on web searches. The recaptives were very probably the Bogota shipmates from Ouidah (1860), who were landed in Sinoe County."
+}

@@ -1,0 +1,46 @@
+{
+ "id": "gthomas",
+ "language": "Pidgin Delaware",
+ "source": "Gabriel Thomas, An Historical and Geographical Account of the Province and Country of Pensilvania; and of West-New-Jersey (London, 1698): dialogue and numerals",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "Pilling, Bibliography of the Algonquian Languages (1891), full text read on the Internet Archive (bibliographyofal00pill)",
+   "Brinton, The Lenape and their Legends (1885): seen through full-text search hits",
+   "Wikipedia, 'Pidgin Delaware' (raw page text), which summarises Goddard 1997",
+   "Goddard, 'Pidgin Delaware', in Thomason (ed.), Contact Languages (1997): not seen directly",
+   "Prince, 'An Ancient New Jersey Indian Jargon' (1912): PDF returned HTTP 403, seen only in a search-result summary"
+  ],
+  "finding": "Pilling has a full entry for Thomas (Gabriel) describing 'Questions and answers in Delaware Indian and English, double columns'. His entry for Brinton notes that chapter 4 'contains a specimen of the Lenape jargon (from Gabriel Thomas), with brief commentary thereon, p. 76'. The Wikipedia article, citing Goddard 1997, names Thomas 1698 among the sources of Pidgin Delaware, has a 'Thomas (1698)' column in its comparison table, and uses 'T' = Thomas in examples taken from Goddard 1997 p. 58."
+ },
+ "check2": [
+  {
+   "form": "Hitah takoman",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Hitah takoman\"",
+   "result": "24 hits, including Brinton 1885, The Lenape and their Legends, p. 76, where the dialogue is reprinted line by line with etymological notes; Myers, Narratives of Early Pennsylvania (1912); Proceedings of the New Jersey Historical Society (1923); a 1947 children's novel."
+  },
+  {
+   "form": "kishquicka",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"kishquicka\"",
+   "result": "21 hits: Brinton 1885 glosses it ('kishquicka, Z. gischgu, day'), plus the 1903 facsimile and reprints."
+  },
+  {
+   "form": "Pelenacheenckan",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Pelenacheenckan\"",
+   "result": "13 hits, all reprints of Thomas in Myers 1912 / Original Narratives of Early American History."
+  },
+  {
+   "form": "chekenip",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"chekenip\"",
+   "result": "33 hits: Thomas facsimiles and Brinton 1885."
+  }
+ ],
+ "check3": "Web search for Goddard + Pidgin Delaware + Gabriel Thomas returned the Wikipedia article and a summary of Prince 1912, which is said to compare Thomas's jargon words with those of the Salem 'Indian Interpreter'; Goddard 1995 ('The Delaware Jargon') and 1997 ('Pidgin Delaware') are the standard treatments.",
+ "earliest_other_record": "De Laet's vocabulary (1633) and Campanius's vocabulary and catechism (collected 1642-48), as listed in the Wikipedia article after Goddard 1997; first mention of the pidgin 1628.",
+ "who_to_ask": "",
+ "urls": [
+  "https://archive.org/download/bibliographyofal00pill/bibliographyofal00pill_djvu.txt",
+  "https://en.wikipedia.org/w/index.php?title=Pidgin_Delaware&action=raw"
+ ],
+ "summary": "Thomas's dialogue is a standard source for Pidgin Delaware: Pilling lists it, Brinton reprinted and annotated it in 1885, and Goddard's 1997 study uses it as one of the named sources. It is well known."
+}

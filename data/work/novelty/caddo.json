@@ -1,0 +1,56 @@
+{
+ "id": "caddo",
+ "language": "Caddo",
+ "source": "Dr John Sibley, Caddo vocabulary taken 1804, printed in 'Anthropological News', American Naturalist 13 (Dec. 1879), pp. 787-790, from a manuscript sent by J. F. H. Claiborne",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "Gallatin, Synopsis of the Indian Tribes (Archaeologia Americana 2, 1836), full text read on the Internet Archive",
+   "Gatschet, 'Linguistic Notes', American Antiquarian and Oriental Journal 2(3), 1880, full text read",
+   "Powell, Indian Linguistic Families of America North of Mexico (1891), full text read",
+   "Murdock & O'Leary, Ethnographic Bibliography of North America (1975) and A Bibliography Relative to Indians of the State of Louisiana (1969): search snippets only",
+   "H. F. Gregory (ed.), The Southern Caddo: An Anthology (Garland, 1986): search snippets only",
+   "APS Indigenous guide entry 'Vocabulary of the Caddoquies language': page returned HTTP 403, seen only as a search result",
+   "Chafe, Melnar, Lesser & Weltfish: not seen; the Springer chapter in Native Languages of the Americas that a search result pointed to is paywalled",
+   "Founders Online (Jefferson Papers) editorial notes: pages returned empty; seen only as a search-result summary"
+  ],
+  "finding": "Gatschet noticed the printing within months: 'A manuscript vocabulary of Caddo, written in French orthography by Dr. Sibley in 1804, was lately forwarded to Prof. Otis T. Mason ... and published by him in the American Naturalist, 1879, page 787-790', with a remark on Caddo noun shape. The item was also issued as a separate ('Vocabulary of the Caddoquis, or Caddo, language', Newberry Ayer PM721 Z5 S53 1879), is listed under Sibley in Murdock's Ethnographic Bibliography and the 1969 Louisiana Indian bibliography, and its text is reprinted in Gregory's 1986 Southern Caddo anthology (full-text hits for its forms in that volume). On Gallatin: he says he had Adaize and Caddo vocabularies 'transmitted by Dr. Sibley to Mr. Duponceau' but 'made but partial use of the last, having received one much more copious from Mr. George Gray'; his table of sources credits the Caddo column to G. Gray and the Adaize to Sibley, and none of the 1879 spellings (niquor, faquor, quarchator) occur in the Gallatin volume. So the 1879 text is not the vocabulary Gallatin printed; it is a separate copy that came down through Claiborne. Search-result summaries (not opened) say the APS holds a copy of Jefferson's Caddo list dated 1805 and that the Jefferson Papers editors cite American Naturalist 13: 787-90 for Claiborne's copy. Whether the APS copy has the same words as the 1879 printing was not checked. I could not confirm that Chafe or Melnar use the list."
+ },
+ "check2": [
+  {
+   "form": "quarchator",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"quarchator\"",
+   "result": "6 hits: the American Naturalist 1879 issue (three scans), the 1879 separate (Ayer copy), and The Southern Caddo: An Anthology (1986), which reprints the list."
+  },
+  {
+   "form": "nachnuvoin",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"nachnuvoin\"",
+   "result": "5 hits: same set (American Naturalist scans, the separate, the 1986 anthology)."
+  },
+  {
+   "form": "sounnieites",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"sounnieites\"",
+   "result": "4 hits: same set."
+  },
+  {
+   "form": "cequeteot",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"cequeteot\"",
+   "result": "3 hits: American Naturalist scans and the separate."
+  },
+  {
+   "form": "quarchator / nachnuvoin / sounnieites / ouadat cequeteot",
+   "query": "web search, quoted forms + Caddo",
+   "result": "Nothing relevant."
+  }
+ ],
+ "check3": "Full-text search for Sibley + Caddo + American Naturalist + 1879 found Gatschet 1880, Murdock 1975, the 1969 Louisiana bibliography, and Casto, The Early History of Ornithology in Texas (2002), which uses the list for Caddo bird names ('birds are identified in an 1804 Caddo vocabulary (Sibley 1879)'). Powell 1891 mentions only the Sibley vocabulary 'published by Gallatin' (in the Attacapa/Adaize context), not the 1879 printing.",
+ "earliest_other_record": "Gallatin 1836 prints George Gray's Caddo vocabulary and mentions an earlier Sibley Caddo vocabulary sent to Duponceau. A search result (not opened) describes an APS copy of Jefferson's Caddo list dated 1805. Sibley's 1804-05 material appears to be the earliest Caddo vocabulary; earlier Spanish mission accounts contain scattered Hasinai words (from memory).",
+ "who_to_ask": "For linguistic use and the relation of the 1879 text to the APS copy: Wallace Chafe's successors in Caddo work (Lynette Melnar) and the American Philosophical Society Library (Center for Native American and Indigenous Research).",
+ "urls": [
+  "https://archive.org/download/synopsisofindian01gall/synopsisofindian01gall_djvu.txt",
+  "https://archive.org/download/archaeologiaame00amergoog/archaeologiaame00amergoog_djvu.txt",
+  "https://archive.org/download/sim_american-antiquarian-and-oriental-journal_january-march-1880_2_3/sim_american-antiquarian-and-oriental-journal_january-march-1880_2_3_djvu.txt",
+  "https://archive.org/download/cihm_35339/cihm_35339_djvu.txt"
+ ],
+ "summary": "The 1879 printing was noticed by Gatschet in 1880, issued as a separate, listed in standard ethnographic bibliographies and reprinted in the 1986 Southern Caddo anthology, so it is known. It is not the Caddo vocabulary Gallatin printed in 1836 (that was George Gray's), and I could not confirm use of it by Chafe or Melnar or compare it with the APS copy."
+}

@@ -1,0 +1,46 @@
+{
+ "id": "garifuna",
+ "language": "Garifuna",
+ "source": "Juan Galindo, 'Notice of the Caribs in Central America', Journal of the Royal Geographical Society 3 (1833), pp. 290-291, Trujillo",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "Douglas Taylor, 'On the History of Island-Carib Consonantism', International Journal of American Linguistics 26(2), April 1960, full text read on the Internet Archive",
+   "E. G. Squier, Monograph of Authors who have Written on the Languages of Central America (1861), full text read",
+   "Penn Libraries catalogue record for Berendt's manuscript copy, Ms. Coll. 700 Item 134",
+   "Squier, The States of Central America (1858): seen through full-text search hits"
+  ],
+  "finding": "Taylor 1960 uses the list as evidence for the sound history of the Central American dialect: 'Colonel don Juan Galindo, in a short word-list of the Central American dialect published in 1833, wrote t in hati moon and wat fire, d in duna water, idudu Indian and ugudi feet', and he compares Galindo's hati, wajap, lajunaguni, ugudi, waichic and gureira with Breton's forms and the modern ones, citing the article in a footnote. Squier's 1861 Monograph lists under Galindo 'Notice of the Caribs in Central America, with a brief vocabulary of their language'. C. H. Berendt copied the list in 1851 and added Guyana Carib comparisons (Penn, Berendt-Brinton collection)."
+ },
+ "check2": [
+  {
+   "form": "Waichic",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Waichic\"",
+   "result": "Taylor, IJAL 26(2), 1960 ('given by Galindo as: ugudi, waichic and gureira'); Squier, The States of Central America (1858), which reprints the list under 'Carib'; scans of JRGS 3."
+  },
+  {
+   "form": "Wuruguma",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Wuruguma\"",
+   "result": "4 hits: JRGS 3 scans and Squier 1858 ('stars, wuruguma')."
+  },
+  {
+   "form": "Abanalajunaguni",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Abanalajunaguni\"",
+   "result": "3 hits, all scans of JRGS 3."
+  },
+  {
+   "form": "Baranagueri / Biamburilajunaguni",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts), each quoted; also web search for Abanalajunaguni / Baranagueri / Biamburi + Carib",
+   "result": "Only scans of JRGS 3; web search found nothing."
+  }
+ ],
+ "check3": "Full-text search for the article title gives 88 hits: Taylor 1960; Squier 1861; the Bibliography of the Mosquito Coast (1894); Schuller 1912; and histories and ethnographies of the Garifuna that cite it for its content rather than its words (Kerns, Women and the Ancestors, 1983; Gonzalez, Peregrinos del Caribe; Exiled from St Vincent; Davidson, Historical Geography of the Bay Islands, 1974).",
+ "earliest_other_record": "For the St Vincent dialect, the words in Sir William Young's journal of 1792 (printed in Bryan Edwards, History of the British West Indies, 1795), which Taylor 1960 discusses just before Galindo; for Island Carib generally, Breton's dictionary of 1665. Taylor treats Galindo's as the first list from Central America; I found no earlier one.",
+ "who_to_ask": "",
+ "urls": [
+  "https://archive.org/download/sim_international-journal-of-american-linguistics_1960-04_26_2/sim_international-journal-of-american-linguistics_1960-04_26_2_djvu.txt",
+  "https://archive.org/download/cu31924029621327/cu31924029621327_djvu.txt",
+  "https://digitalcollections.library.upenn.edu/catalog/81431-p34f1mt7p"
+ ],
+ "summary": "Douglas Taylor used Galindo's list by name in his 1960 IJAL article on Island-Carib consonants, quoting six of its forms, and Squier reprinted and listed it in 1858 and 1861. It is known and has been used."
+}

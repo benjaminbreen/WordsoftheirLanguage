@@ -1,0 +1,48 @@
+{
+ "id": "vanneck",
+ "language": "Malay (with Javanese words and 'Molucas' numerals)",
+ "source": "Malay, Javanese and Moluccan word lists in The Iournall, or Dayly Register ... vnder the conduct of Iacob Corneliszen Neck (London, 1601), translated from the Dutch journal of the second voyage (1598-1600)",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "Lexicons of Early Modern English (LEME, Toronto), lexicon 265: record opened",
+   "Austronesian Basic Vocabulary Database, language 1713 'Malay (1600) (D. Lombard (1970))': record opened; this is the Houtman-era list from Lombard's edition, not shown to be van Neck's",
+   "J. T. Collins and H. Schmidt, 'Bahasa Melayu di Pulau Ternate: Maklumat tahun 1599', Dewan Bahasa 36 (1992), 292-327: citation seen in search results only, not read",
+   "B. Litamahuputty, Ternate Malay: grammar and texts (Leiden, 2012), section 1.2.3 'Dutch wordlist (1599)': section title seen in search results only; the repository pages opened gave only the catalogue record",
+   "T. Hoogervorst, 'An Unfinished Wordlist from Ternate: Glimpses of Javanese at the Onset of Colonialism' (EFEO): abstract seen in search results only; PDF returned 503",
+   "W. Linehan, 'The earliest word-lists and dictionaries of the Malay language', JMBRAS 22.1 (1949), 183-187: citation only, not read"
+  ],
+  "finding": "The English 1601 printing itself is catalogued as a lexicon by LEME (no. 265: glossaries of Malay, Javanese and Moluccan, 312 word-entries). The Dutch original of the same list is a standard source in Malay and Javanese studies: search-result extracts show Collins and Schmidt 1992 devoted an article to it as evidence for Malay on Ternate in 1599, Litamahuputty 2012 has a section on the 'Dutch wordlist (1599)', and Hoogervorst calls the Javanese part the earliest sizeable Javanese wordlist, compiled under van Neck and reportedly recorded in Ternate. I did not see inside any of these three, and found no Malay-studies work that cites the English translation rather than the Dutch."
+ },
+ "check2": [
+  {
+   "form": "Bewangdarner",
+   "query": "\"Bewangdarner\" OR \"Caruguanler\" OR \"Addeparapas\" OR \"Samoanga\" Malay (one combined web search)",
+   "result": "No hits."
+  },
+  {
+   "form": "Caruguanler",
+   "query": "same combined search",
+   "result": "No hits."
+  },
+  {
+   "form": "Addeparapas",
+   "query": "same combined search",
+   "result": "No hits."
+  },
+  {
+   "form": "Samoanga",
+   "query": "same combined search",
+   "result": "No hits. The English printing's spellings may differ from the Dutch, so this does not test use of the Dutch list."
+  }
+ ],
+ "check3": "Searches for Collins/Schmidt, Linehan 1949, Hoogervorst and van Neck 1601 found the works listed above and the German 1601 translation (word lists on pp. 62-66 of the De Bry-series volume on Internet Archive, per search result). Keuning's Linschoten-Vereeniging edition (De tweede schipvaart, 1938-51) is cited in Litamahuputty's bibliography per the search extract.",
+ "earliest_other_record": "Malay: Pigafetta's word list of 1521-22 (cited alongside this list in the literature found); also the list in the 1598 account of the first Dutch voyage and Frederick de Houtman's Spraeck ende Woord-boek, 1603 (ed. Lombard 1970). Javanese is written from the 9th century; Hoogervorst treats this as the earliest sizeable European Javanese wordlist.",
+ "who_to_ask": "Tom Hoogervorst (KITLV, Leiden) or James T. Collins, for whether the English 1601 version has any independent value against the Dutch.",
+ "urls": [
+  "http://leme.library.utoronto.ca/lexicons/265/",
+  "https://abvd.clld.org/austronesian/language.php?id=1713",
+  "https://scholarlypublications.universiteitleiden.nl/access/item%3A2930099/view"
+ ],
+ "summary": "The list is a translation of the Dutch 1599-1601 van Neck vocabulary, which Malay and Javanese specialists know and have studied (Collins and Schmidt 1992; Litamahuputty 2012; Hoogervorst), and the English printing is itself catalogued in LEME. The specialist works were seen only through search extracts, and none was found using the English version."
+}

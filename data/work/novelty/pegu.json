@@ -1,0 +1,39 @@
+{
+ "id": "pegu",
+ "language": "Mon",
+ "source": "'Certaine words of Pegu language', in A True and Large Discourse of the Voyage of the whole Fleete of Ships set forth the 20. of Aprill 1601 (London, 1603)",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "Sir William Foster (ed.), The Voyages of Sir James Lancaster to Brazil and the East Indies, 1591-1603 (Hakluyt Society, 2nd ser. 85, 1940): Internet Archive full text read",
+   "Michael W. Charney (ed.), 'Certaine Words of Pegu Language (1603)', SOAS Bulletin of Burma Research 2.2 (2004), 201-202: seen only as catalogue record and search-result extract; the SOAS pages would not load and the repository PDF returned 403",
+   "No reference grammar or dictionary of Mon (Shorto, Halliday, Jenny, Bauer) was opened"
+  ],
+  "finding": "Foster 1940 reprints the whole list on p. 141 with note 3: 'Dr Blagden has kindly examined this list, and has informed me that the language is Mon (Talaing), and that most of the words are recognizable.' Charney reprinted the list in 2004 in a Burma studies journal; the search extract of his introduction says the text gives no indication of how or where the list was obtained and that the fleet does not appear to have visited Pegu. I did not find the list in a Mon linguistic work, and no word-by-word analysis by Blagden or anyone else was found."
+ },
+ "check2": [
+  {
+   "form": "Tayongabalon",
+   "query": "\"Tayongabalon\" OR \"Sanimbodoway\" OR \"Slappoit\" Pegu (one combined web search)",
+   "result": "No web hits for any of the three. All three spellings do occur in Foster 1940, p. 141 (found by reading the Internet Archive text, not by the web search)."
+  },
+  {
+   "form": "Sanimbodoway",
+   "query": "same combined search",
+   "result": "No web hits; reproduced in Foster 1940 p. 141."
+  },
+  {
+   "form": "Slappoit",
+   "query": "same combined search",
+   "result": "No web hits; reproduced in Foster 1940 p. 141."
+  }
+ ],
+ "check3": "Searches for Blagden + Pegu vocabulary + True and Large Discourse + Foster 1940 found the Charney 2004 reprint and the Foster edition. No Mon-language study citing the list turned up. The JRAS review of Foster's edition (E. D. Maclagan, JRAS 1941, 365-366) was located but its body was not visible.",
+ "earliest_other_record": "Mon is written from the first millennium (Old Mon inscriptions, usually dated from about the 6th century; from memory). The next European word list I know of is Francis Buchanan's comparative vocabulary in Asiatick Researches 5 (1799), also from memory; I did not search for European lists between 1603 and 1799.",
+ "who_to_ask": "Mathias Jenny (Mon specialist) or Christian Bauer could say whether any Mon study uses the list; verdict is already 'known' on Foster/Blagden.",
+ "urls": [
+  "https://archive.org/stream/TheVoyagesOfSirJemesLancasterToBrazilAndTheEastIndies15911603/TheVoyagesOfSirJemesLancasterToBrazilAndTheEastIndies15911603_djvu.txt",
+  "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/voyages-of-sir-james-lancaster-15911603-a-new-edition-with-introduction-and-notes-by-sirwilliam-foster-cie-9-6-pp-xxviii-178-london-printed-for-the-hakluyt-society-1940/FF53CBE8D84127ADD8A2D993EAE7AE2C"
+ ],
+ "summary": "The list was reprinted and identified as Mon in 1940 (Foster's Hakluyt Society edition, p. 141 n. 3, on C. O. Blagden's authority) and reprinted again by Charney in the SOAS Bulletin of Burma Research in 2004. No published word-by-word analysis and no use in a Mon linguistic work was found."
+}

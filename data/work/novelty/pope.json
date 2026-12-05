@@ -1,0 +1,43 @@
+{
+ "id": "pope",
+ "language": "Muskogee (Creek)",
+ "source": "John Pope, A Tour through the Southern and Western Territories of the United States (Richmond, 1792), pp. 65-66: Creek words from the Little King of the Broken Arrow, interpreted by Darisoux",
+ "verdict": "known",
+ "check1": {
+  "works_checked": [
+   "Pilling, Bibliography of the Muskhogean Languages (BAE Bulletin 9, 1889), full text read on the Internet Archive (bibliographyofmu00pilling)",
+   "Martin & Mauldin, A Dictionary of Creek/Muskogee (2000): not seen; could not get inside it"
+  ],
+  "finding": "Pilling has a full entry for Pope (John), A tour ... Richmond 1792. He quotes the 29 June sentence about the Little King of the Broken Arrow and Darisoux and describes the content as 'a list of about 78 Creek words with English definitions, and an explanation of four local names, pp. 65-66', and notes the 1888 Woodward reprint. Pope is also indexed under 'Creek: Vocabulary: Pope (J.)'. I could not check whether Martin & Mauldin list Pope among their sources."
+ },
+ "check2": [
+  {
+   "form": "Stillipiga",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Stillipiga\"",
+   "result": "3 hits, all editions of Pope's Tour (1792, 1888 reprint, 1979 facsimile). No later author."
+  },
+  {
+   "form": "Chukeetawbe",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Chukeetawbe\"; also web search with Stillipiga / Ockchaunswaw / Chukeetawbe + Creek Pope",
+   "result": "No hits in either."
+  },
+  {
+   "form": "Hippo ilk Meco",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Hippo ilk Meco\"",
+   "result": "18 hits: editions of Pope, plus John R. Swanton's Creek monograph (HRAF Creek file NN11, source 1: Swanton, Social Organization and Social Usages of the Indians of the Creek Confederacy, 1928). Swanton writes that McGillivray's Indian name 'is given by Pope as \"Hippo ilk Meco, or the good Child King.\" In correct Creek this would be Hobol-hiti miko'."
+  },
+  {
+   "form": "Sawgee Putchehasse",
+   "query": "Internet Archive full-text search (archive.org search with service_backend=fts): \"Sawgee Putchehasse\"",
+   "result": "No hits (long-s OCR in the source editions)."
+  }
+ ],
+ "check3": "Full-text searches for Pope + Tour + Creek vocabulary + Darisoux / Little King of the Broken Arrow returned only editions of Pope and the copies of Pilling's bibliography. Swanton 1928 cites and re-analyses one of Pope's Creek names. I found no modern linguistic study that works through the whole list.",
+ "earliest_other_record": "From memory, not checked here: Creek names in Philipp Georg Friedrich von Reck's Georgia drawings (1736) and words in Bartram's Travels (1791); Pilling's index also lists Bartram (W.) under Creek words.",
+ "who_to_ask": "Jack B. Martin (College of William & Mary), for whether the list has been analysed beyond Pilling and Swanton.",
+ "urls": [
+  "https://archive.org/download/bibliographyofmu00pilling/bibliographyofmu00pilling_djvu.txt",
+  "https://archive.org/download/micro_IA41160208_0009/micro_IA41160208_0009_djvu.txt"
+ ],
+ "summary": "Pilling's 1889 Muskhogean bibliography describes this list precisely (about 78 Creek words, pp. 65-66), and Swanton 1928 quotes and corrects one of its names. The list is known to the bibliography of Creek, though I found no modern analysis of the whole of it."
+}
