@@ -1,0 +1,163 @@
+{
+ "@context": [
+  "http://www.w3.org/ns/csvw",
+  {
+   "@language": "en"
+  }
+ ],
+ "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Wordlist",
+ "dc:title": "Wordes of their Language: early word lists of the world's languages",
+ "dc:description": "Transcriptions of historical word lists (print and manuscript), one doculect per language per source, with links to page images.",
+ "dc:source": "sources.bib",
+ "tables": [
+  {
+   "url": "forms.csv",
+   "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable",
+   "tableSchema": {
+    "primaryKey": [
+     "ID"
+    ],
+    "columns": [
+     {
+      "name": "ID",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id"
+     },
+     {
+      "name": "Language_ID",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#languageReference"
+     },
+     {
+      "name": "Parameter_ID",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#parameterReference"
+     },
+     {
+      "name": "Value",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#value"
+     },
+     {
+      "name": "Form",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#form"
+     },
+     {
+      "name": "Gloss_In_Source"
+     },
+     {
+      "name": "Text_In_Source"
+     },
+     {
+      "name": "Comment",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#comment"
+     },
+     {
+      "name": "Source",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source",
+      "separator": ";"
+     },
+     {
+      "name": "Page_URL"
+     },
+     {
+      "name": "Entry_URL"
+     }
+    ],
+    "foreignKeys": [
+     {
+      "columnReference": [
+       "Language_ID"
+      ],
+      "reference": {
+       "resource": "languages.csv",
+       "columnReference": [
+        "ID"
+       ]
+      }
+     },
+     {
+      "columnReference": [
+       "Parameter_ID"
+      ],
+      "reference": {
+       "resource": "parameters.csv",
+       "columnReference": [
+        "ID"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "url": "languages.csv",
+   "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable",
+   "tableSchema": {
+    "primaryKey": [
+     "ID"
+    ],
+    "columns": [
+     {
+      "name": "ID",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id"
+     },
+     {
+      "name": "Name",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#name"
+     },
+     {
+      "name": "Glottocode",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#glottocode"
+     },
+     {
+      "name": "Family"
+     },
+     {
+      "name": "WTL_ID"
+     },
+     {
+      "name": "Name_In_Source"
+     },
+     {
+      "name": "Collector"
+     },
+     {
+      "name": "Place"
+     },
+     {
+      "name": "Date_Heard"
+     },
+     {
+      "name": "Date_Of_Source"
+     },
+     {
+      "name": "Source_Kind"
+     }
+    ]
+   }
+  },
+  {
+   "url": "parameters.csv",
+   "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ParameterTable",
+   "tableSchema": {
+    "primaryKey": [
+     "ID"
+    ],
+    "columns": [
+     {
+      "name": "ID",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id"
+     },
+     {
+      "name": "Name",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#name"
+     },
+     {
+      "name": "Concepticon_ID",
+      "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#concepticonReference"
+     },
+     {
+      "name": "Concepticon_Gloss"
+     }
+    ]
+   }
+  }
+ ]
+}

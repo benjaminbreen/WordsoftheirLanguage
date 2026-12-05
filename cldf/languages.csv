@@ -1,0 +1,65 @@
+ID,Name,Glottocode,Family,WTL_ID,Name_In_Source,Collector,Place,Date_Heard,Date_Of_Source,Source_Kind
+rosier,Eastern Abenaki,east2544,Algic,WTL-0001,Sauages,James Rosier,"St George's River, Maine",1605,1625,print
+wood,Massachusett,wamp1249,Algic,WTL-0002,,William Wood,Massachusetts Bay,c. 1629–33,1634,print
+williams,Narragansett,narr1280,Algic,WTL-0003,Narroganset Dialect,Roger Williams,Narragansett Bay,1630s,1643,print
+smith,Powhatan,powh1243,Algic,WTL-0004,,John Smith,"Chesapeake, Virginia",1607–09,1612,print
+cartier,Laurentian,laur1250,Iroquoian,WTL-0005,Hochelaga and Canada,Jacques Cartier,"Stadacona and Hochelaga, St Lawrence",1535–36,1580,print
+rochefort,Island Carib,isla1278,Arawakan,WTL-0006,Caribbian,César de Rochefort,Lesser Antilles,before 1658,1666,print
+trinidad,Lokono (Arawak),araw1276,Arawakan,WTL-0007,Trinidad,Robert Dudley's voyage,Trinidad,1595,1600,print
+chile,Mapudungun,mapu1245,Araucanian,WTL-0008,,Elias Herckmans's expedition,"Valdivia, Chile",1643,1671,print
+tupi,Tupinambá,tupi1273,Tupian,WTL-0009,,via Dutch Brazil sources,Brazil,17th century,1671,print
+scheffer,Sami,saam1281,Uralic,WTL-0010,Laplanders,Johannes Scheffer,Lapland,compiled 1673,1674,print
+burrough,Kildin Sami,kild1236,Uralic,WTL-0011,their language (Lappians),Stephen Burrough,Kola coast,1557,1599,print
+greenland,Kalaallisut (Greenlandic),kala1399,Eskimo-Aleut,WTL-0012,Groenlanders; Groenlanders (their language),Adam Olearius,Greenlanders brought to Denmark,1654–56,1669,print
+boothby,Malagasy,mala1537,Austronesian,WTL-0013,,Richard Boothby,"St Augustine's Bay, Madagascar",c. 1630,1647,print
+ludolf,"Ge'ez, Amharic and Oromo",west2721,Afro-Asiatic,WTL-0014,Amharic; Dembean; Enarean; Ethiopic; Gallan; Tigran,"Hiob Ludolf, with Abba Gregorius",Ethiopia,1650s,1682,print
+knox,Sinhala,sinh1246,Indo-European,WTL-0015,,Robert Knox,"Kandy, Ceylon",1660–79,1681,print
+vanneck,Malay,stan1306,Austronesian,WTL-0016,Iauanish; Malish; Molucas,Second Dutch voyage,"Bantam, Java and the Moluccas",1598–99,1601,print
+herbert,Malay,stan1306,Austronesian,WTL-0017,Iauan; Malay,Thomas Herbert (copied),presented as from the East Indies,copied from a 1598–99 list,1634,print
+pegu,Mon,monn1252,Austroasiatic,WTL-0018,Pegu,First East India Company fleet,collected from Peguans met in port,1601–02,1603,print
+gthomas,Pidgin Delaware,pidg1246,Pidgin,WTL-0019,The Indian Counting; The Indian Tongue,Gabriel Thomas,Pennsylvania and West New Jersey,1680s–90s,1698,print
+meriam,Meriam Mir,meri1244,Eastern Trans-Fly,WTL-0020,,a Naval Officer,"Murray Island (Mer), Torres Strait",1833,1834,print
+timor,Uab Meto (Timorese),uabm1237,Austronesian,WTL-0021,Timoreesche,W. van Hogendorp,Timor (Kupang),1770s,1780,print
+pope,Muskogee (Creek),cree1270,Muskogean,WTL-0022,Indian,"John Pope, from the Little King of the Broken Arrow, translated by Mr. Darisoux",Lower Creek country,1791,1792,print
+gollenesse,Malayalam,mala1464,Dravidian,WTL-0023,Mallabaars,J. V. Stein van Gollenesse,"Cochin, Malabar Coast",1734–43,1743,manuscript
+kavalan,Kavalan,kava1241,Austronesian,WTL-0024,,Cuthbert Collingwood,"Sau-o Bay (Su'ao), north-east Formosa",1866,1868,print
+tobi,Tobian,tobi1238,Austronesian,WTL-0025,,"John Pickering, from Horace Holden",Lord North's Island (Tobi),1832–34,1846,print
+ngarigu,Ngarigu,ngar1297,Pama-Nyungan,WTL-0026,Menero Downs; Monero Downs,John Lhotsky,"Menero (Monaro) Downs, New South Wales",1830s,1839,print
+tasmania,Tasmanian,tasm1247,Bookkeeping,WTL-0027,"V. D. Land, 1803; V. D. Land, 1835; Van Diemen Land, 1803; Van Diemen Land, 1835",John Lhotsky (1835); Péron's expedition (1803),Van Diemen's Land,1803; 1835,1839,print
+dudley,Lokono (Arawak),araw1276,Arawakan,WTL-0028,,Robert Dudley,Trinidad and Guiana,1595,1636,manuscript
+beothuk,Beothuk,beot1247,Beothuk,WTL-0029,,"Rev. John Leigh, from Mary March (Demasduit)","Bay of Exploits, Newfoundland",1818–19,1834,print
+garifuna,Garifuna,gari1256,Arawakan,WTL-0030,,Juan Galindo,"Trugillo (Trujillo), Honduras",1833,1833,print
+caddo,Caddo,cadd1256,Caddoan,WTL-0031,,Dr. John Sibley,"Red River, from Alexandria to Natchitoches, Louisiana",1804,1879,print
+chinantec,Chinantec (Yolox),yolo1240,Otomanguean,WTL-0032,,Nicolás de la Barreda,"San Pedro de Yolos (Yolox), Oaxaca, Mexico",before 1730,1892,print
+mazatec,Huautla Mazatec,huau1238,Otomanguean,WTL-0033,,a Danish officer in the service of Maximilian (manuscript furnished by Alphonse Pinart),"Huantla (Huautla), northeast of Teutitlan, Oaxaca, Mexico",1860s,1892,print
+soqotri,Soqotri,soqo1240,Afro-Asiatic,WTL-0034,,J. R. Wellsted,Socotra,1834,1835,print
+kafir_trumpp,Kafir (Nuristani),nuri1243,Indo-European,WTL-0035a,Kāfir,"Ernest Trumpp, from three Kafirs recruited by Major Lumsden at Mardan and sent to Peshawar via Col. Herbert Edwardes, with Muhammad Rasul, a Kuhistani of Panjcore, as interpreter",Peshawar,1859 (end of March),1862,print
+kafir_burnes,Burnes's “Kafir” (Nuristani Kalasha),waig1243,Indo-European,WTL-0035b,Burnes,Sir Alexander Burnes,Peshawar,1859 (end of March),1862,print
+kafir_kuhistani,Kūhistānī (Kooner),,,WTL-0035c,Kūhistānī (Kooner),"Ernest Trumpp, from three Kafirs recruited by Major Lumsden at Mardan and sent to Peshawar via Col. Herbert Edwardes, with Muhammad Rasul, a Kuhistani of Panjcore, as interpreter",Peshawar,1859 (end of March),1862,print
+sino_popo,Hausa,haus1257,Afro-Asiatic,WTL-0036a,Popo and Jelakufi People.,Rev. Alexander Crummell,"Sino, Liberia",before 1862,1862,print
+sino_hausa,“Awŭsa People” (Ga-Dangme?),,,WTL-0036b,Awŭsa People.,Rev. Alexander Crummell,"Sino, Liberia",before 1862,1862,print
+sino_fon,Fon,fonn1241,Atlantic-Congo,WTL-0036c,Dahomi.,Rev. Alexander Crummell,"Sino, Liberia",before 1862,1862,print
+selknam,Selk'nam (Ona),onaa1245,Chonan,WTL-0037,,Polidoro A. Segers,Tierra del Fuego,before 1891,1892,print
+swahili,Swahili,swah1253,Atlantic-Congo,WTL-0038,,"Samuel K. Masury, from a native of the Comoro Islands",Zanzibar,1844,1846,print
+limbu,Limbu,limb1266,Sino-Tibetan,WTL-0039,,A. Campbell,Darjeeling,before 1869,1869,print
+rama,Rama,rama1270,Chibchan,WTL-0040a,Rama.,Rev. W. Siebarger,Musquito Coast (Rama: small island in Blewfield lagoon; Twaka: headwaters of the Tungla or Princeapula rivers; San Blas words picked up on the coast),before 1891,1891,print
+kuna_siebarger,San Blas Kuna,sanb1242,Chibchan,WTL-0040b,San Blas.,Rev. W. Siebarger,Musquito Coast (Rama: small island in Blewfield lagoon; Twaka: headwaters of the Tungla or Princeapula rivers; San Blas words picked up on the coast),before 1891,1891,print
+twaka,Tawahka (Twaka),maya1285,Misumalpan,WTL-0040c,Twaka; Twaka.,Rev. W. Siebarger,Musquito Coast (Rama: small island in Blewfield lagoon; Twaka: headwaters of the Tungla or Princeapula rivers; San Blas words picked up on the coast),before 1891,1891,print
+jebero,Jebero,jebe1250,Cahuapanan,WTL-0041a,Jivaro,Various (see sections),Upper Marañon (Jivaro/Xebero); upper Huallaga river (Cholona); lower Rio Negro (Manao); river Uatuma (Bonari); east coast of Patagonia (Hongote),late 18th century,1892,print
+cholon,Cholón,chol1284,Hibito-Cholon,WTL-0041b,Cholona,Pedro de la Mata,Upper Marañon (Jivaro/Xebero); upper Huallaga river (Cholona); lower Rio Negro (Manao); river Uatuma (Bonari); east coast of Patagonia (Hongote),1748,1892,print
+manao,Manao,mana1299,Arawakan,WTL-0041c,Manao,Various (see sections),Upper Marañon (Jivaro/Xebero); upper Huallaga river (Cholona); lower Rio Negro (Manao); river Uatuma (Bonari); east coast of Patagonia (Hongote),c. 1740,1892,print
+bonari,Bonari,bona1255,Cariban,WTL-0041d,Bonari,Various (see sections),Upper Marañon (Jivaro/Xebero); upper Huallaga river (Cholona); lower Rio Negro (Manao); river Uatuma (Bonari); east coast of Patagonia (Hongote),before 1874,1892,print
+hongote,“Hongote”,,,WTL-0041e,Hongote,Various (see sections),Upper Marañon (Jivaro/Xebero); upper Huallaga river (Cholona); lower Rio Negro (Manao); river Uatuma (Bonari); east coast of Patagonia (Hongote),c. 1789,1892,print
+yavitero,Yavitero,yavi1245,Arawakan,WTL-0042a,Yavitero,F. Montolieu,Upper Orinoco,1870–76,1895,print
+puinave,Puinave,puin1248,Puinave,WTL-0042b,Puinave,F. Montolieu,Upper Orinoco,1870–76,1895,print
+piaroa,Piaroa,piar1243,Saliban,WTL-0042c,Piaroa,F. Montolieu,Upper Orinoco,1870–76,1895,print
+cacaopera,Cacaopera,caca1247,Misumalpan,WTL-0043a,,Jeremías Mendoza,"Cacaopera, El Salvador",1895,1895,print
+matagalpa,Matagalpa,mata1288,Misumalpan,WTL-0043b,N.,Rev. Victor Noguera,"Matagalpa, Nicaragua",after 1853,1895,print
+formosa_tsuiwhan,Thao (Tsui-whan),thao1240,Austronesian,WTL-0044a,Tsui-whan,J. B. Steere; Rev. G. L. Mackay (Onlau); Rev. H. Ritchie (Pilam),Formosa,1873–74,1874,print
+formosa_lekwhan,Pazeh (Lek-whan),paze1234,Austronesian,WTL-0044b,Lek-whan,J. B. Steere; Rev. G. L. Mackay (Onlau); Rev. H. Ritchie (Pilam),Formosa,1873–74,1874,print
+formosa_chewhan,Seediq (Che-whan),taro1264,Austronesian,WTL-0044c,Che-whan,J. B. Steere; Rev. G. L. Mackay (Onlau); Rev. H. Ritchie (Pilam),Formosa,1873–74,1874,print
+formosa_pepo_kongana,Sirayaic (Pepo-whan of Kongana),sira1267,Austronesian,WTL-0044d,Pepo-whan,J. B. Steere; Rev. G. L. Mackay (Onlau); Rev. H. Ritchie (Pilam),Formosa,1873–74,1874,print
+formosa_pepo_baukimseng,Sirayaic (Pepo-whan of Baukimseng),sira1267,Austronesian,WTL-0044e,Pepo-whan,J. B. Steere; Rev. G. L. Mackay (Onlau); Rev. H. Ritchie (Pilam),Formosa,1873–74,1874,print
+formosa_kalewhan,Paiwan (Kale-whan),paiw1248,Austronesian,WTL-0044f,Kale-whan,J. B. Steere; Rev. G. L. Mackay (Onlau); Rev. H. Ritchie (Pilam),Formosa,1873–74,1874,print
+formosa_onlau,Saisiyat (Onlau),sais1237,Austronesian,WTL-0044g,Onlau,Rev. G. L. Mackay,Formosa,1873–74,1874,print
+formosa_pilam,Puyuma (Pilam),puyu1239,Austronesian,WTL-0044h,Pilam,Rev. H. Ritchie,Formosa,1873–74,1874,print
