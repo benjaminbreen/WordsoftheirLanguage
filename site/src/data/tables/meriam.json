@@ -1094,7 +1094,206 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Eastern Trans-Fly",
+   "Binaturi",
+   "Kura",
+   "Meriam"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   1.0,
+   0.52
+  ],
+  "concepts": 47,
+  "excluded": [],
+  "leading": {
+   "name": "Meriam",
+   "family": "Eastern Trans-Fly",
+   "z": 7.28
+  },
+  "candidates": [
+   {
+    "name": "Meriam",
+    "db": "Lexibank",
+    "family": "Eastern Trans-Fly",
+    "path": [
+     "Eastern Trans-Fly",
+     "Binaturi",
+     "Kura",
+     "Meriam"
+    ],
+    "z": 7.28,
+    "n": 23
+   },
+   {
+    "name": "Gizra (Togo Dialect)",
+    "db": "Lexibank",
+    "family": "Eastern Trans-Fly",
+    "path": [
+     "Eastern Trans-Fly",
+     "Binaturi",
+     "Kura",
+     "Gizrra"
+    ],
+    "z": 5.94,
+    "n": 17
+   },
+   {
+    "name": "Gizra (Kupere Dialect)",
+    "db": "Lexibank",
+    "family": "Eastern Trans-Fly",
+    "path": [
+     "Eastern Trans-Fly",
+     "Binaturi",
+     "Kura",
+     "Gizrra"
+    ],
+    "z": 5.39,
+    "n": 17
+   },
+   {
+    "name": "GIZRRA_WAIDORO",
+    "db": "ASJP",
+    "family": "Eastern Trans-Fly",
+    "path": [
+     "Eastern Trans-Fly",
+     "Binaturi",
+     "Kura",
+     "Gizrra"
+    ],
+    "z": 4.63,
+    "n": 18
+   },
+   {
+    "name": "WIPI_PEAWA",
+    "db": "ASJP",
+    "family": "Eastern Trans-Fly",
+    "path": [
+     "Eastern Trans-Fly",
+     "Binaturi",
+     "Wipi"
+    ],
+    "z": 4.28,
+    "n": 11
+   },
+   {
+    "name": "GIZRRA_KUPERE",
+    "db": "ASJP",
+    "family": "Eastern Trans-Fly",
+    "path": [
+     "Eastern Trans-Fly",
+     "Binaturi",
+     "Kura",
+     "Gizrra"
+    ],
+    "z": 4.16,
+    "n": 11
+   },
+   {
+    "name": "WIPI_KURU",
+    "db": "ASJP",
+    "family": "Eastern Trans-Fly",
+    "path": [
+     "Eastern Trans-Fly",
+     "Binaturi",
+     "Wipi"
+    ],
+    "z": 4.06,
+    "n": 11
+   },
+   {
+    "name": "GIZRRA_TOGO",
+    "db": "ASJP",
+    "family": "Eastern Trans-Fly",
+    "path": [
+     "Eastern Trans-Fly",
+     "Binaturi",
+     "Kura",
+     "Gizrra"
+    ],
+    "z": 3.89,
+    "n": 11
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "body",
+    "form": "Gam",
+    "ref": "gem",
+    "d": 0.0
+   },
+   {
+    "concept": "head",
+    "form": "Kerim",
+    "ref": "kerim",
+    "d": 0.0
+   },
+   {
+    "concept": "water",
+    "form": "Ney",
+    "ref": "ni",
+    "d": 0.0
+   },
+   {
+    "concept": "foot",
+    "form": "Tetera",
+    "ref": "teter",
+    "d": 0.17
+   },
+   {
+    "concept": "bird",
+    "form": "Eboura",
+    "ref": "ebur",
+    "d": 0.2
+   },
+   {
+    "concept": "tooth",
+    "form": "Tereé",
+    "ref": "tirig",
+    "d": 0.2
+   },
+   {
+    "concept": "moon",
+    "form": "Meba",
+    "ref": "meb",
+    "d": 0.25
+   },
+   {
+    "concept": "nose",
+    "form": "Peeta",
+    "ref": "pit",
+    "d": 0.25
+   },
+   {
+    "concept": "star",
+    "form": "Vera",
+    "ref": "wer",
+    "d": 0.25
+   },
+   {
+    "concept": "sun",
+    "form": "Lema",
+    "ref": "lim",
+    "d": 0.25
+   },
+   {
+    "concept": "wind",
+    "form": "Waga",
+    "ref": "koki",
+    "d": 0.25
+   },
+   {
+    "concept": "hand",
+    "form": "Tal",
+    "ref": "tag",
+    "d": 0.33
+   }
+  ]
+ },
  "stats": {
   "entries": 68,
   "notes": 3,

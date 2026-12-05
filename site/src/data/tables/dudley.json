@@ -199,7 +199,14 @@
    "gloss": "il Genochio",
    "section": "",
    "p": 0,
-   "trans": "the knee"
+   "trans": "the knee",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "fourth letter read as u (open top, as in Dudica); a not excluded, since this hand sometimes leaves a open (second a of Dacan); Hakluyt: Dacurle",
+    "compare": null,
+    "checked": false
+   }
   },
   {
    "n": 15,
@@ -870,7 +877,7 @@
  "identification": null,
  "stats": {
   "entries": 70,
-  "notes": 36,
+  "notes": 37,
   "located": 0
  },
  "partial": null,

@@ -1,79 +1,94 @@
 # Wordes of their Language
 
-A catalogue of vocabularies of non-European languages printed in early modern books, shown as
-they appear on the page beside a careful transcription.
-
-European travellers, missionaries and merchants often printed short word lists of the languages
-they encountered: a table at the end of a chapter, a glossary in a voyage account, a page of
-numerals. Some of these are among the earliest records of their languages, and some record
-languages that are no longer spoken. They are scattered across thousands of books and easy to
-miss. This project finds them, puts each one next to an image of the original page, and makes
-the words searchable and comparable.
+A catalogue of early word lists of the world's languages, from any period and any digitised source,
+printed or manuscript. Each list is shown on its original page beside a transcription that keeps the
+original spelling, one table for each language in each source.
 
 The title comes from Stephen Burrough's 1557 account of the Kola coast, printed by Hakluyt:
 *"I obserued certaine wordes of their language."*
 
 ## What is here now
 
-44 tables in 42 languages (8,709 entries), 1580–1895.
+64 tables in 62 languages (8,709 entries), dated 1580–1895.
 
-| Language | Source | Printed |
-|---|---|---|
-| Laurentian (St Lawrence Iroquoian) | Jacques Cartier, *A Shorte and Briefe Narration* | 1580 |
-| Kildin Sami | Stephen Burrough, in Hakluyt, *Principal Navigations* | 1599 |
-| Lokono (Arawak) | Robert Dudley's voyage, in Hakluyt | 1600 |
-| Malay | Jacob van Neck, *The Iournall, or Dayly Register* | 1601 |
-| Mon | *A True and Large Discourse* (first East India Company voyage) | 1603 |
-| Powhatan | John Smith, *A Map of Virginia* | 1612 |
-| Eastern Abenaki | James Rosier, in *Purchas his Pilgrimes* | 1625 |
-| Massachusett | William Wood, *New Englands Prospect* | 1634 |
-| Malay (copied from van Neck) | Thomas Herbert, *A Relation of Some Yeares Travaile* | 1634 |
-| Narragansett | Roger Williams, *A Key into the Language of America* (ch. I–II) | 1643 |
-| Malagasy | Richard Boothby, *A Briefe Discovery … of Madagascar* | 1647 |
-| Island Carib | César de Rochefort, *The History of the Caribby-Islands* | 1666 |
-| Kalaallisut (Greenlandic) | Adam Olearius, *Voyages and Travells of the Ambassadors* | 1669 |
-| Mapudungun | Elias Herckmans, in John Ogilby, *America* | 1671 |
-| Tupinambá | John Ogilby, *America* | 1671 |
-| Sami | Johannes Scheffer, *The History of Lapland* | 1674 |
-| Sinhala | Robert Knox, *An Historical Relation of the Island Ceylon* | 1681 |
-| Ge'ez, Amharic and Oromo | Hiob Ludolf, *A New History of Ethiopia* | 1682 |
-| Pidgin Delaware | Gabriel Thomas, *An Account of Pensilvania* | 1698 |
-| Malayalam (Malabar terms) | J. V. Stein van Gollenesse, *Mallabars woordenboek* (manuscript, Nationaal Archief, VOC 2601) | 1743 |
-| Uab Meto (Timorese) | W. van Hogendorp, in *Verhandelingen van het Bataviaasch Genootschap*, deel 2 | 1780 |
-| Muskogee (Creek) | John Pope, *A Tour through the Southern and Western Territories* | 1792 |
-| Meriam Mir | "Some Account of the Natives of Murray's Island", *United Service Journal* | 1834 |
-| Lokono (Arawak), Italian version | Robert Dudley, *Arcano del mare*, autograph draft (manuscript, BSB Cod.icon. 140) | before 1636 |
-| Tobian | John Pickering, in *Memoirs of the American Academy* | 1846 |
-| Ngarigu | John Lhotsky, in *Journal of the Royal Geographical Society* | 1839 |
-| Tasmanian | John Lhotsky (1835) and Péron's expedition (1803), in *Journal of the Royal Geographical Society* | 1839 |
-| Kavalan | Cuthbert Collingwood, in *Transactions of the Ethnological Society* | 1868 |
-| Beothuk | H. Robinson (journal); vocabulary by Rev. J. Leigh, Vocabulary of the Language of the Natives of Newfoundland | 1834 |
-| Garifuna | Juan Galindo, Notice of the Caribs in Central America | 1833 |
-| Caddo | Otis T. Mason (section editor); vocabulary by Dr. John Sibley, Dr. Sibley's Caddo vocabulary | 1879 |
-| Chinantec (Yolox) | Daniel G. Brinton, Observations on the Chinantec Language of Mexico | 1892 |
-| Huautla Mazatec | Daniel G. Brinton, On the Mazatec Language of Mexico | 1892 |
-| Soqotri | J. R. Wellsted, Memoir on the Island of Socotra | 1835 |
-| Kafir (Nuristani) and Kuhistani | Ernest Trumpp, On the Language of the So-called Kafirs of the Indian Caucasus | 1862 |
-| Gbe, Hausa and Fon | J. P. Lesley (vocabularies obtained by Rev. Alexander Crummell), Words from recaptured Africans landed at Sino, Liberia | 1862 |
-| Selk'nam (Ona) | D. G. Brinton, Further Notes on Fuegian Languages | 1892 |
-| Swahili | Samuel K. Masury, A Vocabulary of the Soahili Language | 1846 |
-| Limbu | A. Campbell, On the Tribes around Darjeeling | 1869 |
-| Rama, Kuna and Tawahka | Daniel G. Brinton, Vocabularies from the Musquito Coast | 1891 |
-| Jebero, Cholón, Manao, Bonari and others | Daniel G. Brinton, Studies in South American Native Languages | 1892 |
-| Yavitero, Puinave and Piaroa | A. Ernst, Upper Orinoco Vocabularies | 1895 |
-| Matagalpa and Cacaopera | D. G. Brinton, The Matagalpan Linguistic Stock of Central America | 1895 |
-| Formosan languages (Siraya and others) | J. B. Steere, Formosa | 1874 |
+| ID | Language | Source | Date |
+|---|---|---|---|
+| WTL-0005 | Laurentian | Jacques Cartier, trans. John Florio, *A Shorte and Briefe Narration* | 1580 |
+| WTL-0011 | Kildin Sami | Richard Hakluyt (ed.), *The Principal Navigations, vol. 1* | 1599 |
+| WTL-0007 | Lokono (Arawak) | Richard Hakluyt (ed.), *The Principal Navigations, vol. 3* | 1600 |
+| WTL-0016 | Malay | Jacob van Neck (trans.), *The Iournall, or Dayly Register* | 1601 |
+| WTL-0018 | Mon | anonymous, *A True and Large Discourse of the Voyage* | 1603 |
+| WTL-0004 | Powhatan | John Smith, *A Map of Virginia* | 1612 |
+| WTL-0001 | Eastern Abenaki | Samuel Purchas (ed.), *Purchas his Pilgrimes, part 4* | 1625 |
+| WTL-0002 | Massachusett | William Wood, *New Englands Prospect* | 1634 |
+| WTL-0017 | Malay | Thomas Herbert, *A Relation of Some Yeares Travaile* | 1634 |
+| WTL-0028 | Lokono (Arawak) | Robert Dudley, *Arcano del mare, autograph draft* | 1636 |
+| WTL-0003 | Narragansett | Roger Williams, *A Key into the Language of America* | 1643 |
+| WTL-0013 | Malagasy | Richard Boothby, *A Briefe Discovery … of Madagascar* | 1647 |
+| WTL-0006 | Island Carib | César de Rochefort, trans. John Davies, *The History of the Caribby-Islands* | 1666 |
+| WTL-0012 | Kalaallisut (Greenlandic) | Adam Olearius, trans. John Davies, *The Voyages and Travells of the Ambassadors* | 1669 |
+| WTL-0008 | Mapudungun | John Ogilby, *America* | 1671 |
+| WTL-0009 | Tupinambá | John Ogilby, *America* | 1671 |
+| WTL-0010 | Sami | Johannes Scheffer, *The History of Lapland* | 1674 |
+| WTL-0015 | Sinhala | Robert Knox, *An Historical Relation of the Island Ceylon* | 1681 |
+| WTL-0014 | Ge'ez, Amharic and Oromo | Hiob Ludolf, *A New History of Ethiopia* | 1682 |
+| WTL-0019 | Pidgin Delaware | Gabriel Thomas, *An Historical and Geographical Account of Pensilvania* | 1698 |
+| WTL-0023 | Malayalam | Julius Valentijn Stein van Gollenesse, *Mallabars woordenboek* | 1743 |
+| WTL-0021 | Uab Meto (Timorese) | W. van Hogendorp, *Vervolg der Beschryving van het Eiland Timor* | 1780 |
+| WTL-0022 | Muskogee (Creek) | John Pope, *A Tour through the Southern and Western Territories* | 1792 |
+| WTL-0030 | Garifuna | Juan Galindo, *Notice of the Caribs in Central America* | 1833 |
+| WTL-0020 | Meriam Mir | a Naval Officer, *Some Account of the Natives of Murray's Island* | 1834 |
+| WTL-0029 | Beothuk | H. Robinson (journal); vocabulary by Rev. J. Leigh, *Vocabulary of the Language of the Natives of Newfoundland* | 1834 |
+| WTL-0034 | Soqotri | J. R. Wellsted, *Memoir on the Island of Socotra* | 1835 |
+| WTL-0026 | Ngarigu | John Lhotsky, *A Short Vocabulary of the Natives of Van Diemen Land* | 1839 |
+| WTL-0027 | Tasmanian | John Lhotsky, *A Short Vocabulary of the Natives of Van Diemen Land* | 1839 |
+| WTL-0025 | Tobian | John Pickering, *Remarks on the Language and Inhabitants of Lord North's Island* | 1846 |
+| WTL-0038 | Swahili | Samuel K. Masury, *A Vocabulary of the Soahili Language* | 1846 |
+| WTL-0035a | Kafir (Nuristani) | Ernest Trumpp, *On the Language of the So-called Kafirs of the Indian Caucasus* | 1862 |
+| WTL-0035b | Burnes's “Kafir” (Nuristani Kalasha) | Ernest Trumpp, *On the Language of the So-called Kafirs of the Indian Caucasus* | 1862 |
+| WTL-0035c | Kūhistānī (Kooner) | Ernest Trumpp, *On the Language of the So-called Kafirs of the Indian Caucasus* | 1862 |
+| WTL-0036a | Hausa | J. P. Lesley (vocabularies obtained by Rev. Alexander Crummell), *Words from recaptured Africans landed at Sino, Liberia* | 1862 |
+| WTL-0036b | “Awŭsa People” (Ga-Dangme?) | J. P. Lesley (vocabularies obtained by Rev. Alexander Crummell), *Words from recaptured Africans landed at Sino, Liberia* | 1862 |
+| WTL-0036c | Fon | J. P. Lesley (vocabularies obtained by Rev. Alexander Crummell), *Words from recaptured Africans landed at Sino, Liberia* | 1862 |
+| WTL-0024 | Kavalan | Cuthbert Collingwood, *Visit to the Kibalan Village of Sano Bay* | 1868 |
+| WTL-0039 | Limbu | A. Campbell, *On the Tribes around Darjeeling* | 1869 |
+| WTL-0044a | Thao (Tsui-whan) | J. B. Steere, *Formosa* | 1874 |
+| WTL-0044b | Pazeh (Lek-whan) | J. B. Steere, *Formosa* | 1874 |
+| WTL-0044c | Seediq (Che-whan) | J. B. Steere, *Formosa* | 1874 |
+| WTL-0044d | Sirayaic (Pepo-whan of Kongana) | J. B. Steere, *Formosa* | 1874 |
+| WTL-0044e | Sirayaic (Pepo-whan of Baukimseng) | J. B. Steere, *Formosa* | 1874 |
+| WTL-0044f | Paiwan (Kale-whan) | J. B. Steere, *Formosa* | 1874 |
+| WTL-0044g | Saisiyat (Onlau) | J. B. Steere, *Formosa* | 1874 |
+| WTL-0044h | Puyuma (Pilam) | J. B. Steere, *Formosa* | 1874 |
+| WTL-0031 | Caddo | Otis T. Mason (section editor); vocabulary by Dr. John Sibley, *Dr. Sibley's Caddo vocabulary* | 1879 |
+| WTL-0040a | Rama | Daniel G. Brinton, *Vocabularies from the Musquito Coast* | 1891 |
+| WTL-0040b | San Blas Kuna | Daniel G. Brinton, *Vocabularies from the Musquito Coast* | 1891 |
+| WTL-0040c | Tawahka (Twaka) | Daniel G. Brinton, *Vocabularies from the Musquito Coast* | 1891 |
+| WTL-0032 | Chinantec (Yolox) | Daniel G. Brinton, *Observations on the Chinantec Language of Mexico* | 1892 |
+| WTL-0033 | Huautla Mazatec | Daniel G. Brinton, *On the Mazatec Language of Mexico* | 1892 |
+| WTL-0037 | Selk'nam (Ona) | D. G. Brinton, *Further Notes on Fuegian Languages* | 1892 |
+| WTL-0041a | Jebero | Daniel G. Brinton, *Studies in South American Native Languages* | 1892 |
+| WTL-0041b | Cholón | Daniel G. Brinton, *Studies in South American Native Languages* | 1892 |
+| WTL-0041c | Manao | Daniel G. Brinton, *Studies in South American Native Languages* | 1892 |
+| WTL-0041d | Bonari | Daniel G. Brinton, *Studies in South American Native Languages* | 1892 |
+| WTL-0041e | “Hongote” | Daniel G. Brinton, *Studies in South American Native Languages* | 1892 |
+| WTL-0042a | Yavitero | A. Ernst, *Upper Orinoco Vocabularies* | 1895 |
+| WTL-0042b | Puinave | A. Ernst, *Upper Orinoco Vocabularies* | 1895 |
+| WTL-0042c | Piaroa | A. Ernst, *Upper Orinoco Vocabularies* | 1895 |
+| WTL-0043a | Cacaopera | D. G. Brinton, *The Matagalpan Linguistic Stock of Central America* | 1895 |
+| WTL-0043b | Matagalpa | D. G. Brinton, *The Matagalpan Linguistic Stock of Central America* | 1895 |
 
 Each table has a page with the scanned pages, the transcription, and a panel for the selected
-entry. Clicking a line on the scan finds its entry, and the reverse. Entries have permanent links
-for citation, and every table can be downloaded as CSV or JSON.
+entry. Entries have permanent links for citation, and every table can be downloaded as CSV or JSON.
 
 ## How it works
 
-1. **Finding tables.** A detector runs over the ~60,000 transcribed books of
-   [EEBO-TCP](https://textcreationpartnership.org/) and flags passages where words that are rare
-   everywhere else in the corpus sit beside everyday English glosses (*water*, *head*, *knife*).
-   Candidates are reviewed and transcribed with original spelling kept.
+1. **Finding tables.** The first nineteen came from a detector run over the ~60,000 transcribed
+   books of [EEBO-TCP](https://textcreationpartnership.org/), which flags passages where rare words
+   sit beside everyday English glosses (*water*, *head*, *knife*). Later tables come from searches
+   of the Internet Archive, JSTOR Early Journal Content, the Bavarian State Library and the
+   GLOBALISE transcriptions of the Dutch East India Company archive, and from old bibliographies.
+   Lists not among Glottolog's references for a language are taken first.
 2. **Finding the pages.** Each book is matched to a public-domain scan on the Internet Archive,
    usually the John Carter Brown Library's copy. The table's pages are located from the scan's
    OCR, and each entry is aligned to its printed line. Positions that are estimated rather than
@@ -83,7 +98,12 @@ for citation, and every table can be downloaded as CSV or JSON.
    [Lexibank](https://lexibank.clld.org/)). A match is reported only if it beats what shuffled
    lists achieve; otherwise the site says it cannot tell. Reference lists that descend from the
    same historical source are removed before comparison.
-4. **Notes.** Some entries carry short notes (a loanword, a word meaning something nearby, a
+4. **Adding and checking.** New tables are registered in `data/site/extra_tables.json`
+   (`src/registry_add.py`); a source with several languages is split into one table per language
+   (`src/split_tables.py`). `src/accuracy.py` compares a second, independent reading of a sample
+   of each table with the transcription, and `src/check_site.py` fails the build on blank fields,
+   duplicate ids, missing images or lost entries.
+5. **Notes.** Some entries carry short notes (a loanword, a word meaning something nearby, a
    printing or translation slip). These are drafts written to a fixed protocol and have not yet
    been reviewed by specialists.
 

@@ -300,6 +300,10 @@ if os.path.exists("data/site/extra_tables.json"):
     for _t in json.load(open("data/site/extra_tables.json", encoding="utf-8")):
         TABLES[_t["id"]] = (_t["ia"], _t["csv"], _t.get("filt"), _t.get("scan_note", ""))
 
+IMGDIR = {}
+if os.path.exists("data/site/extra_tables.json"):
+    IMGDIR = {_t["id"]: _t["img"] for _t in json.load(open("data/site/extra_tables.json", encoding="utf-8")) if _t.get("img")}
+
 # Tables whose pages the OCR cannot find on its own (poorly recognised forms): leaves fixed by hand.
 LEAVES = {"pope": [59, 60], "kavalan": [10, 11], "tobi": list(range(31, 39)),
           "ngarigu": [3, 4, 5, 6], "tasmania": [3, 4, 5, 6]}
@@ -313,11 +317,13 @@ def run(tid):
     md = meta(ia)
     pgs = pages(ia)
     ents = entries(path, filt)
-    idxs, scores = locate(pgs, ents)
-    if tid in LEAVES:
-        idxs = [i for i, p in enumerate(pgs) if p["leaf"] in LEAVES[tid]]
+    if tid in LEAVES:  # pages fixed by hand: no need to find them
+        idxs, scores = [i for i, p in enumerate(pgs) if p["leaf"] in LEAVES[tid]], [0] * len(pgs)
+    else:
+        idxs, scores = locate(pgs, ents)
     boxes = align(pgs, idxs, ents)
-    outdir = f"{OUT_IMG}/{tid}"
+    img = IMGDIR.get(tid, tid)  # split tables share their source's page images
+    outdir = f"{OUT_IMG}/{img}"
     os.makedirs(outdir, exist_ok=True)
     with ThreadPoolExecutor(4) as ex:
         list(ex.map(lambda pi: fetch_image(ia, pgs[pi]["leaf"], md, outdir), idxs))
@@ -325,7 +331,7 @@ def run(tid):
                ia_title=md.get("metadata", {}).get("title"), contributor=md.get("metadata", {}).get("contributor"),
                rights=md.get("metadata", {}).get("possible-copyright-status") or md.get("metadata", {}).get("rights"),
                pages=[dict(leaf=pgs[pi]["leaf"], w=pgs[pi]["w"], h=pgs[pi]["h"],
-                           img={str(s): f"/scans/{tid}/{pgs[pi]['leaf']:04d}-{s}.webp" for s in SIZES},
+                           img={str(s): f"/scans/{img}/{pgs[pi]['leaf']:04d}-{s}.webp" for s in SIZES},
                            score=scores[pi]) for pi in idxs],
                boxes=boxes, n_entries=len(ents), n_aligned=len(boxes))
     json.dump(res, open(f"{OUT_JSON}/{tid}.json", "w"), indent=1)

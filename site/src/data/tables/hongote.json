@@ -1,0 +1,930 @@
+{
+ "schema": 1,
+ "id": "hongote",
+ "wtl": "WTL-0041e",
+ "heading": "English-Jivaro Vocabulary; English-Cholona Vocabulary; English-Manao Words; English-Bonari Vocabulary; Descripcion del Indio (Hongote)",
+ "headings": [
+  "Descripcion del Indio",
+  "Descripcion del Indio (numerals)",
+  "No le he podido entender mas.",
+  "The other vocabulary"
+ ],
+ "language": {
+  "name": "“Hongote”",
+  "glottocode": "",
+  "family": null,
+  "path": [],
+  "labels": [
+   "Hongote"
+  ]
+ },
+ "region": "Caribbean & South America",
+ "book": {
+  "short": "Studies in South American Native Languages",
+  "title": "Studies in South American Native Languages",
+  "author": "Daniel G. Brinton",
+  "printed": 1892,
+  "imprint": "Proceedings of the American Philosophical Society, 30 (no. 137), 1892, pp. 65-67, 73-74, 77, 83-85",
+  "tcp": "",
+  "cover": "brinton1892"
+ },
+ "provenance": {
+  "collector": "Various (see sections)",
+  "place": "Upper Marañon (Jivaro/Xebero); upper Huallaga river (Cholona); lower Rio Negro (Manao); river Uatuma (Bonari); east coast of Patagonia (Hongote)",
+  "heard": "c. 1789"
+ },
+ "scan": {
+  "ia": "jstor-983209",
+  "url": "https://archive.org/details/jstor-983209",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "From British Museum Add. MS 17,631, a Spanish manuscript of about 1789, with its Spanish glosses.",
+ "pages": [
+  {
+   "leaf": 40,
+   "w": 1531,
+   "h": 2383,
+   "sm": "/scans/brinton1892/0040-900.webp",
+   "lg": "/scans/brinton1892/0040-1800.webp"
+  },
+  {
+   "leaf": 41,
+   "w": 1531,
+   "h": 2383,
+   "sm": "/scans/brinton1892/0041-900.webp",
+   "lg": "/scans/brinton1892/0041-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "seyocup",
+   "gloss": "Caveza",
+   "section": "Descripcion del Indio",
+   "trans": "head",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2719,
+    "y": 0.6117,
+    "w": 0.3471,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 2,
+   "form": "eyssen",
+   "gloss": "Frente",
+   "section": "Descripcion del Indio",
+   "trans": "forehead",
+   "concepts": [
+    "FOREHEAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2726,
+    "y": 0.6293,
+    "w": 0.3334,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 3,
+   "form": "can",
+   "gloss": "Ojos",
+   "section": "Descripcion del Indio",
+   "trans": "eyes",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2732,
+    "y": 0.6476,
+    "w": 0.3073,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 4,
+   "form": "coana (qy. coaua)",
+   "gloss": "Orejas",
+   "section": "Descripcion del Indio",
+   "trans": "ears",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2719,
+    "y": 0.6654,
+    "w": 0.4516,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 5,
+   "form": "bacsen",
+   "gloss": "Narizes",
+   "section": "Descripcion del Indio",
+   "trans": "nose",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2719,
+    "y": 0.6822,
+    "w": 0.3373,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 6,
+   "form": "suman",
+   "gloss": "Cejas",
+   "section": "Descripcion del Indio",
+   "trans": "eyebrows",
+   "concepts": [
+    "EYEBROW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2726,
+    "y": 0.7004,
+    "w": 0.3393,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 7,
+   "form": "zuzin",
+   "gloss": "Boca",
+   "section": "Descripcion del Indio",
+   "trans": "mouth",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2719,
+    "y": 0.7172,
+    "w": 0.3255,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 8,
+   "form": "idis",
+   "gloss": "Dientes",
+   "section": "Descripcion del Indio",
+   "trans": "teeth",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2726,
+    "y": 0.7346,
+    "w": 0.3105,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 9,
+   "form": "saislan",
+   "gloss": "Pescuezo",
+   "section": "Descripcion del Indio",
+   "trans": "neck",
+   "concepts": [
+    "NECK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2726,
+    "y": 0.7525,
+    "w": 0.3438,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 10,
+   "form": "cheslan",
+   "gloss": "Brazos",
+   "section": "Descripcion del Indio",
+   "trans": "arms",
+   "concepts": [
+    "ARM"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2719,
+    "y": 0.7701,
+    "w": 0.3451,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 11,
+   "form": "cupa'ches",
+   "gloss": "Manos",
+   "section": "Descripcion del Indio",
+   "trans": "hands",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2739,
+    "y": 0.7879,
+    "w": 0.3667,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 12,
+   "form": "gadyocoye",
+   "gloss": "Dedos",
+   "section": "Descripcion del Indio",
+   "trans": "fingers",
+   "concepts": [
+    "FINGER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2739,
+    "y": 0.8053,
+    "w": 0.3706,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton's alphabetical English list gives gaayocoye",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 13,
+   "form": "coaa'",
+   "gloss": "Barriga",
+   "section": "Descripcion del Indio",
+   "trans": "belly",
+   "concepts": [
+    "BELLY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2726,
+    "y": 0.8234,
+    "w": 0.3255,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton's alphabetical English list gives Belly, coya'",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 14,
+   "form": "cava'",
+   "gloss": "Muslos",
+   "section": "Descripcion del Indio",
+   "trans": "thighs",
+   "concepts": [
+    "THIGH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2739,
+    "y": 0.8404,
+    "w": 0.3236,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 15,
+   "form": "euxin",
+   "gloss": "Pierna",
+   "section": "Descripcion del Indio",
+   "trans": "leg",
+   "concepts": [
+    "LEG"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2739,
+    "y": 0.8574,
+    "w": 0.3262,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 16,
+   "form": "paxasen",
+   "gloss": "Pie",
+   "section": "Descripcion del Indio",
+   "trans": "foot",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2726,
+    "y": 0.8746,
+    "w": 0.3491,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 17,
+   "form": "chavin (?)",
+   "gloss": "A las conchas",
+   "section": "Descripcion del Indio",
+   "trans": "shells",
+   "concepts": [
+    "SHELL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2739,
+    "y": 0.8912,
+    "w": 0.3719,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 18,
+   "form": "chavi",
+   "gloss": "Cuchillos",
+   "section": "Descripcion del Indio",
+   "trans": "knives",
+   "box": {
+    "page": 0,
+    "x": 0.2739,
+    "y": 0.9096,
+    "w": 0.3229,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 19,
+   "form": "pa",
+   "gloss": "1",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "one",
+   "concepts": [
+    "ONE"
+   ]
+  },
+  {
+   "n": 20,
+   "form": "sa",
+   "gloss": "2",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "two",
+   "concepts": [
+    "TWO"
+   ]
+  },
+  {
+   "n": 21,
+   "form": "chalas",
+   "gloss": "3",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "three",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5319,
+    "y": 0.1448,
+    "w": 0.078,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 22,
+   "form": "bok",
+   "gloss": "4",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "four",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5319,
+    "y": 0.1626,
+    "w": 0.078,
+    "h": 0.0163,
+    "approx": true
+   }
+  },
+  {
+   "n": 23,
+   "form": "ciechs",
+   "gloss": "5",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "five",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5319,
+    "y": 0.1805,
+    "w": 0.078,
+    "h": 0.0163,
+    "approx": true
+   }
+  },
+  {
+   "n": 24,
+   "form": "tesan",
+   "gloss": "6",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "six",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5312,
+    "y": 0.1983,
+    "w": 0.0669,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 25,
+   "form": "zohs",
+   "gloss": "7",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "seven",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5312,
+    "y": 0.2157,
+    "w": 0.0669,
+    "h": 0.0163,
+    "approx": true
+   }
+  },
+  {
+   "n": 26,
+   "form": "tachs",
+   "gloss": "8",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "eight",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5319,
+    "y": 0.2332,
+    "w": 0.0662,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 27,
+   "form": "teus (?)",
+   "gloss": "9",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "nine",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5319,
+    "y": 0.252,
+    "w": 0.0891,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 28,
+   "form": "o'pen",
+   "gloss": "10",
+   "section": "Descripcion del Indio (numerals)",
+   "trans": "ten",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5312,
+    "y": 0.2703,
+    "w": 0.0708,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 29,
+   "form": "tasabay",
+   "gloss": "Canoa",
+   "section": "No le he podido entender mas.",
+   "trans": "canoe",
+   "concepts": [
+    "CANOE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2758,
+    "y": 0.3049,
+    "w": 0.3477,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 30,
+   "form": "asaup",
+   "gloss": "Canalete",
+   "section": "No le he podido entender mas.",
+   "trans": "paddle",
+   "concepts": [
+    "PADDLE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2752,
+    "y": 0.3223,
+    "w": 0.3314,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 31,
+   "form": "coyocuy",
+   "gloss": "Toda clase de botones",
+   "section": "No le he podido entender mas.",
+   "trans": "buttons (all kinds)",
+   "box": {
+    "page": 1,
+    "x": 0.2739,
+    "y": 0.3395,
+    "w": 0.3504,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 32,
+   "form": "jamts (?)",
+   "gloss": "Abalorios",
+   "section": "No le he podido entender mas.",
+   "trans": "glass beads",
+   "box": {
+    "page": 1,
+    "x": 0.2739,
+    "y": 0.3582,
+    "w": 0.3602,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 33,
+   "form": "kanikerk",
+   "gloss": "Fire",
+   "section": "The other vocabulary",
+   "trans": "Fire",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1152,
+    "y": 0.7214,
+    "w": 0.1603,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 34,
+   "form": "cuk-hin",
+   "gloss": "Water",
+   "section": "The other vocabulary",
+   "trans": "Water",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1152,
+    "y": 0.7392,
+    "w": 0.1681,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 35,
+   "form": "kekar",
+   "gloss": "Sun",
+   "section": "The other vocabulary",
+   "trans": "Sun",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1158,
+    "y": 0.7564,
+    "w": 0.1257,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 36,
+   "form": "becok",
+   "gloss": "Woman",
+   "section": "The other vocabulary",
+   "trans": "Woman",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1152,
+    "y": 0.7741,
+    "w": 0.1603,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 37,
+   "form": "kavak",
+   "gloss": "Eyes",
+   "section": "The other vocabulary",
+   "trans": "Eyes",
+   "concepts": [
+    "EYE"
+   ]
+  },
+  {
+   "n": 38,
+   "form": "kakuk",
+   "gloss": "Ears",
+   "section": "The other vocabulary",
+   "trans": "Ears",
+   "concepts": [
+    "EAR"
+   ]
+  },
+  {
+   "n": 39,
+   "form": "kakhe",
+   "gloss": "Mouth",
+   "section": "The other vocabulary",
+   "trans": "Mouth",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5038,
+    "y": 0.7753,
+    "w": 0.1929,
+    "h": 0.0163,
+    "approx": true
+   }
+  },
+  {
+   "n": 40,
+   "form": "kakshlüt",
+   "gloss": "Tongue",
+   "section": "The other vocabulary",
+   "trans": "Tongue",
+   "concepts": [
+    "TONGUE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5038,
+    "y": 0.7753,
+    "w": 0.1929,
+    "h": 0.0163
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Salishan",
+   "Coast Salish",
+   "Central Salish",
+   "North Georgia Central Salish"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   1.0,
+   0.55
+  ],
+  "concepts": 34,
+  "excluded": [],
+  "leading": {
+   "name": "SLIAMMON",
+   "family": "Salishan",
+   "z": 5.81
+  },
+  "candidates": [
+   {
+    "name": "SLIAMMON",
+    "db": "ASJP",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "North Georgia Central Salish"
+    ],
+    "z": 5.81,
+    "n": 17
+   },
+   {
+    "name": "Kawitshin",
+    "db": "Lexibank",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "South Georgia Central Salish"
+    ],
+    "z": 5.53,
+    "n": 29
+   },
+   {
+    "name": "COMOX",
+    "db": "ASJP",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "North Georgia Central Salish"
+    ],
+    "z": 4.75,
+    "n": 10
+   },
+   {
+    "name": "LUSHOOTSEED",
+    "db": "ASJP",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "Lushootseed-Puget"
+    ],
+    "z": 4.58,
+    "n": 17
+   },
+   {
+    "name": "LELE_CHAD",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "East Chadic",
+     "East Chadic A"
+    ],
+    "z": 3.85,
+    "n": 11
+   },
+   {
+    "name": "QUINAULT",
+    "db": "ASJP",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Tsamosan",
+     "Coastal Tsamosan"
+    ],
+    "z": 3.76,
+    "n": 17
+   },
+   {
+    "name": "LOJBAN",
+    "db": "ASJP",
+    "family": "LOJBAN",
+    "path": [
+     "LOJBAN"
+    ],
+    "z": 3.67,
+    "n": 11
+   },
+   {
+    "name": "CHATORKHAND_KHOWAR",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Indo-Iranian",
+     "Indo-Aryan"
+    ],
+    "z": 3.63,
+    "n": 11
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "one",
+    "form": "pa",
+    "ref": "pa7a",
+    "d": 0.0
+   },
+   {
+    "concept": "two",
+    "form": "sa",
+    "ref": "sa7a",
+    "d": 0.0
+   },
+   {
+    "concept": "nose",
+    "form": "bacsen",
+    "ref": "m3qs3n",
+    "d": 0.17
+   },
+   {
+    "concept": "eye",
+    "form": "kavak",
+    "ref": "qaw\"um",
+    "d": 0.2
+   },
+   {
+    "concept": "foot",
+    "form": "paxasen",
+    "ref": "jiS3n",
+    "d": 0.38
+   },
+   {
+    "concept": "mouth",
+    "form": "zuzin",
+    "ref": "8u8in",
+    "d": 0.4
+   },
+   {
+    "concept": "sun",
+    "form": "kekar",
+    "ref": "t\"3g3m",
+    "d": 0.4
+   },
+   {
+    "concept": "tooth",
+    "form": "idis",
+    "ref": "j3nis",
+    "d": 0.4
+   },
+   {
+    "concept": "water",
+    "form": "cuk-hin",
+    "ref": "qay\"a",
+    "d": 0.4
+   },
+   {
+    "concept": "hand",
+    "form": "cupa'ches",
+    "ref": "CayiS",
+    "d": 0.43
+   },
+   {
+    "concept": "ear",
+    "form": "coana (qy. coaua)",
+    "ref": "q\"uwa7ana",
+    "d": 0.5
+   },
+   {
+    "concept": "neck",
+    "form": "saislan",
+    "ref": "sayan\"a",
+    "d": 0.5
+   }
+  ]
+ },
+ "stats": {
+  "entries": 40,
+  "notes": 2,
+  "located": 36
+ },
+ "partial": null,
+ "relation": null
+}

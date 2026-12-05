@@ -1,0 +1,2846 @@
+{
+ "schema": 1,
+ "id": "formosa_lekwhan",
+ "wtl": "WTL-0044b",
+ "heading": "Vocabularies from Eight Aboriginal Dialects of the Island of Formosa, Collected by J. B. Steere, University of Michigan, during the winter of 1873-74. Six Lists of Words from the Aboriginal Languages of Formosa.",
+ "headings": [
+  "Six Lists of Words from the Aboriginal Languages of Formosa",
+  "Sentences from the Language of the Lek-whan."
+ ],
+ "language": {
+  "name": "Pazeh (Lek-whan)",
+  "glottocode": "paze1234",
+  "family": "Austronesian",
+  "path": [
+   "Austronesian",
+   "Northwest Formosan",
+   "Pazeh-Kahabu"
+  ],
+  "labels": [
+   "Lek-whan"
+  ]
+ },
+ "region": "Asia",
+ "book": {
+  "short": "Formosa",
+  "title": "Formosa",
+  "author": "J. B. Steere",
+  "printed": 1874,
+  "imprint": "Journal of the American Geographical Society of New York, 6, 1874, pp. 302-334 (vocabularies pp. 322-333)",
+  "tcp": "",
+  "cover": "formosa"
+ },
+ "provenance": {
+  "collector": "J. B. Steere; Rev. G. L. Mackay (Onlau); Rev. H. Ritchie (Pilam)",
+  "place": "Formosa",
+  "heard": "1873–74"
+ },
+ "scan": {
+  "ia": "jstor-196353",
+  "url": "https://archive.org/details/jstor-196353",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "J. B. Steere collected six word lists from the Tsui-whan, Lek-whan, Che-whan, Pepo-whan (from old women at Kongana and Bankimseng) and Kale-whan with the help of a Chinese interpreter in 1873-74, adding lists from Onlau and Pilam supplied by the missionaries Makay and Ritchie.",
+ "pages": [
+  {
+   "leaf": 24,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0024-900.webp",
+   "lg": "/scans/formosa/0024-1800.webp"
+  },
+  {
+   "leaf": 25,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0025-900.webp",
+   "lg": "/scans/formosa/0025-1800.webp"
+  },
+  {
+   "leaf": 26,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0026-900.webp",
+   "lg": "/scans/formosa/0026-1800.webp"
+  },
+  {
+   "leaf": 27,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0027-900.webp",
+   "lg": "/scans/formosa/0027-1800.webp"
+  },
+  {
+   "leaf": 28,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0028-900.webp",
+   "lg": "/scans/formosa/0028-1800.webp"
+  },
+  {
+   "leaf": 29,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0029-900.webp",
+   "lg": "/scans/formosa/0029-1800.webp"
+  },
+  {
+   "leaf": 30,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0030-900.webp",
+   "lg": "/scans/formosa/0030-1800.webp"
+  },
+  {
+   "leaf": 31,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0031-900.webp",
+   "lg": "/scans/formosa/0031-1800.webp"
+  },
+  {
+   "leaf": 32,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0032-900.webp",
+   "lg": "/scans/formosa/0032-1800.webp"
+  },
+  {
+   "leaf": 33,
+   "w": 6000,
+   "h": 3901,
+   "sm": "/scans/formosa/0033-900.webp",
+   "lg": "/scans/formosa/0033-1800.webp"
+  },
+  {
+   "leaf": 34,
+   "w": 3901,
+   "h": 6000,
+   "sm": "/scans/formosa/0034-900.webp",
+   "lg": "/scans/formosa/0034-1800.webp"
+  },
+  {
+   "leaf": 35,
+   "w": 3901,
+   "h": 6000,
+   "sm": "/scans/formosa/0035-900.webp",
+   "lg": "/scans/formosa/0035-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "yākṓ",
+   "gloss": "I",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "I"
+   ],
+   "p": 0
+  },
+  {
+   "n": 2,
+   "form": "íssū́",
+   "gloss": "thou",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "THOU"
+   ],
+   "p": 0
+  },
+  {
+   "n": 3,
+   "form": "íssū́",
+   "gloss": "he",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HE"
+   ],
+   "p": 0
+  },
+  {
+   "n": 4,
+   "form": "yāmí & ítā́",
+   "gloss": "we",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WE"
+   ],
+   "p": 0
+  },
+  {
+   "n": 5,
+   "form": "ímo͡ú",
+   "gloss": "you",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "YOU"
+   ],
+   "p": 0
+  },
+  {
+   "n": 6,
+   "form": "yāsíā́",
+   "gloss": "they",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "THEY"
+   ],
+   "p": 0
+  },
+  {
+   "n": 7,
+   "form": "sa͡úh",
+   "gloss": "man",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "MAN"
+   ],
+   "p": 0
+  },
+  {
+   "n": 8,
+   "form": "māma͡ís",
+   "gloss": "woman",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WOMAN"
+   ],
+   "p": 0
+  },
+  {
+   "n": 9,
+   "form": "mākí jāpa͡í",
+   "gloss": "young woman",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 0
+  },
+  {
+   "n": 10,
+   "form": "rākíhā́l-māma͡ís",
+   "gloss": "girl",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "GIRL"
+   ],
+   "p": 0
+  },
+  {
+   "n": 11,
+   "form": "rākíhā́l-māmālíng",
+   "gloss": "boy",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BOY"
+   ],
+   "p": 0
+  },
+  {
+   "n": 12,
+   "form": "māmālū́ng",
+   "gloss": "man",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "MAN"
+   ],
+   "p": 0
+  },
+  {
+   "n": 13,
+   "form": "nākímāma͡ís",
+   "gloss": "wife",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WIFE"
+   ],
+   "p": 1
+  },
+  {
+   "n": 14,
+   "form": "nākí-rākíhā́l",
+   "gloss": "son",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SON"
+   ],
+   "p": 1
+  },
+  {
+   "n": 15,
+   "form": "rākíhābō-māma͡ís",
+   "gloss": "daughter",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "DAUGHTER"
+   ],
+   "p": 1
+  },
+  {
+   "n": 16,
+   "form": "(elder) māmā́h ; (younger) so͡adzí",
+   "gloss": "brother",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BROTHER"
+   ],
+   "p": 1
+  },
+  {
+   "n": 17,
+   "form": "so͡adzí-māma͡ís",
+   "gloss": "sister",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SISTER"
+   ],
+   "p": 1
+  },
+  {
+   "n": 18,
+   "form": "(elder) bābā́ ; (younger) māmā́h",
+   "gloss": "uncle",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "UNCLE"
+   ],
+   "p": 1
+  },
+  {
+   "n": 19,
+   "form": "(elder) tātā́ ; (younger) yā́h",
+   "gloss": "aunt",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "AUNT"
+   ],
+   "p": 1
+  },
+  {
+   "n": 20,
+   "form": "ínā́",
+   "gloss": "mother",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "MOTHER"
+   ],
+   "p": 1
+  },
+  {
+   "n": 21,
+   "form": "ābā́",
+   "gloss": "father",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FATHER"
+   ],
+   "p": 1
+  },
+  {
+   "n": 22,
+   "form": "pūnū́",
+   "gloss": "head",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HEAD"
+   ],
+   "p": 1
+  },
+  {
+   "n": 23,
+   "form": "bū́kū́s",
+   "gloss": "hair",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HAIR"
+   ],
+   "p": 1
+  },
+  {
+   "n": 24,
+   "form": "dŏwrík",
+   "gloss": "eyes",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "EYE"
+   ],
+   "p": 1
+  },
+  {
+   "n": 25,
+   "form": "sāng-írā́",
+   "gloss": "ears",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "EAR"
+   ],
+   "p": 1,
+   "box": {
+    "page": 10,
+    "x": 0.18,
+    "y": 0.1711,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 26,
+   "form": "mūjíng & mūzíng",
+   "gloss": "nose",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "NOSE"
+   ],
+   "p": 1
+  },
+  {
+   "n": 27,
+   "form": "rāhā́l",
+   "gloss": "mouth",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "MOUTH"
+   ],
+   "p": 1
+  },
+  {
+   "n": 28,
+   "form": "lípū́ng",
+   "gloss": "teeth",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "TOOTH"
+   ],
+   "p": 1
+  },
+  {
+   "n": 29,
+   "form": "rūlí",
+   "gloss": "hips",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HIP"
+   ],
+   "p": 1
+  },
+  {
+   "n": 30,
+   "form": "jāhāmā́",
+   "gloss": "tongue",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "TONGUE"
+   ],
+   "p": 1
+  },
+  {
+   "n": 31,
+   "form": "wākā́",
+   "gloss": "chin",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "CHIN"
+   ],
+   "p": 1
+  },
+  {
+   "n": 32,
+   "form": "mūdüss",
+   "gloss": "beard",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BEARD"
+   ],
+   "p": 1
+  },
+  {
+   "n": 33,
+   "form": "bākū́ng",
+   "gloss": "throat",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "THROAT"
+   ],
+   "p": 2
+  },
+  {
+   "n": 34,
+   "form": "hāhṓr",
+   "gloss": "neck",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "NECK"
+   ],
+   "p": 2
+  },
+  {
+   "n": 35,
+   "form": "ābāhā́",
+   "gloss": "shoulder",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SHOULDER"
+   ],
+   "p": 2
+  },
+  {
+   "n": 36,
+   "form": "upper arm—bínāngwā́n",
+   "gloss": "arm",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ARM"
+   ],
+   "p": 2
+  },
+  {
+   "n": 37,
+   "form": "jíkū́",
+   "gloss": "elbow",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ELBOW"
+   ],
+   "p": 2
+  },
+  {
+   "n": 38,
+   "form": "rímā́",
+   "gloss": "hand",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HAND"
+   ],
+   "p": 2
+  },
+  {
+   "n": 39,
+   "form": "kākāmū́d",
+   "gloss": "finger",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FINGER"
+   ],
+   "p": 2
+  },
+  {
+   "n": 40,
+   "form": "tātūdū́-dzāhāmā́",
+   "gloss": "thumb",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "THUMB"
+   ],
+   "p": 2
+  },
+  {
+   "n": 41,
+   "form": "kālíkū́h",
+   "gloss": "finger nail",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 2
+  },
+  {
+   "n": 42,
+   "form": "zūbū́zū́b",
+   "gloss": "breast",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BREAST"
+   ],
+   "p": 2
+  },
+  {
+   "n": 43,
+   "form": "kāra͡ó",
+   "gloss": "leg",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "LEG"
+   ],
+   "p": 2
+  },
+  {
+   "n": 44,
+   "form": "ílā́ss",
+   "gloss": "knee",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "KNEE"
+   ],
+   "p": 2
+  },
+  {
+   "n": 45,
+   "form": "dādāpā́l",
+   "gloss": "foot",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FOOT"
+   ],
+   "p": 2,
+   "box": {
+    "page": 10,
+    "x": 0.18,
+    "y": 0.1711,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 46,
+   "form": "kākānūzdū kāra͡ó",
+   "gloss": "toe",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "TOE"
+   ],
+   "p": 2,
+   "box": {
+    "page": 10,
+    "x": 0.18,
+    "y": 0.1858,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 47,
+   "form": "kālíkū́h-kāra͡ó",
+   "gloss": "toe nail",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 2,
+   "box": {
+    "page": 10,
+    "x": 0.18,
+    "y": 0.2005,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 48,
+   "form": "dāmū́h",
+   "gloss": "blood",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BLOOD"
+   ],
+   "p": 2,
+   "box": {
+    "page": 10,
+    "x": 0.18,
+    "y": 0.2152,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 49,
+   "form": "bābūh",
+   "gloss": "heart",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HEART"
+   ],
+   "p": 2,
+   "box": {
+    "page": 10,
+    "x": 0.18,
+    "y": 0.2299,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 50,
+   "form": "āla͡ó",
+   "gloss": "fish",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FISH"
+   ],
+   "p": 2,
+   "box": {
+    "page": 10,
+    "x": 0.1793,
+    "y": 0.2446,
+    "w": 0.6443,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 51,
+   "form": "lūhū́t",
+   "gloss": "deer",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "DEER"
+   ],
+   "p": 2
+  },
+  {
+   "n": 52,
+   "form": "nōā́ng & bālāsā-nōā́ng",
+   "gloss": "cow",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "COW"
+   ],
+   "p": 3
+  },
+  {
+   "n": 53,
+   "form": "pātārṓ",
+   "gloss": "hen",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HEN"
+   ],
+   "p": 3
+  },
+  {
+   "n": 54,
+   "form": "wādū & wādzū́",
+   "gloss": "dog",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "DOG"
+   ],
+   "p": 3
+  },
+  {
+   "n": 55,
+   "form": "bālā́u",
+   "gloss": "cat",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "CAT"
+   ],
+   "p": 3,
+   "box": {
+    "page": 10,
+    "x": 0.1793,
+    "y": 0.2446,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 56,
+   "form": "bātū́",
+   "gloss": "egg",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "EGG"
+   ],
+   "p": 3
+  },
+  {
+   "n": 57,
+   "form": "a͡iā́m",
+   "gloss": "bird",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BIRD"
+   ],
+   "p": 3
+  },
+  {
+   "n": 58,
+   "form": "būkū́ss",
+   "gloss": "feather",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FEATHER"
+   ],
+   "p": 3
+  },
+  {
+   "n": 59,
+   "form": "bārūzā́k",
+   "gloss": "pig",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "PIG"
+   ],
+   "p": 3
+  },
+  {
+   "n": 60,
+   "form": "ŭdzū́d",
+   "gloss": "snake",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SNAKE"
+   ],
+   "p": 3
+  },
+  {
+   "n": 61,
+   "form": "kāho{i}",
+   "gloss": "tree",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "TREE"
+   ],
+   "p": 3
+  },
+  {
+   "n": 62,
+   "form": "rābākō kāhṓí",
+   "gloss": "leaf",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "LEAF"
+   ],
+   "p": 3
+  },
+  {
+   "n": 63,
+   "form": "hāmū́s",
+   "gloss": "root",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ROOT"
+   ],
+   "p": 3
+  },
+  {
+   "n": 64,
+   "form": "tūlātā́",
+   "gloss": "flower",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FLOWER"
+   ],
+   "p": 3
+  },
+  {
+   "n": 65,
+   "form": "mādū́",
+   "gloss": "fruit",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FRUIT"
+   ],
+   "p": 3
+  },
+  {
+   "n": 66,
+   "form": "símū́r & sābū́l",
+   "gloss": "grass",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "GRASS"
+   ],
+   "p": 3
+  },
+  {
+   "n": 67,
+   "form": "bū́lūbū́l",
+   "gloss": "plantain",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "PLANTAIN"
+   ],
+   "p": 3
+  },
+  {
+   "n": 68,
+   "form": "dādā́ss",
+   "gloss": "sweet potato",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 3
+  },
+  {
+   "n": 69,
+   "form": "lāsū́",
+   "gloss": "rice",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "RICE"
+   ],
+   "p": 3
+  },
+  {
+   "n": 70,
+   "form": "ínūsā́t",
+   "gloss": "samsu",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 3
+  },
+  {
+   "n": 71,
+   "form": "pāhā́r",
+   "gloss": "salt",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SALT"
+   ],
+   "p": 3
+  },
+  {
+   "n": 72,
+   "form": "yāmādū",
+   "gloss": "sugar",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SUGAR"
+   ],
+   "p": 3
+  },
+  {
+   "n": 73,
+   "form": "dālṓm",
+   "gloss": "water",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WATER"
+   ],
+   "p": 3,
+   "box": {
+    "page": 10,
+    "x": 0.1793,
+    "y": 0.2446,
+    "w": 0.6443,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 74,
+   "form": "rāhṓng",
+   "gloss": "river",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "RIVER"
+   ],
+   "p": 3,
+   "box": {
+    "page": 10,
+    "x": 0.1793,
+    "y": 0.3266,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 75,
+   "form": "āwā́s",
+   "gloss": "sea",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SEA"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.177,
+    "y": 0.4085,
+    "w": 0.644,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 76,
+   "form": "rūmā́ō",
+   "gloss": "lake",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "LAKE"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.177,
+    "y": 0.4085,
+    "w": 0.644,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 77,
+   "form": "mūdā́l",
+   "gloss": "rain",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.177,
+    "y": 0.4248,
+    "w": 0.6438,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 78,
+   "form": "rūlū́ng",
+   "gloss": "clouds",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "CLOUD"
+   ],
+   "p": 4
+  },
+  {
+   "n": 79,
+   "form": "kūrā́ss",
+   "gloss": "thunder",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "THUNDER"
+   ],
+   "p": 4
+  },
+  {
+   "n": 80,
+   "form": "mālāpū́d",
+   "gloss": "lightning",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "LIGHTNING"
+   ],
+   "p": 4
+  },
+  {
+   "n": 81,
+   "form": "líjā́hk & lídā́hk",
+   "gloss": "sun",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SUN"
+   ],
+   "p": 4
+  },
+  {
+   "n": 82,
+   "form": "ílā́ss",
+   "gloss": "moon",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "MOON"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.177,
+    "y": 0.4248,
+    "w": 0.6438,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 83,
+   "form": "bíntū́l",
+   "gloss": "stars",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "STAR"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.177,
+    "y": 0.4248,
+    "w": 0.6438,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 84,
+   "form": "(morning)-líāhā́n",
+   "gloss": "day",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "DAY"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.177,
+    "y": 0.4327,
+    "w": 0.644,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 85,
+   "form": "(evening)–híníā́n",
+   "gloss": "night",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "NIGHT"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.177,
+    "y": 0.4406,
+    "w": 0.644,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 86,
+   "form": "pū́dū́sā́hk",
+   "gloss": "light",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "LIGHT (COLOR)"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.177,
+    "y": 0.4486,
+    "w": 0.644,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 87,
+   "form": "sū́m",
+   "gloss": "dark",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "DARK"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.1762,
+    "y": 0.4565,
+    "w": 0.644,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 88,
+   "form": "hāpi͡í",
+   "gloss": "fire",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FIRE"
+   ],
+   "p": 4,
+   "box": {
+    "page": 10,
+    "x": 0.1762,
+    "y": 0.4735,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 89,
+   "form": "ādā́h",
+   "gloss": "smoke",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SMOKE (INHALE)"
+   ],
+   "p": 4
+  },
+  {
+   "n": 90,
+   "form": "hūrūhū́rā-hāpūï",
+   "gloss": "flame",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FLAME"
+   ],
+   "p": 4
+  },
+  {
+   "n": 91,
+   "form": "bídū́ & bídzū́",
+   "gloss": "ashes",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ASH"
+   ],
+   "p": 4
+  },
+  {
+   "n": 92,
+   "form": "kāho{i}",
+   "gloss": "wood",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WOOD"
+   ],
+   "p": 4
+  },
+  {
+   "n": 93,
+   "form": "biínāyū́",
+   "gloss": "mountain",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "MOUNTAIN"
+   ],
+   "p": 4
+  },
+  {
+   "n": 94,
+   "form": "bātū́",
+   "gloss": "stone",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "STONE"
+   ],
+   "p": 5
+  },
+  {
+   "n": 95,
+   "form": "būnā́d & būnā́dzā",
+   "gloss": "sand",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SAND"
+   ],
+   "p": 5
+  },
+  {
+   "n": 96,
+   "form": "pílā́h",
+   "gloss": "silver",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SILVER"
+   ],
+   "p": 5
+  },
+  {
+   "n": 97,
+   "form": "kāhā́",
+   "gloss": "iron",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "IRON"
+   ],
+   "p": 5
+  },
+  {
+   "n": 98,
+   "form": "kānāwā́ng",
+   "gloss": "copper",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "COPPER"
+   ],
+   "p": 5
+  },
+  {
+   "n": 99,
+   "form": "pōhíbí língwā́u",
+   "gloss": "glass",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "GLASS"
+   ],
+   "p": 5
+  },
+  {
+   "n": 100,
+   "form": "tāda͡ó",
+   "gloss": "knife",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "KNIFE"
+   ],
+   "p": 5,
+   "box": {
+    "page": 10,
+    "x": 0.1757,
+    "y": 0.489,
+    "w": 0.642,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 101,
+   "form": "dādākū́ss",
+   "gloss": "spear",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SPEAR"
+   ],
+   "p": 5
+  },
+  {
+   "n": 102,
+   "form": "mātārātāda͡ó",
+   "gloss": "sword",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SWORD"
+   ],
+   "p": 5
+  },
+  {
+   "n": 103,
+   "form": "būdzū́ch",
+   "gloss": "bow",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BOW"
+   ],
+   "p": 5
+  },
+  {
+   "n": 104,
+   "form": "rāwíl",
+   "gloss": "arrow",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ARROW"
+   ],
+   "p": 5
+  },
+  {
+   "n": 105,
+   "form": "sārís",
+   "gloss": "cord",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 5
+  },
+  {
+   "n": 106,
+   "form": "pā́tūss",
+   "gloss": "gun",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "GUN"
+   ],
+   "p": 5
+  },
+  {
+   "n": 107,
+   "form": "pātū́ss",
+   "gloss": "to shoot",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SHOOT"
+   ],
+   "p": 5
+  },
+  {
+   "n": 108,
+   "form": "ābo͡u-pā́tūss",
+   "gloss": "powder",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "POWDER"
+   ],
+   "p": 5
+  },
+  {
+   "n": 109,
+   "form": "ha͡idāng",
+   "gloss": "shot",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 5,
+   "box": {
+    "page": 10,
+    "x": 0.1959,
+    "y": 0.5513,
+    "w": 0.6235,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 110,
+   "form": "bōā́r",
+   "gloss": "bullets",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BULLET"
+   ],
+   "p": 5
+  },
+  {
+   "n": 111,
+   "form": "hūmā́",
+   "gloss": "house",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HOUSE"
+   ],
+   "p": 5,
+   "box": {
+    "page": 10,
+    "x": 0.1959,
+    "y": 0.5513,
+    "w": 0.6235,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 112,
+   "form": "tílā́p",
+   "gloss": "roof",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ROOF"
+   ],
+   "p": 5,
+   "box": {
+    "page": 10,
+    "x": 0.1959,
+    "y": 0.5702,
+    "w": 0.6235,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 113,
+   "form": "rāhāwānā́n",
+   "gloss": "door",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "DOOR"
+   ],
+   "p": 5,
+   "box": {
+    "page": 10,
+    "x": 0.1959,
+    "y": 0.5892,
+    "w": 0.6235,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 114,
+   "form": "pārānā́h & pānārā́h",
+   "gloss": "canoe",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "CANOE"
+   ],
+   "p": 5,
+   "box": {
+    "page": 10,
+    "x": 0.1959,
+    "y": 0.6081,
+    "w": 0.6235,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 115,
+   "form": "ārūpā́-pārānā́h",
+   "gloss": "paddle",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "PADDLE"
+   ],
+   "p": 5,
+   "box": {
+    "page": 10,
+    "x": 0.1959,
+    "y": 0.6271,
+    "w": 0.6235,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 116,
+   "form": "rēā́k",
+   "gloss": "good",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "GOOD"
+   ],
+   "p": 6,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 117,
+   "form": "sādíā́l",
+   "gloss": "bad",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BAD"
+   ],
+   "p": 6
+  },
+  {
+   "n": 118,
+   "form": "tūhūbū́ss",
+   "gloss": "sweet",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SWEET"
+   ],
+   "p": 6
+  },
+  {
+   "n": 119,
+   "form": "mārínū́",
+   "gloss": "sour",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SOUR"
+   ],
+   "p": 6
+  },
+  {
+   "n": 120,
+   "form": "pa͡ijíd",
+   "gloss": "bitter",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BITTER"
+   ],
+   "p": 6
+  },
+  {
+   "n": 121,
+   "form": "kālíālākū́n",
+   "gloss": "ugly",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "UGLY"
+   ],
+   "p": 6
+  },
+  {
+   "n": 122,
+   "form": "kíārū́n",
+   "gloss": "pretty",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 6
+  },
+  {
+   "n": 123,
+   "form": "hālūpā́s",
+   "gloss": "long",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "LONG"
+   ],
+   "p": 6
+  },
+  {
+   "n": 124,
+   "form": "hātíkū́l",
+   "gloss": "short",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SHORT"
+   ],
+   "p": 6
+  },
+  {
+   "n": 125,
+   "form": "mātārū́",
+   "gloss": "big",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BIG"
+   ],
+   "p": 6
+  },
+  {
+   "n": 126,
+   "form": "tātík",
+   "gloss": "little",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 6
+  },
+  {
+   "n": 127,
+   "form": "kārítích",
+   "gloss": "round",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ROUND"
+   ],
+   "p": 6
+  },
+  {
+   "n": 128,
+   "form": "sūpātā zūkūzū́k",
+   "gloss": "square",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SQUARE"
+   ],
+   "p": 6
+  },
+  {
+   "n": 129,
+   "form": "mūlālā́p",
+   "gloss": "warm",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WARM"
+   ],
+   "p": 6
+  },
+  {
+   "n": 130,
+   "form": "lāmík",
+   "gloss": "cold",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "COLD"
+   ],
+   "p": 6
+  },
+  {
+   "n": 131,
+   "form": "mādālā́ss",
+   "gloss": "hot",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HOT"
+   ],
+   "p": 6,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 132,
+   "form": "kōā́h",
+   "gloss": "no",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "NO"
+   ],
+   "p": 6
+  },
+  {
+   "n": 133,
+   "form": "íssíā́ nāhādā́",
+   "gloss": "yes",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "YES"
+   ],
+   "p": 6
+  },
+  {
+   "n": 134,
+   "form": "yākō-mítālā́m",
+   "gloss": "I run",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 6
+  },
+  {
+   "n": 135,
+   "form": "yākō-kākāna͡í",
+   "gloss": "I eat",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 7
+  },
+  {
+   "n": 136,
+   "form": "dādōha͡i-tāmākṓ-yākṓ",
+   "gloss": "I smoke",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 7
+  },
+  {
+   "n": 137,
+   "form": "dādōha͡i-yākṓ",
+   "gloss": "drink",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "DRINK"
+   ],
+   "p": 7,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 138,
+   "form": "dzādzāka͡i-yākṓ",
+   "gloss": "walk",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WALK"
+   ],
+   "p": 7
+  },
+  {
+   "n": 139,
+   "form": "pāhārāsa͡i-yākṓ",
+   "gloss": "lie down",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 7
+  },
+  {
+   "n": 140,
+   "form": "mūdāma͡í",
+   "gloss": "sleep",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SLEEP"
+   ],
+   "p": 7
+  },
+  {
+   "n": 141,
+   "form": "pŏwrēhāda͡í",
+   "gloss": "die",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "DIE"
+   ],
+   "p": 7
+  },
+  {
+   "n": 142,
+   "form": "mūkūsā́",
+   "gloss": "go",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "GO"
+   ],
+   "p": 7,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 143,
+   "form": "mōpūzā́h",
+   "gloss": "come",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "COME"
+   ],
+   "p": 7
+  },
+  {
+   "n": 144,
+   "form": "mōbārḗō",
+   "gloss": "buy",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BUY"
+   ],
+   "p": 7
+  },
+  {
+   "n": 145,
+   "form": "māhē bārḗō",
+   "gloss": "sell",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SELL"
+   ],
+   "p": 7
+  },
+  {
+   "n": 146,
+   "form": "māngídz",
+   "gloss": "cry",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "CRY"
+   ],
+   "p": 7,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 147,
+   "form": "māhātā́n",
+   "gloss": "laugh",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "LAUGH"
+   ],
+   "p": 7
+  },
+  {
+   "n": 148,
+   "form": "mātūra͡í",
+   "gloss": "sing",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SING"
+   ],
+   "p": 7
+  },
+  {
+   "n": 149,
+   "form": "mākākāwāsa͡í",
+   "gloss": "talk",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "TALK"
+   ],
+   "p": 7
+  },
+  {
+   "n": 150,
+   "form": "mōhārū́b",
+   "gloss": "roast",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ROAST (SOMETHING)"
+   ],
+   "p": 7
+  },
+  {
+   "n": 151,
+   "form": "mārāma͡í",
+   "gloss": "cook",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "COOK (PERSON)"
+   ],
+   "p": 7
+  },
+  {
+   "n": 152,
+   "form": "tātālū́k",
+   "gloss": "boil",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BOIL"
+   ],
+   "p": 7
+  },
+  {
+   "n": 153,
+   "form": "mātākāpís",
+   "gloss": "fish",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FISH"
+   ],
+   "p": 7,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 154,
+   "form": "mālū́p",
+   "gloss": "hunt",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "HUNT"
+   ],
+   "p": 7
+  },
+  {
+   "n": 155,
+   "form": "mōhāzā́b",
+   "gloss": "fight",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FIGHT"
+   ],
+   "p": 8
+  },
+  {
+   "n": 156,
+   "form": "ādādūmū́t",
+   "gloss": "1",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ONE"
+   ],
+   "p": 8
+  },
+  {
+   "n": 157,
+   "form": "dūsā́",
+   "gloss": "2",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "TWO"
+   ],
+   "p": 8
+  },
+  {
+   "n": 158,
+   "form": "tūrū́",
+   "gloss": "3",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "THREE"
+   ],
+   "p": 8
+  },
+  {
+   "n": 159,
+   "form": "sūpā́t",
+   "gloss": "4",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FOUR"
+   ],
+   "p": 8
+  },
+  {
+   "n": 160,
+   "form": "hāsū́b",
+   "gloss": "5",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FIVE"
+   ],
+   "p": 8
+  },
+  {
+   "n": 161,
+   "form": "būdā́, hāsū būdā́",
+   "gloss": "6",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SIX"
+   ],
+   "p": 8
+  },
+  {
+   "n": 162,
+   "form": "hāsūbídūsā́",
+   "gloss": "7",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SEVEN"
+   ],
+   "p": 8
+  },
+  {
+   "n": 163,
+   "form": "hāsūbítūrū́",
+   "gloss": "8",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "EIGHT"
+   ],
+   "p": 8
+  },
+  {
+   "n": 164,
+   "form": "hāsūbísūpā́t",
+   "gloss": "9",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "NINE"
+   ],
+   "p": 8
+  },
+  {
+   "n": 165,
+   "form": "shíd, íssít",
+   "gloss": "10",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "TEN"
+   ],
+   "p": 8
+  },
+  {
+   "n": 166,
+   "form": "māsūādzāwā́dz",
+   "gloss": "½",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 8
+  },
+  {
+   "n": 167,
+   "form": "dāhṓ",
+   "gloss": "part",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "PART"
+   ],
+   "p": 8
+  },
+  {
+   "n": 168,
+   "form": "hū́hū́l",
+   "gloss": "many",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "MANY"
+   ],
+   "p": 8,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 169,
+   "form": "dādōā́",
+   "gloss": "all",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "ALL"
+   ],
+   "p": 8
+  },
+  {
+   "n": 170,
+   "form": "ínídāhṓ",
+   "gloss": "few",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "FEW"
+   ],
+   "p": 8
+  },
+  {
+   "n": 171,
+   "form": "kāsa͡iā́n",
+   "gloss": "when",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WHEN"
+   ],
+   "p": 9
+  },
+  {
+   "n": 172,
+   "form": "ha͡imā́",
+   "gloss": "how many",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "p": 9,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 173,
+   "form": "ka͡iāsa͡í",
+   "gloss": "where",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WHERE"
+   ],
+   "p": 9
+  },
+  {
+   "n": 174,
+   "form": "ímā́, ímēlā́",
+   "gloss": "who",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WHO"
+   ],
+   "p": 9,
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 175,
+   "form": "āmísā́n",
+   "gloss": "north",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "NORTH"
+   ],
+   "p": 9
+  },
+  {
+   "n": 176,
+   "form": "rābāhā́n",
+   "gloss": "south",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "SOUTH"
+   ],
+   "p": 9
+  },
+  {
+   "n": 177,
+   "form": "da͡iā́",
+   "gloss": "east",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "EAST"
+   ],
+   "p": 9
+  },
+  {
+   "n": 178,
+   "form": "rāhū́d",
+   "gloss": "west",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WEST"
+   ],
+   "p": 9
+  },
+  {
+   "n": 179,
+   "form": "lūbāhḗng",
+   "gloss": "red",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "RED"
+   ],
+   "p": 9
+  },
+  {
+   "n": 180,
+   "form": "rísíla͡ó",
+   "gloss": "white",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "WHITE"
+   ],
+   "p": 9
+  },
+  {
+   "n": 181,
+   "form": "tābārā́k",
+   "gloss": "yellow",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "YELLOW"
+   ],
+   "p": 9
+  },
+  {
+   "n": 182,
+   "form": "mānga͡iā́h",
+   "gloss": "blue",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BLUE"
+   ],
+   "p": 9
+  },
+  {
+   "n": 183,
+   "form": "tūrūlích",
+   "gloss": "green",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "GREEN"
+   ],
+   "p": 9
+  },
+  {
+   "n": 184,
+   "form": "tūrūhū́l",
+   "gloss": "black",
+   "section": "Six Lists of Words from the Aboriginal Languages of Formosa",
+   "concepts": [
+    "BLACK"
+   ],
+   "p": 9
+  },
+  {
+   "n": 185,
+   "form": "ríā́k kālísū́",
+   "gloss": "Rice is good",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 186,
+   "form": "ha͡imā́ ālā́ō pa͡isū́",
+   "gloss": "how many fish have you?",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1952,
+    "y": 0.646,
+    "w": 0.623,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 187,
+   "form": "māhādzā́ sūpātā́ ālāō yākṓ",
+   "gloss": "I have four fish",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1736,
+    "y": 0.6623,
+    "w": 0.6446,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 188,
+   "form": "ínímārā́ ālā́ō yākṓ",
+   "gloss": "I have no fish",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1759,
+    "y": 0.6788,
+    "w": 0.6417,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 189,
+   "form": "sārāwān ma͡usa͡i mālū́p yākṓ",
+   "gloss": "to-morrow I will go hunting",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1759,
+    "y": 0.6788,
+    "w": 0.6417,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 190,
+   "form": "ōka͡ijíhā́ ínímālū́p yākṓ",
+   "gloss": "yesterday I went hunting",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1731,
+    "y": 0.6972,
+    "w": 0.6446,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 191,
+   "form": "sārāwā́n kāōsā mālū́p íssū́",
+   "gloss": "to-morrow he will go hunting",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1731,
+    "y": 0.7133,
+    "w": 0.6425,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 192,
+   "form": "yākō ma͡usa͡i mālū́p",
+   "gloss": "I am going hunting",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1726,
+    "y": 0.73,
+    "w": 0.6446,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 193,
+   "form": "ma͡usa͡i mārā́ō ālā́ō yākṓ",
+   "gloss": "I am going fishing",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1726,
+    "y": 0.73,
+    "w": 0.6446,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 194,
+   "form": "mākē yākānū́n yākṓ",
+   "gloss": "I am hungry",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1731,
+    "y": 0.7453,
+    "w": 0.644,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 195,
+   "form": "ma͡usa͡i pa͡isū́",
+   "gloss": "where are you going?",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1739,
+    "y": 0.7611,
+    "w": 0.6425,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 196,
+   "form": "ma͡usa͡i Pōlísíā́ yākṓ",
+   "gloss": "I am going to Posia",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1739,
+    "y": 0.7611,
+    "w": 0.6425,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 197,
+   "form": "sí Pōlísíā́ yākṓ",
+   "gloss": "I have been in Posia",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1716,
+    "y": 0.7769,
+    "w": 0.6446,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 198,
+   "form": "mūbízā́h hū́hū́l",
+   "gloss": "the sun is very hot",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1716,
+    "y": 0.7769,
+    "w": 0.6446,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 199,
+   "form": "kāsa͡iā́n pa͡ikā́ dūla͡í",
+   "gloss": "when will you start?",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1716,
+    "y": 0.7936,
+    "w": 0.6443,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 200,
+   "form": "sāsa͡i ínílā́",
+   "gloss": "how must I do?",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1716,
+    "y": 0.7936,
+    "w": 0.6443,
+    "h": 0.0132,
+    "approx": true
+   }
+  },
+  {
+   "n": 201,
+   "form": "ōkāzā́ kŏwā́s pōrēhā́t nākí ābā ínā́",
+   "gloss": "last year my father and mother died",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1718,
+    "y": 0.8095,
+    "w": 0.6433,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 202,
+   "form": "ōkāzā́ kŏwā́s pōrēhā́t nākí ābā́",
+   "gloss": "last year my father died",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1716,
+    "y": 0.8255,
+    "w": 0.6443,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 203,
+   "form": "pōzāhā́ ōzā́ng kŏwā́s pŏwríhāza͡í nākí ābā́",
+   "gloss": "my father will die next year",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1716,
+    "y": 0.8419,
+    "w": 0.6435,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 204,
+   "form": "ōkājíhā́ kāmōko͡ún ālā́ō yākṓ",
+   "gloss": "yesterday I ate fish",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 10,
+    "x": 0.1713,
+    "y": 0.8582,
+    "w": 0.643,
+    "h": 0.0132
+   }
+  },
+  {
+   "n": 205,
+   "form": "kākā́n ālā́ō yākṓ",
+   "gloss": "I am eating fish",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1782,
+    "y": 0.1572,
+    "w": 0.6432,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 206,
+   "form": "sārāwān kākāna͡i ālāō yākṓ",
+   "gloss": "to-morrow I will eat fish",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1782,
+    "y": 0.1572,
+    "w": 0.6432,
+    "h": 0.0134,
+    "approx": true
+   }
+  },
+  {
+   "n": 207,
+   "form": "ōkājíhā́ mōdo͡úch-o-dālūm yākṓ",
+   "gloss": "yesterday I drank tea (water?)",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1787,
+    "y": 0.1736,
+    "w": 0.6439,
+    "h": 0.0134,
+    "approx": true
+   }
+  },
+  {
+   "n": 208,
+   "form": "dādo͡úhō dālū́m yākṓ",
+   "gloss": "I am drinking water",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1776,
+    "y": 0.1903,
+    "w": 0.645,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 209,
+   "form": "sārāwān-ka-dādo͡úha͡í dālū́m",
+   "gloss": "to-morrow I will drink water",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1774,
+    "y": 0.206,
+    "w": 0.6452,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 210,
+   "form": "mōpūzā́ ha͡imū́",
+   "gloss": "you have come",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1789,
+    "y": 0.2236,
+    "w": 0.6414,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 211,
+   "form": "mo͡úsa͡i yāmí",
+   "gloss": "you are going",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1789,
+    "y": 0.2236,
+    "w": 0.6414,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 212,
+   "form": "mo͡úsa͡i lā́",
+   "gloss": "you wish to go",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1789,
+    "y": 0.2236,
+    "w": 0.6414,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 213,
+   "form": "o͡u ālo͡ú",
+   "gloss": "come again",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1766,
+    "y": 0.2385,
+    "w": 0.6445,
+    "h": 0.0134,
+    "approx": true
+   }
+  },
+  {
+   "n": 214,
+   "form": "nākḗ tādā́ō",
+   "gloss": "my knife",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 11,
+    "x": 0.1766,
+    "y": 0.2385,
+    "w": 0.6445,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 215,
+   "form": "níssūā tādā́ō",
+   "gloss": "your knife",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 11,
+    "x": 0.1787,
+    "y": 0.2547,
+    "w": 0.6252,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 216,
+   "form": "nímíssūā tādā́ō",
+   "gloss": "his knife",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 11,
+    "x": 0.1787,
+    "y": 0.2547,
+    "w": 0.6252,
+    "h": 0.0134
+   }
+  },
+  {
+   "n": 217,
+   "form": "nítā tādā́ō",
+   "gloss": "our knife",
+   "section": "Sentences from the Language of the Lek-whan.",
+   "box": {
+    "page": 11,
+    "x": 0.1787,
+    "y": 0.2547,
+    "w": 0.6252,
+    "h": 0.0134
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Austronesian",
+   "Northwest Formosan"
+  ],
+  "support": [
+   0.68,
+   0.4
+  ],
+  "concepts": 167,
+  "excluded": [],
+  "leading": {
+   "name": "Pazih F69",
+   "family": "Austronesian",
+   "z": 32.03
+  },
+  "candidates": [
+   {
+    "name": "Pazih F69",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Northwest Formosan",
+     "Pazeh-Kahabu"
+    ],
+    "z": 32.03,
+    "n": 80
+   },
+   {
+    "name": "Pazih LTs (Auran)",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Northwest Formosan",
+     "Pazeh-Kahabu"
+    ],
+    "z": 27.4,
+    "n": 81
+   },
+   {
+    "name": "PAZIH",
+    "db": "ASJP",
+    "family": "PAZIH",
+    "path": [
+     "PAZIH"
+    ],
+    "z": 22.52,
+    "n": 54
+   },
+   {
+    "name": "PAZEH",
+    "db": "ASJP",
+    "family": "PAZEH",
+    "path": [
+     "PAZEH"
+    ],
+    "z": 14.54,
+    "n": 26
+   },
+   {
+    "name": "AURAN_KULON_PAZEH",
+    "db": "ASJP",
+    "family": "AURAN_KULON_PAZEH",
+    "path": [
+     "AURAN_KULON_PAZEH"
+    ],
+    "z": 11.71,
+    "n": 24
+   },
+   {
+    "name": "SAISIYAT",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Northwest Formosan",
+     "Saisiyat"
+    ],
+    "z": 8.76,
+    "n": 24
+   },
+   {
+    "name": "TAAI_SAISIYAT",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Northwest Formosan",
+     "Saisiyat"
+    ],
+    "z": 8.19,
+    "n": 26
+   },
+   {
+    "name": "TUNGHO_SAISIYAT",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Northwest Formosan",
+     "Saisiyat"
+    ],
+    "z": 7.59,
+    "n": 26
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "all",
+    "form": "dādōā́",
+    "ref": "dadoa",
+    "d": 0.0
+   },
+   {
+    "concept": "big",
+    "form": "mātārū́",
+    "ref": "matarúʔ",
+    "d": 0.0
+   },
+   {
+    "concept": "bird",
+    "form": "a͡iā́m",
+    "ref": "aiam",
+    "d": 0.0
+   },
+   {
+    "concept": "black",
+    "form": "tūrūhū́l",
+    "ref": "turuheul",
+    "d": 0.0
+   },
+   {
+    "concept": "blood",
+    "form": "dāmū́h",
+    "ref": "damúʔ",
+    "d": 0.0
+   },
+   {
+    "concept": "breast",
+    "form": "zūbū́zū́b",
+    "ref": "zəbəzə́p",
+    "d": 0.0
+   },
+   {
+    "concept": "cloud",
+    "form": "rūlū́ng",
+    "ref": "rulung",
+    "d": 0.0
+   },
+   {
+    "concept": "cold",
+    "form": "lāmík",
+    "ref": "lamík",
+    "d": 0.0
+   },
+   {
+    "concept": "come",
+    "form": "mōpūzā́h",
+    "ref": "mupu:żáh",
+    "d": 0.0
+   },
+   {
+    "concept": "cry",
+    "form": "māngídz",
+    "ref": "mangidz",
+    "d": 0.0
+   },
+   {
+    "concept": "dog",
+    "form": "wādzū́",
+    "ref": "wadzu",
+    "d": 0.0
+   },
+   {
+    "concept": "ear",
+    "form": "sāng-írā́",
+    "ref": "sangera",
+    "d": 0.0
+   }
+  ]
+ },
+ "stats": {
+  "entries": 217,
+  "notes": 0,
+  "located": 69
+ },
+ "partial": null,
+ "relation": null
+}

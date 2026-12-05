@@ -1,0 +1,311 @@
+[
+ {
+  "key": "beothuk_leigh1834",
+  "ia": "jstor-1797690",
+  "leaves": [
+   12,
+   13,
+   14
+  ],
+  "n": 203,
+  "sample": 20,
+  "source_url": ""
+ },
+ {
+  "key": "brinton1892_southamerica",
+  "ia": "jstor-983209",
+  "leaves": [
+   21,
+   22,
+   23,
+   29,
+   30,
+   33,
+   39,
+   40,
+   41
+  ],
+  "n": 364,
+  "sample": 36,
+  "source_url": "https://archive.org/details/jstor-983209"
+ },
+ {
+  "key": "caddo_sibley1804",
+  "ia": "jstor-2449342",
+  "leaves": [
+   2,
+   3,
+   4
+  ],
+  "n": 260,
+  "sample": 26,
+  "source_url": "https://archive.org/details/jstor-2449342"
+ },
+ {
+  "key": "chinantec_barreda1730",
+  "ia": "jstor-983206",
+  "leaves": [
+   8,
+   9,
+   10
+  ],
+  "n": 100,
+  "sample": 15,
+  "source_url": "https://archive.org/details/jstor-983206"
+ },
+ {
+  "key": "crummell_sino1862",
+  "ia": "jstor-981531",
+  "leaves": [
+   3,
+   4
+  ],
+  "n": 79,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "dudley_arcano",
+  "ia": "",
+  "leaves": [
+   159
+  ],
+  "n": 70,
+  "sample": 15,
+  "source_url": "https://www.digitale-sammlungen.de/view/bsb00084102?page=159"
+ },
+ {
+  "key": "garifuna_galindo1833",
+  "ia": "jstor-1797617",
+  "leaves": [
+   1,
+   2
+  ],
+  "n": 27,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "kavalan_collingwood1868",
+  "ia": "jstor-3014253",
+  "leaves": [
+   10,
+   11
+  ],
+  "n": 127,
+  "sample": 15,
+  "source_url": "https://archive.org/details/jstor-3014253"
+ },
+ {
+  "key": "lhotsky1839",
+  "ia": "jstor-1797719",
+  "leaves": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "n": 421,
+  "sample": 40,
+  "source_url": "https://archive.org/details/jstor-1797719"
+ },
+ {
+  "key": "limbu_campbell1869",
+  "ia": "jstor-3014347",
+  "leaves": [
+   14,
+   15,
+   16
+  ],
+  "n": 316,
+  "sample": 31,
+  "source_url": "https://archive.org/details/jstor-3014347"
+ },
+ {
+  "key": "matagalpa_brinton1895",
+  "ia": "jstor-982898",
+  "leaves": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "n": 209,
+  "sample": 20,
+  "source_url": "https://archive.org/details/jstor-982898"
+ },
+ {
+  "key": "mazatec_huautla1892",
+  "ia": "jstor-983207",
+  "leaves": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "n": 127,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "meriam_usj1834",
+  "ia": "in.ernet.dli.2015.21628",
+  "leaves": [
+   210
+  ],
+  "n": 68,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "mosquito_siebarger1891",
+  "ia": "jstor-983010",
+  "leaves": [
+   2,
+   3,
+   4
+  ],
+  "n": 75,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "orinoco_montolieu",
+  "ia": "jstor-658385",
+  "leaves": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "n": 253,
+  "sample": 25,
+  "source_url": "https://archive.org/details/jstor-658385"
+ },
+ {
+  "key": "pope_creek1792",
+  "ia": "cf-00001558",
+  "leaves": [
+   59,
+   60
+  ],
+  "n": 86,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "selknam_segers1892",
+  "ia": "jstor-983176",
+  "leaves": [
+   4,
+   5
+  ],
+  "n": 84,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "soqotri_wellsted1835",
+  "ia": "jstor-1797874",
+  "leaves": [
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105
+  ],
+  "n": 236,
+  "sample": 23,
+  "source_url": "https://archive.org/details/jstor-1797874"
+ },
+ {
+  "key": "steere_formosa1874",
+  "ia": "jstor-196353",
+  "leaves": [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "n": 1093,
+  "sample": 40,
+  "source_url": ""
+ },
+ {
+  "key": "swahili_masury1844",
+  "ia": "jstor-25057934",
+  "leaves": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "n": 309,
+  "sample": 30,
+  "source_url": ""
+ },
+ {
+  "key": "timor_hogendorp",
+  "ia": "verhandelingenva21780bata",
+  "leaves": [
+   162,
+   163,
+   164,
+   165
+  ],
+  "n": 107,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "tobian_pickering1846",
+  "ia": "jstor-25057933",
+  "leaves": [
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "n": 226,
+  "sample": 22,
+  "source_url": ""
+ },
+ {
+  "key": "trumpp_kafir1862",
+  "ia": "jstor-25228711",
+  "leaves": [
+   14,
+   23,
+   24,
+   25,
+   26
+  ],
+  "n": 194,
+  "sample": 19,
+  "source_url": ""
+ }
+]

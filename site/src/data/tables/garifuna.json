@@ -448,7 +448,196 @@
    "section": "CARIB VOCABULARY."
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 14,
+  "excluded": [],
+  "leading": {
+   "name": "Kali'na",
+   "family": "Cariban",
+   "z": 4.38
+  },
+  "candidates": [
+   {
+    "name": "Kali'na",
+    "db": "Lexibank",
+    "family": "Cariban",
+    "path": [
+     "Cariban",
+     "Guianan",
+     "Galibi Carib"
+    ],
+    "z": 4.38,
+    "n": 12
+   },
+   {
+    "name": "Garifuna",
+    "db": "Lexibank",
+    "family": "Arawakan",
+    "path": [
+     "Arawakan",
+     "Caribbean Arawakan",
+     "Antillean Arawakan",
+     "Ineric"
+    ],
+    "z": 3.98,
+    "n": 10
+   },
+   {
+    "name": "Piapoco",
+    "db": "Lexibank",
+    "family": "Arawakan",
+    "path": [
+     "Arawakan",
+     "Japura-Colombia",
+     "Nuclear Japura-Colombia",
+     "Northeast Japura-Colombia"
+    ],
+    "z": 3.84,
+    "n": 10
+   },
+   {
+    "name": "Kariña",
+    "db": "Lexibank",
+    "family": "Cariban",
+    "path": [
+     "Cariban",
+     "Guianan",
+     "Galibi Carib"
+    ],
+    "z": 3.75,
+    "n": 11
+   },
+   {
+    "name": "BIJIM",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Benue-Congo Plateau"
+    ],
+    "z": 3.64,
+    "n": 10
+   },
+   {
+    "name": "MAYOGO_4",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "North Volta-Congo",
+     "Cameroun-Ubangian"
+    ],
+    "z": 3.56,
+    "n": 10
+   },
+   {
+    "name": "Pacahuara",
+    "db": "Lexibank",
+    "family": "Pano-Tacanan",
+    "path": [
+     "Pano-Tacanan",
+     "Panoan",
+     "Mainline Pano",
+     "Pano Nawa"
+    ],
+    "z": 3.28,
+    "n": 11
+   },
+   {
+    "name": "SANGO_3",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "North Volta-Congo",
+     "Cameroun-Ubangian"
+    ],
+    "z": 3.25,
+    "n": 10
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "sea",
+    "form": "Barana",
+    "ref": "palana",
+    "d": 0.0
+   },
+   {
+    "concept": "water",
+    "form": "Duna",
+    "ref": "tuna",
+    "d": 0.0
+   },
+   {
+    "concept": "canoe",
+    "form": "Gureira",
+    "ref": "kuliyala",
+    "d": 0.25
+   },
+   {
+    "concept": "fire",
+    "form": "Wat",
+    "ref": "wa'to",
+    "d": 0.25
+   },
+   {
+    "concept": "sun",
+    "form": "Wello",
+    "ref": "weyu",
+    "d": 0.25
+   },
+   {
+    "concept": "tree",
+    "form": "Güegüe",
+    "ref": "kupii",
+    "d": 0.25
+   },
+   {
+    "concept": "island",
+    "form": "Ubau",
+    "ref": "pa’u",
+    "d": 0.33
+   },
+   {
+    "concept": "star",
+    "form": "Wuruguma",
+    "ref": "siliko",
+    "d": 0.38
+   },
+   {
+    "concept": "foot",
+    "form": "Ugudi",
+    "ref": "-pupulu",
+    "d": 0.5
+   },
+   {
+    "concept": "i",
+    "form": "Bíama",
+    "ref": "awu",
+    "d": 0.5
+   },
+   {
+    "concept": "hand",
+    "form": "Wajap",
+    "ref": "-ainalɨ",
+    "d": 0.8
+   },
+   {
+    "concept": "head",
+    "form": "Waichic",
+    "ref": "-upupo",
+    "d": 0.8
+   }
+  ]
+ },
  "stats": {
   "entries": 27,
   "notes": 1,

@@ -1757,7 +1757,198 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Austronesian",
+   "Malayo-Polynesian"
+  ],
+  "support": [
+   1.0,
+   0.37
+  ],
+  "concepts": 60,
+  "excluded": [],
+  "leading": {
+   "name": "Kavalan F69",
+   "family": "Austronesian",
+   "z": 12.52
+  },
+  "candidates": [
+   {
+    "name": "Kavalan F69",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "East Formosan",
+     "Northern East Formosan",
+     "Kavalan"
+    ],
+    "z": 12.52,
+    "n": 25
+   },
+   {
+    "name": "Kavalan LTs",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "East Formosan",
+     "Northern East Formosan",
+     "Kavalan"
+    ],
+    "z": 9.25,
+    "n": 25
+   },
+   {
+    "name": "Basay L04",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "East Formosan",
+     "Northern East Formosan",
+     "Basay"
+    ],
+    "z": 8.92,
+    "n": 23
+   },
+   {
+    "name": "Paiwan (Kulalao F82)",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Paiwan"
+    ],
+    "z": 8.47,
+    "n": 25
+   },
+   {
+    "name": "Puyuma (Chihpen F69)",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Puyuma"
+    ],
+    "z": 8.34,
+    "n": 25
+   },
+   {
+    "name": "Paiwan (Tjatjigel Egli)",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Paiwan"
+    ],
+    "z": 8.09,
+    "n": 25
+   },
+   {
+    "name": "Amis (Central)",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "East Formosan",
+     "Central East Formosan",
+     "Amis"
+    ],
+    "z": 7.85,
+    "n": 24
+   },
+   {
+    "name": "Central Amis",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "East Formosan",
+     "Central East Formosan",
+     "Amis"
+    ],
+    "z": 7.59,
+    "n": 23
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "eight",
+    "form": "Ah-roo (",
+    "ref": "aru",
+    "d": 0.0
+   },
+   {
+    "concept": "fire",
+    "form": "ra-mah",
+    "ref": "ramah",
+    "d": 0.0
+   },
+   {
+    "concept": "five",
+    "form": "Lémah (",
+    "ref": "lima",
+    "d": 0.0
+   },
+   {
+    "concept": "hand",
+    "form": "roo-kahp",
+    "ref": "rukap",
+    "d": 0.0
+   },
+   {
+    "concept": "mother",
+    "form": "te-na",
+    "ref": "tí:naʔ",
+    "d": 0.0
+   },
+   {
+    "concept": "six",
+    "form": "In-um [M",
+    "ref": "unum",
+    "d": 0.0
+   },
+   {
+    "concept": "wind",
+    "form": "var-lee",
+    "ref": "vari",
+    "d": 0.0
+   },
+   {
+    "concept": "tooth",
+    "form": "bun-ga-rôu [M.]",
+    "ref": "bangarao",
+    "d": 0.12
+   },
+   {
+    "concept": "nose",
+    "form": "hoo-nôong [M.]",
+    "ref": "unung",
+    "d": 0.17
+   },
+   {
+    "concept": "dog",
+    "form": "wah soo [J.]",
+    "ref": "wasu",
+    "d": 0.2
+   },
+   {
+    "concept": "four",
+    "form": "Soó-pah",
+    "ref": "supat",
+    "d": 0.2
+   },
+   {
+    "concept": "nine",
+    "form": "Sē-wa [J.]",
+    "ref": "siwa",
+    "d": 0.2
+   }
+  ]
+ },
  "stats": {
   "entries": 127,
   "notes": 5,

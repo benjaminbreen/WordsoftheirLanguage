@@ -313,6 +313,7 @@ def main():
     ann = load_annotations()
     hn = herbert_notes()
     ident = {v["id"]: v for v in json.load(open("out/site/data.json"))["vocabularies"]}
+    ident_extra = json.load(open("data/site/ident_extra.json", encoding="utf-8")) if os.path.exists("data/site/ident_extra.json") else {}
     meta = pl.read_parquet("data/work/meta.parquet")
     md = {r["tcp_id"]: r for r in meta.iter_rows(named=True)}
     catalog, search = [], []
@@ -340,12 +341,18 @@ def main():
                                 relation=None, partial=False, status=None))
             continue
         rows = list(csv.DictReader(open(c["csv"] + ".entries.csv", encoding="utf-8")))
+        gloss_en = {}
+        if os.path.exists(f"data/site/gloss_en/{tid}.json"):
+            gloss_en = json.load(open(f"data/site/gloss_en/{tid}.json", encoding="utf-8"))
         note_counts = collections.Counter((r.get("note") or "").strip() for r in rows)
         scan = json.load(open(f"data/site/scans/{tid}.json"))
         boxes = scan["boxes"]
         # trim scan pages without matches at the ends
         used = sorted({b["page"] for b in boxes.values()}) or [0]
         keep = list(range(used[0], used[-1] + 1))
+        entry_pages = scan.get("entry_pages") or {}
+        if entry_pages:  # pages known per entry without line boxes: keep every page
+            keep = list(range(len(scan["pages"])))
         remap = {p: i for i, p in enumerate(keep)}
         pages = [dict(leaf=scan["pages"][p]["leaf"], w=scan["pages"][p]["w"], h=scan["pages"][p]["h"],
                       sm=scan["pages"][p]["img"]["900"], lg=scan["pages"][p]["img"]["1800"]) for p in keep]
@@ -368,9 +375,14 @@ def main():
                 heads.append(sec)
             if not printed_head:
                 e["section"] = ""
-            cs = sorted(cm(g))
+            g_en = gloss_en.get(g)
+            if g_en:
+                e["trans"] = g_en
+            cs = sorted(cm((g_en or g).rstrip(" ?")))
             if cs:
                 e["concepts"] = cs
+            if str(i) in entry_pages:
+                e["p"] = remap[entry_pages[str(i)]]
             b = boxes.get(str(i))
             if b and b["page"] in remap:
                 x, y, w, h = b["box"]
@@ -396,6 +408,8 @@ def main():
             entries.append(e)
         interpolate(entries, pages)
         idv = ident.get(c["ident"]) if c.get("ident") else None
+        if not idv and tid in ident_extra:
+            idv = dict(ident=ident_extra[tid], excluded=[])
         idn = None
         if idv:
             i_ = idv["ident"]
@@ -433,6 +447,9 @@ def main():
                             status=idn["status"] if idn else None))
         for e in entries:
             search.append([tid, e["n"], e["form"], e["gloss"], fold(e["form"]), fold(e["gloss"]), ",".join(e.get("concepts", []))])
+    for f in glob.glob(f"{OUT}/tables/*.json"):  # tables no longer in the catalogue
+        if os.path.basename(f)[:-5] not in T:
+            os.remove(f)
     catalog.sort(key=lambda r: r["printed"])
     json.dump(catalog, open(f"{OUT}/catalog.json", "w"), ensure_ascii=False, indent=1)
     # The search index is built by the site itself (site/src/pages/data/index.json.ts).

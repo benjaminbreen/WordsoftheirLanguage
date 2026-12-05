@@ -14,7 +14,7 @@
     "900": "/scans/pope/0059-900.webp",
     "1800": "/scans/pope/0059-1800.webp"
    },
-   "score": 4
+   "score": 0
   },
   {
    "leaf": 60,
@@ -24,7 +24,7 @@
     "900": "/scans/pope/0060-900.webp",
     "1800": "/scans/pope/0060-1800.webp"
    },
-   "score": 28
+   "score": 0
   }
  ],
  "boxes": {
@@ -778,8 +778,8 @@
   },
   "6": {
    "page": 0,
-   "score": 89,
-   "form_score": 78,
+   "score": 90,
+   "form_score": 80,
    "box": [
     0.2575,
     0.7319,
@@ -800,8 +800,8 @@
   },
   "4": {
    "page": 0,
-   "score": 65,
-   "form_score": 61,
+   "score": 68,
+   "form_score": 67,
    "box": [
     0.2592,
     0.7013,

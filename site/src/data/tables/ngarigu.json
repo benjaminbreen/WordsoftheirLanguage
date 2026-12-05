@@ -2489,7 +2489,203 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Pama-Nyungan",
+   "Southeastern Pama-Nyungan",
+   "New South Wales Pama-Nyungan",
+   "Yuin-Kuri",
+   "Yuin",
+   "Northern Inland Yuin"
+  ],
+  "support": [
+   0.93,
+   0.93,
+   0.93,
+   0.93,
+   0.93,
+   0.55
+  ],
+  "concepts": 110,
+  "excluded": [],
+  "leading": {
+   "name": "Gundungurra",
+   "family": "Pama-Nyungan",
+   "z": 7.9
+  },
+  "candidates": [
+   {
+    "name": "Gundungurra",
+    "db": "Lexibank",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "Southeastern Pama-Nyungan",
+     "New South Wales Pama-Nyungan",
+     "Yuin-Kuri"
+    ],
+    "z": 7.9,
+    "n": 66
+   },
+   {
+    "name": "Ngunawal",
+    "db": "Lexibank",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "Southeastern Pama-Nyungan",
+     "New South Wales Pama-Nyungan",
+     "Yuin-Kuri"
+    ],
+    "z": 7.46,
+    "n": 61
+   },
+   {
+    "name": "NGARIGU",
+    "db": "ASJP",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "Southeastern Pama-Nyungan",
+     "New South Wales Pama-Nyungan",
+     "Yuin-Kuri"
+    ],
+    "z": 7.43,
+    "n": 17
+   },
+   {
+    "name": "Ngarigu",
+    "db": "Lexibank",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "Southeastern Pama-Nyungan",
+     "New South Wales Pama-Nyungan",
+     "Yuin-Kuri"
+    ],
+    "z": 5.79,
+    "n": 64
+   },
+   {
+    "name": "CAMBERRA_LANGUAGE",
+    "db": "ASJP",
+    "family": "CAMBERRA_LANGUAGE",
+    "path": [
+     "CAMBERRA_LANGUAGE"
+    ],
+    "z": 5.14,
+    "n": 16
+   },
+   {
+    "name": "OMEO",
+    "db": "ASJP",
+    "family": "OMEO",
+    "path": [
+     "OMEO"
+    ],
+    "z": 4.4,
+    "n": 13
+   },
+   {
+    "name": "THAWA",
+    "db": "ASJP",
+    "family": "THAWA",
+    "path": [
+     "THAWA"
+    ],
+    "z": 4.22,
+    "n": 12
+   },
+   {
+    "name": "Ngawun",
+    "db": "Lexibank",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "Paman",
+     "Mayabic",
+     "Nuclear Mayabic"
+    ],
+    "z": 4.07,
+    "n": 50
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "boy",
+    "form": "Bubel",
+    "ref": "boobal",
+    "d": 0.0
+   },
+   {
+    "concept": "crow",
+    "form": "Wagulin",
+    "ref": "wagålin",
+    "d": 0.0
+   },
+   {
+    "concept": "eye",
+    "form": "Mekeleit ?",
+    "ref": "Migillait",
+    "d": 0.0
+   },
+   {
+    "concept": "swan",
+    "form": "Goniak",
+    "ref": "gi-nyug",
+    "d": 0.0
+   },
+   {
+    "concept": "frog",
+    "form": "Yerrigereit",
+    "ref": "dyirra-gåra-d",
+    "d": 0.1
+   },
+   {
+    "concept": "hand",
+    "form": "Moranga",
+    "ref": "murranga",
+    "d": 0.14
+   },
+   {
+    "concept": "moon",
+    "form": "Kabatá",
+    "ref": "Cubbadang",
+    "d": 0.14
+   },
+   {
+    "concept": "beard",
+    "form": "Yarang",
+    "ref": "yar-rang",
+    "d": 0.17
+   },
+   {
+    "concept": "cold",
+    "form": "Karet",
+    "ref": "Carretta",
+    "d": 0.17
+   },
+   {
+    "concept": "tongue",
+    "form": "Talang",
+    "ref": "Darline",
+    "d": 0.17
+   },
+   {
+    "concept": "belly",
+    "form": "Bindi",
+    "ref": "bendy",
+    "d": 0.2
+   },
+   {
+    "concept": "fire",
+    "form": "Kembi",
+    "ref": "canbe",
+    "d": 0.2
+   }
+  ]
+ },
  "stats": {
   "entries": 164,
   "notes": 2,

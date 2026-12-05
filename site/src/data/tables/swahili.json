@@ -4722,7 +4722,224 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Atlantic-Congo",
+   "Volta-Congo",
+   "Benue-Congo",
+   "Bantoid",
+   "Southern Bantoid",
+   "Narrow Bantu",
+   "East Bantu",
+   "Northeast Savanna Bantu",
+   "Northeast Coastal Bantu",
+   "Coastal NEC Bantu",
+   "Sabaki-Swahili",
+   "Swahili (G.40)"
+  ],
+  "support": [
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.92,
+   0.92,
+   0.73,
+   0.6,
+   0.58
+  ],
+  "concepts": 192,
+  "excluded": [],
+  "leading": {
+   "name": "Swahili",
+   "family": "Atlantic-Congo",
+   "z": 23.48
+  },
+  "candidates": [
+   {
+    "name": "Swahili",
+    "db": "Lexibank",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 23.48,
+    "n": 156
+   },
+   {
+    "name": "Swahili",
+    "db": "Lexibank",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 14.21,
+    "n": 70
+   },
+   {
+    "name": "SWAHILI",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 10.45,
+    "n": 36
+   },
+   {
+    "name": "Shoa Arabic",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Central Semitic"
+    ],
+    "z": 9.83,
+    "n": 61
+   },
+   {
+    "name": "G42d_Unguja",
+    "db": "Lexibank",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 9.53,
+    "n": 35
+   },
+   {
+    "name": "G43_Kae",
+    "db": "Lexibank",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 9.19,
+    "n": 33
+   },
+   {
+    "name": "G42a_Amu",
+    "db": "Lexibank",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 9.11,
+    "n": 35
+   },
+   {
+    "name": "E72a_Giryama",
+    "db": "Lexibank",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 8.25,
+    "n": 35
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "banana",
+    "form": "Dese",
+    "ref": "ndizi",
+    "d": 0.0
+   },
+   {
+    "concept": "beard",
+    "form": "Davu",
+    "ref": "ndevu",
+    "d": 0.0
+   },
+   {
+    "concept": "bird",
+    "form": "Daga",
+    "ref": "ndege",
+    "d": 0.0
+   },
+   {
+    "concept": "bring",
+    "form": "Lette",
+    "ref": "-leta",
+    "d": 0.0
+   },
+   {
+    "concept": "chair",
+    "form": "Kete",
+    "ref": "kiti",
+    "d": 0.0
+   },
+   {
+    "concept": "cheap",
+    "form": "Rahese",
+    "ref": "rahisi",
+    "d": 0.0
+   },
+   {
+    "concept": "chicken",
+    "form": "Coo-ko",
+    "ref": "kuku",
+    "d": 0.0
+   },
+   {
+    "concept": "chin",
+    "form": "Cādavu",
+    "ref": "kidevu",
+    "d": 0.0
+   },
+   {
+    "concept": "clean",
+    "form": "Sāfā",
+    "ref": "safi",
+    "d": 0.0
+   },
+   {
+    "concept": "clock",
+    "form": "Sā",
+    "ref": "saa",
+    "d": 0.0
+   },
+   {
+    "concept": "cold",
+    "form": "Bāre-de",
+    "ref": "baridi",
+    "d": 0.0
+   },
+   {
+    "concept": "cover",
+    "form": "Feneka",
+    "ref": "-funika",
+    "d": 0.0
+   }
+  ]
+ },
  "stats": {
   "entries": 309,
   "notes": 4,

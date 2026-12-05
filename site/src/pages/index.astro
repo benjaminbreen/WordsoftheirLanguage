@@ -22,14 +22,14 @@ const regionCount = (r: string) => tables.filter((t) => t.region === r).length;
 <Base nav="tables">
   <section class="wrap intro">
     <div class="intro-text">
-      <h1>Word lists from the first age of print</h1>
-      <p>Travellers, missionaries and merchants printed the words of the languages they met, usually as a short table tucked into a voyage account. Each table here appears as it was printed, beside a careful transcription, so the forms can be read, searched and compared.</p>
+      <h1>Early word lists of the world's languages</h1>
+      <p>Travellers, missionaries and merchants wrote down the words of the languages they met, in voyage accounts, journals and manuscripts. Each list here appears on its original page, beside a careful transcription, so the forms can be read, searched and compared.</p>
     </div>
     <dl class="mono stats">
       <div><dt>Tables</dt><dd>{totals.tables}</dd></div>
       <div><dt>Languages</dt><dd>{totals.languages}</dd></div>
       <div><dt>Entries</dt><dd>{totals.entries.toLocaleString("en")}</dd></div>
-      <div><dt>Printed</dt><dd>{totals.first}–{totals.last}</dd></div>
+      <div><dt>Dates</dt><dd>{totals.first}–{totals.last}</dd></div>
     </dl>
   </section>
 

@@ -121,7 +121,7 @@
   },
   {
    "n": 4,
-   "form": "Chuloehawſo",
+   "form": "Chuloehawjo",
    "gloss": "the mad Lightwood",
    "section": "Catalogue of Indian Words",
    "box": {
@@ -162,7 +162,7 @@
   },
   {
    "n": 6,
-   "form": "Mecohawſo",
+   "form": "Mecohawjo",
    "gloss": "the mad King",
    "section": "Catalogue of Indian Words",
    "box": {
@@ -1088,6 +1088,13 @@
     "y": 0.3156,
     "w": 0.101,
     "h": 0.01
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed Ilklo (lk as in 'Hippo ilk Meco'); low-resolution bitonal scan",
+    "compare": null,
+    "checked": false
    }
   },
   {
@@ -1542,10 +1549,198 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Muskogean"
+  ],
+  "support": [
+   1.0
+  ],
+  "concepts": 45,
+  "excluded": [],
+  "leading": {
+   "name": "CREEK",
+   "family": "Muskogean",
+   "z": 7.35
+  },
+  "candidates": [
+   {
+    "name": "CREEK",
+    "db": "ASJP",
+    "family": "Muskogean",
+    "path": [
+     "Muskogean",
+     "Creek"
+    ],
+    "z": 7.35,
+    "n": 14
+   },
+   {
+    "name": "Alabama",
+    "db": "Lexibank",
+    "family": "Muskogean",
+    "path": [
+     "Muskogean",
+     "Alabaman-Koasati",
+     "Alabama"
+    ],
+    "z": 4.65,
+    "n": 17
+   },
+   {
+    "name": "KONERAWSCH",
+    "db": "ASJP",
+    "family": "Mombum-Koneraw",
+    "path": [
+     "Mombum-Koneraw",
+     "Koneraw"
+    ],
+    "z": 4.15,
+    "n": 14
+   },
+   {
+    "name": "MUNIWARA",
+    "db": "ASJP",
+    "family": "Nuclear Torricelli",
+    "path": [
+     "Nuclear Torricelli",
+     "Marienberg",
+     "Mandi-Muniwara",
+     "Juwal"
+    ],
+    "z": 3.96,
+    "n": 14
+   },
+   {
+    "name": "ALABAMA",
+    "db": "ASJP",
+    "family": "Muskogean",
+    "path": [
+     "Muskogean",
+     "Alabaman-Koasati",
+     "Alabama"
+    ],
+    "z": 3.88,
+    "n": 14
+   },
+   {
+    "name": "KOASATI",
+    "db": "ASJP",
+    "family": "Muskogean",
+    "path": [
+     "Muskogean",
+     "Alabaman-Koasati",
+     "Koasati"
+    ],
+    "z": 3.78,
+    "n": 15
+   },
+   {
+    "name": "Jurúna",
+    "db": "Lexibank",
+    "family": "Tupian",
+    "path": [
+     "Tupian",
+     "Eastern Tupian",
+     "Jurunic",
+     "Yudja"
+    ],
+    "z": 3.66,
+    "n": 15
+   },
+   {
+    "name": "AGOI",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Delta Cross"
+    ],
+    "z": 3.42,
+    "n": 9
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "blood",
+    "form": "Chautee",
+    "ref": "Cati",
+    "d": 0.0
+   },
+   {
+    "concept": "dog",
+    "form": "Epha",
+    "ref": "ifa",
+    "d": 0.0
+   },
+   {
+    "concept": "fire",
+    "form": "Toatka",
+    "ref": "totka",
+    "d": 0.0
+   },
+   {
+    "concept": "star",
+    "form": "Cocheechumba",
+    "ref": "koCaCampa",
+    "d": 0.0
+   },
+   {
+    "concept": "tree",
+    "form": "Ittee",
+    "ref": "ito",
+    "d": 0.0
+   },
+   {
+    "concept": "woman",
+    "form": "Hoakta",
+    "ref": "hokti",
+    "d": 0.0
+   },
+   {
+    "concept": "bird",
+    "form": "Fuſwaw",
+    "ref": "foswa",
+    "d": 0.17
+   },
+   {
+    "concept": "man",
+    "form": "Honuntauchee",
+    "ref": "honanwa",
+    "d": 0.38
+   },
+   {
+    "concept": "eye",
+    "form": "Toatloa",
+    "ref": "toLwa",
+    "d": 0.4
+   },
+   {
+    "concept": "black",
+    "form": "Iſtee Luſte",
+    "ref": "lasti",
+    "d": 0.44
+   },
+   {
+    "concept": "red",
+    "form": "Iſte Chautee",
+    "ref": "Cati",
+    "d": 0.5
+   },
+   {
+    "concept": "sun",
+    "form": "Netta Haſſee",
+    "ref": "hasi",
+    "d": 0.5
+   }
+  ]
+ },
  "stats": {
   "entries": 86,
-  "notes": 31,
+  "notes": 32,
   "located": 82
  },
  "partial": null,

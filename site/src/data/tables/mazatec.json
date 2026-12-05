@@ -2015,7 +2015,195 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Otomanguean"
+  ],
+  "support": [
+   1.0
+  ],
+  "concepts": 110,
+  "excluded": [],
+  "leading": {
+   "name": "MAZATEC_CHIQUIHUITLAN",
+   "family": "Otomanguean",
+   "z": 6.03
+  },
+  "candidates": [
+   {
+    "name": "MAZATEC_CHIQUIHUITLAN",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Popoloca-Zapotecan",
+     "Popolocan-Mazatecan"
+    ],
+    "z": 6.03,
+    "n": 36
+   },
+   {
+    "name": "SAN_PEDRO_IXCATLAN",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Popoloca-Zapotecan",
+     "Popolocan-Mazatecan"
+    ],
+    "z": 4.72,
+    "n": 35
+   },
+   {
+    "name": "SAN_JERONIMO_TECOATL",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Popoloca-Zapotecan",
+     "Popolocan-Mazatecan"
+    ],
+    "z": 4.09,
+    "n": 16
+   },
+   {
+    "name": "HUAUTLA_DE_JIMENEZ",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Popoloca-Zapotecan",
+     "Popolocan-Mazatecan"
+    ],
+    "z": 3.91,
+    "n": 19
+   },
+   {
+    "name": "CHAYAHUITA",
+    "db": "ASJP",
+    "family": "Cahuapanan",
+    "path": [
+     "Cahuapanan",
+     "Shawi"
+    ],
+    "z": 3.89,
+    "n": 19
+   },
+   {
+    "name": "CADDO",
+    "db": "ASJP",
+    "family": "Caddoan",
+    "path": [
+     "Caddoan",
+     "Caddo"
+    ],
+    "z": 3.82,
+    "n": 20
+   },
+   {
+    "name": "PROTO_KAWAPANAN",
+    "db": "ASJP",
+    "family": "PROTO_KAWAPANAN",
+    "path": [
+     "PROTO_KAWAPANAN"
+    ],
+    "z": 3.78,
+    "n": 14
+   },
+   {
+    "name": "YAKOMA",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "North Volta-Congo",
+     "Cameroun-Ubangian"
+    ],
+    "z": 3.54,
+    "n": 15
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "egg",
+    "form": "cho'",
+    "ref": "Ch~o",
+    "d": 0.0
+   },
+   {
+    "concept": "man",
+    "form": "chii",
+    "ref": "Ca",
+    "d": 0.0
+   },
+   {
+    "concept": "moon",
+    "form": "sa",
+    "ref": "sa",
+    "d": 0.0
+   },
+   {
+    "concept": "red",
+    "form": "ini",
+    "ref": "7ani",
+    "d": 0.0
+   },
+   {
+    "concept": "woman",
+    "form": "chu",
+    "ref": "Ch~u*",
+    "d": 0.0
+   },
+   {
+    "concept": "yellow",
+    "form": "sine",
+    "ref": "sine",
+    "d": 0.0
+   },
+   {
+    "concept": "nose",
+    "form": "nitu",
+    "ref": "nd~eth~u*",
+    "d": 0.2
+   },
+   {
+    "concept": "thou",
+    "form": "gahye'",
+    "ref": "ng~aye",
+    "d": 0.2
+   },
+   {
+    "concept": "cloud",
+    "form": "ifi",
+    "ref": "yufi",
+    "d": 0.25
+   },
+   {
+    "concept": "stone",
+    "form": "noyo",
+    "ref": "ndy$o7o",
+    "d": 0.25
+   },
+   {
+    "concept": "tooth",
+    "form": "niiyu",
+    "ref": "ne5u",
+    "d": 0.25
+   },
+   {
+    "concept": "fire",
+    "form": "nii",
+    "ref": "nd~i7i",
+    "d": 0.33
+   }
+  ]
+ },
  "stats": {
   "entries": 127,
   "notes": 3,

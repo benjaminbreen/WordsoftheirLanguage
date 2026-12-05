@@ -84,6 +84,10 @@
    "form": "Essa.",
    "gloss": "Eén",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "one",
+   "concepts": [
+    "ONE"
+   ],
    "box": {
     "page": 0,
     "x": 0.4305,
@@ -98,6 +102,10 @@
    "form": "Noua.",
    "gloss": "Twéé",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "two",
+   "concepts": [
+    "TWO"
+   ],
    "box": {
     "page": 0,
     "x": 0.2491,
@@ -112,8 +120,9 @@
    "form": "Fenou.",
    "gloss": "Drie",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "three",
    "concepts": [
-    "DRY"
+    "THREE"
    ],
    "box": {
     "page": 0,
@@ -128,6 +137,10 @@
    "form": "Haa.",
    "gloss": "Vier",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "four",
+   "concepts": [
+    "FOUR"
+   ],
    "box": {
     "page": 0,
     "x": 0.2491,
@@ -141,6 +154,10 @@
    "form": "Nima.",
    "gloss": "Vyf",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "five",
+   "concepts": [
+    "FIVE"
+   ],
    "box": {
     "page": 0,
     "x": 0.5743,
@@ -154,6 +171,10 @@
    "form": "Ney.",
    "gloss": "Zes",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "six",
+   "concepts": [
+    "SIX"
+   ],
    "box": {
     "page": 0,
     "x": 0.2509,
@@ -168,6 +189,10 @@
    "form": "Itou.",
    "gloss": "Zeven",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "seven",
+   "concepts": [
+    "SEVEN"
+   ],
    "box": {
     "page": 0,
     "x": 0.2509,
@@ -181,6 +206,10 @@
    "form": "Fanou.",
    "gloss": "Acht",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "eight",
+   "concepts": [
+    "EIGHT"
+   ],
    "box": {
     "page": 0,
     "x": 0.5743,
@@ -194,6 +223,10 @@
    "form": "Senauu",
    "gloss": "Negen",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "nine",
+   "concepts": [
+    "NINE"
+   ],
    "box": {
     "page": 0,
     "x": 0.2517,
@@ -205,7 +238,7 @@
    "note": {
     "kind": "compare",
     "label": "Note",
-    "text": "no final stop printed; long s (ſ) normalised to s",
+    "text": "no final stop printed",
     "compare": null,
     "checked": false
    }
@@ -215,6 +248,10 @@
    "form": "Boua essa.",
    "gloss": "Tien",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "ten",
+   "concepts": [
+    "TEN"
+   ],
    "box": {
     "page": 0,
     "x": 0.5766,
@@ -228,6 +265,10 @@
    "form": "Boua essa messa:",
    "gloss": "Elf",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "eleven",
+   "concepts": [
+    "ELEVEN"
+   ],
    "box": {
     "page": 0,
     "x": 0.5766,
@@ -241,6 +282,10 @@
    "form": "Boua essa noua &c.",
    "gloss": "Twaalf",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "twelve",
+   "concepts": [
+    "TWELVE"
+   ],
    "box": {
     "page": 0,
     "x": 0.2526,
@@ -254,6 +299,10 @@
    "form": "Boua noua.",
    "gloss": "Twintig",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "twenty",
+   "concepts": [
+    "TWENTY"
+   ],
    "box": {
     "page": 0,
     "x": 0.2544,
@@ -267,6 +316,10 @@
    "form": "Boua Fenou.",
    "gloss": "Dertig",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "thirty",
+   "concepts": [
+    "THIRTY"
+   ],
    "box": {
     "page": 0,
     "x": 0.2531,
@@ -280,6 +333,10 @@
    "form": "Natou messa.",
    "gloss": "Honderd",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "hundred",
+   "concepts": [
+    "HUNDRED"
+   ],
    "box": {
     "page": 0,
     "x": 0.2455,
@@ -290,15 +347,26 @@
   },
   {
    "n": 16,
-   "form": "Nissou.",
+   "form": "Niffou.",
    "gloss": "Duizend",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "thousand",
+   "concepts": [
+    "THOUSAND"
+   ],
    "box": {
     "page": 0,
     "x": 0.254,
     "y": 0.5929,
     "w": 0.4589,
     "h": 0.0244
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed 'ff' with clear crossbars",
+    "compare": null,
+    "checked": false
    }
   },
   {
@@ -306,6 +374,7 @@
    "form": "Oussi nenou.",
    "gloss": "God,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "god",
    "concepts": [
     "GOD"
    ],
@@ -322,6 +391,10 @@
    "form": "Nenou.",
    "gloss": "De Zon,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "sun",
+   "concepts": [
+    "SUN"
+   ],
    "box": {
     "page": 0,
     "x": 0.2522,
@@ -335,6 +408,10 @@
    "form": "Founan.",
    "gloss": "De Maan,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "moon",
+   "concepts": [
+    "MOON"
+   ],
    "box": {
     "page": 0,
     "x": 0.2553,
@@ -348,6 +425,10 @@
    "form": "Fioun.",
    "gloss": "De Sterren,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "stars",
+   "concepts": [
+    "STAR"
+   ],
    "box": {
     "page": 0,
     "x": 0.2535,
@@ -361,6 +442,10 @@
    "form": "Neyn.",
    "gloss": "De Aarde,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "earth",
+   "concepts": [
+    "EARTH (SOIL)"
+   ],
    "box": {
     "page": 0,
     "x": 0.2531,
@@ -374,6 +459,10 @@
    "form": "Ayi.",
    "gloss": "Het Vuur,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "fire",
+   "concepts": [
+    "FIRE"
+   ],
    "box": {
     "page": 0,
     "x": 0.2535,
@@ -387,6 +476,10 @@
    "form": "Nalotto.",
    "gloss": "De Donder,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "thunder",
+   "concepts": [
+    "THUNDER"
+   ],
    "box": {
     "page": 0,
     "x": 0.2526,
@@ -400,6 +493,10 @@
    "form": "Onlan.",
    "gloss": "De Regen,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "rain",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
    "box": {
     "page": 1,
     "x": 0.0482,
@@ -413,6 +510,7 @@
    "form": "Manas.",
    "gloss": "Warm,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "warm",
    "concepts": [
     "WARM"
    ],
@@ -429,6 +527,10 @@
    "form": "Maniki.",
    "gloss": "Koud,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "cold",
+   "concepts": [
+    "COLD"
+   ],
    "box": {
     "page": 1,
     "x": 0.4577,
@@ -442,6 +544,10 @@
    "form": "Tassi.",
    "gloss": "De Zee,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "sea",
+   "concepts": [
+    "SEA"
+   ],
    "box": {
     "page": 1,
     "x": 0.3546,
@@ -455,6 +561,10 @@
    "form": "Noé.",
    "gloss": "Een Rivier,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "river",
+   "concepts": [
+    "RIVER"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -468,6 +578,10 @@
    "form": "Noussa.",
    "gloss": "Een Eiland,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "island",
+   "concepts": [
+    "ISLAND"
+   ],
    "box": {
     "page": 1,
     "x": 0.0506,
@@ -481,6 +595,10 @@
    "form": "Ikan.",
    "gloss": "Visch,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "fish",
+   "concepts": [
+    "FISH"
+   ],
    "box": {
     "page": 1,
     "x": 0.0506,
@@ -494,6 +612,10 @@
    "form": "Ney bessy.",
    "gloss": "Een Kaaiman,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "crocodile",
+   "concepts": [
+    "CROCODILE"
+   ],
    "box": {
     "page": 1,
     "x": 0.0516,
@@ -504,15 +626,26 @@
   },
   {
    "n": 32,
-   "form": "Nay Sussa.",
+   "form": "Nay Suffa.",
    "gloss": "Een Koning,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "king",
+   "concepts": [
+    "KING"
+   ],
    "box": {
     "page": 1,
     "x": 0.0501,
     "y": 0.2896,
     "w": 0.6335,
     "h": 0.025
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed 'ff' with clear crossbars",
+    "compare": null,
+    "checked": false
    }
   },
   {
@@ -520,6 +653,7 @@
    "form": "Sisi maka toua.",
    "gloss": "Een Bestierder,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "governor",
    "box": {
     "page": 1,
     "x": 0.0492,
@@ -533,6 +667,10 @@
    "form": "Oessi.",
    "gloss": "Een Heer,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "lord",
+   "concepts": [
+    "LORD"
+   ],
    "box": {
     "page": 1,
     "x": 0.0211,
@@ -547,6 +685,7 @@
    "form": "Atoni.",
    "gloss": "Een Gem: man,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "common man",
    "box": {
     "page": 1,
     "x": 0.0443,
@@ -558,7 +697,7 @@
    "note": {
     "kind": "compare",
     "label": "Note",
-    "text": "gloss abbreviated: gemeen man; long s (ſ) normalised to s",
+    "text": "gloss abbreviated: gemeen man",
     "compare": null,
     "checked": false
    }
@@ -568,6 +707,10 @@
    "form": "Ate.",
    "gloss": "Een Slaaf,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "slave",
+   "concepts": [
+    "SLAVE"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -581,6 +724,10 @@
    "form": "Bifein.",
    "gloss": "Eene Vrouw,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "woman",
+   "concepts": [
+    "WOMAN"
+   ],
    "box": {
     "page": 1,
     "x": 0.0516,
@@ -594,6 +741,10 @@
    "form": "Liakalyko.",
    "gloss": "Een Kind,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "child",
+   "concepts": [
+    "CHILD"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -607,6 +758,7 @@
    "form": "Atony mnassi.",
    "gloss": "Een oud Man,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "old man",
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -620,6 +772,7 @@
    "form": "Kasse mouty.",
    "gloss": "Een Europeesch,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "European",
    "box": {
     "page": 1,
     "x": 0.4069,
@@ -630,22 +783,19 @@
   },
   {
    "n": 41,
-   "form": "Méo ouss.",
+   "form": "Méo ouff.",
    "gloss": "Een Vyand,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "enemy",
+   "concepts": [
+    "ENEMY"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
     "y": 0.5085,
     "w": 0.5938,
     "h": 0.025
-   },
-   "note": {
-    "kind": "compare",
-    "label": "Note",
-    "text": "form printed 'ouſſ' or 'ouff' (long s ligature ambiguous); long s (ſ) normalised to s",
-    "compare": null,
-    "checked": false
    }
   },
   {
@@ -653,6 +803,10 @@
    "form": "Auk bekenou.",
    "gloss": "Een Vriend,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "friend",
+   "concepts": [
+    "FRIEND"
+   ],
    "box": {
     "page": 1,
     "x": 0.0521,
@@ -666,6 +820,10 @@
    "form": "Maté.",
    "gloss": "De Dood,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "death",
+   "concepts": [
+    "DEATH"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -679,6 +837,10 @@
    "form": "Naméen.",
    "gloss": "Ziek,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "sick",
+   "concepts": [
+    "SICK"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -693,6 +855,10 @@
    "form": "Mnaani.",
    "gloss": "Een Toveraar,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "sorcerer",
+   "concepts": [
+    "SORCERER"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -706,6 +872,10 @@
    "form": "Baaf.",
    "gloss": "Een Wortel,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "root",
+   "concepts": [
+    "ROOT"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -719,19 +889,16 @@
    "form": "Au ouf.",
    "gloss": "Een Boom,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "tree",
+   "concepts": [
+    "TREE"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
     "y": 0.655,
     "w": 0.5662,
     "h": 0.025
-   },
-   "note": {
-    "kind": "compare",
-    "label": "Note",
-    "text": "'Au ouf' could be 'Au ouſ'; long s (ſ) normalised to s",
-    "compare": null,
-    "checked": false
    }
   },
   {
@@ -739,6 +906,10 @@
    "form": "Haunau.",
    "gloss": "Een Blad,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "leaf",
+   "concepts": [
+    "LEAF"
+   ],
    "box": {
     "page": 1,
     "x": 0.0511,
@@ -752,6 +923,7 @@
    "form": "Au fona.",
    "gloss": "Fruit,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "fruit",
    "concepts": [
     "FRUIT"
    ],
@@ -769,6 +941,10 @@
    "form": "Nassi.",
    "gloss": "Een Bosch,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "forest",
+   "concepts": [
+    "FOREST"
+   ],
    "box": {
     "page": 1,
     "x": 0.0516,
@@ -782,6 +958,7 @@
    "form": "Poua.",
    "gloss": "Betel,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "betel",
    "box": {
     "page": 1,
     "x": 0.4606,
@@ -795,6 +972,7 @@
    "form": "Manous.",
    "gloss": "Sirie,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "betel leaf (sirih)",
    "box": {
     "page": 1,
     "x": 0.3318,
@@ -808,6 +986,10 @@
    "form": "Noa.",
    "gloss": "Coco,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "coconut",
+   "concepts": [
+    "COCONUT"
+   ],
    "box": {
     "page": 2,
     "x": 0.3872,
@@ -822,6 +1004,7 @@
    "form": "Oupon.",
    "gloss": "Mangas-boom,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "mango tree",
    "box": {
     "page": 2,
     "x": 0.1689,
@@ -832,22 +1015,16 @@
   },
   {
    "n": 55,
-   "form": "Moukí.",
+   "form": "Mouké.",
    "gloss": "Limoen boom,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "lime tree",
    "box": {
     "page": 2,
     "x": 0.1665,
     "y": 0.1334,
     "w": 0.5421,
     "h": 0.0237
-   },
-   "note": {
-    "kind": "compare",
-    "label": "Note",
-    "text": "accent on final i uncertain (Moukí/Mouké); long s (ſ) normalised to s",
-    "compare": null,
-    "checked": false
    }
   },
   {
@@ -855,6 +1032,10 @@
    "form": "Lakou.",
    "gloss": "Aardappelen,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "potatoes",
+   "concepts": [
+    "POTATO"
+   ],
    "box": {
     "page": 2,
     "x": 0.168,
@@ -868,6 +1049,10 @@
    "form": "Sbaut.",
    "gloss": "Tabak,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "tobacco",
+   "concepts": [
+    "TOBACCO"
+   ],
    "box": {
     "page": 2,
     "x": 0.1684,
@@ -882,6 +1067,7 @@
    "form": "Onnors.",
    "gloss": "Lange Peper,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "long pepper",
    "box": {
     "page": 2,
     "x": 0.1655,
@@ -895,6 +1081,10 @@
    "form": "Massé",
    "gloss": "Zout,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "salt",
+   "concepts": [
+    "SALT"
+   ],
    "box": {
     "page": 2,
     "x": 0.5682,
@@ -905,7 +1095,7 @@
    "note": {
     "kind": "compare",
     "label": "Note",
-    "text": "'Maſſé', final letter partly unclear; long s (ſ) normalised to s",
+    "text": "no final stop printed",
     "compare": null,
     "checked": false
    }
@@ -915,6 +1105,7 @@
    "form": "Touak k ssi.",
    "gloss": "Brandewyn,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "brandy",
    "box": {
     "page": 2,
     "x": 0.1641,
@@ -925,7 +1116,7 @@
    "note": {
     "kind": "compare",
     "label": "Note",
-    "text": "form badly printed: 'Touak k ſſi' (T resembles 7); spacing as printed; long s (ſ) normalised to s",
+    "text": "form badly printed: 'Touak k ſſi' (T resembles 7); spacing as printed",
     "compare": null,
     "checked": false
    }
@@ -935,6 +1126,7 @@
    "form": "Oony.",
    "gloss": "Siroop van touak,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "palm-wine syrup",
    "box": {
     "page": 2,
     "x": 0.1631,
@@ -948,6 +1140,10 @@
    "form": "Ooni au.",
    "gloss": "Honing,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "honey",
+   "concepts": [
+    "HONEY"
+   ],
    "box": {
     "page": 2,
     "x": 0.1626,
@@ -959,9 +1155,10 @@
   },
   {
    "n": 63,
-   "form": "Pnauw ousl.",
+   "form": "Pnauw oust.",
    "gloss": "Een Vaartuig,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "vessel",
    "box": {
     "page": 2,
     "x": 0.1621,
@@ -972,7 +1169,7 @@
    "note": {
     "kind": "compare",
     "label": "Note",
-    "text": "'ousl' possibly 'ouſt' (long s + t?); long s (ſ) normalised to s",
+    "text": "printed with the ſt ligature",
     "compare": null,
     "checked": false
    }
@@ -982,6 +1179,7 @@
    "form": "Pnauw kalyko.",
    "gloss": "Een Caroot,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "boat (korakora) ?",
    "box": {
     "page": 2,
     "x": 0.1636,
@@ -995,6 +1193,10 @@
    "form": "O uny.",
    "gloss": "Een Huis,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "house",
+   "concepts": [
+    "HOUSE"
+   ],
    "box": {
     "page": 2,
     "x": 0.1631,
@@ -1009,6 +1211,7 @@
    "form": "Ana euy.",
    "gloss": "Een Rystveld,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "rice field",
    "box": {
     "page": 2,
     "x": 0.1631,
@@ -1023,6 +1226,7 @@
    "form": "Euy.",
    "gloss": "Water,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "water",
    "concepts": [
     "WATER"
    ],
@@ -1040,6 +1244,10 @@
    "form": "Au.",
    "gloss": "Hout,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "wood",
+   "concepts": [
+    "WOOD"
+   ],
    "box": {
     "page": 2,
     "x": 0.136,
@@ -1054,6 +1262,10 @@
    "form": "Bekasi.",
    "gloss": "Een Paard,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "horse",
+   "concepts": [
+    "HORSE"
+   ],
    "box": {
     "page": 2,
     "x": 0.1617,
@@ -1068,6 +1280,10 @@
    "form": "Byjaé.",
    "gloss": "Een Buffel,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "buffalo",
+   "concepts": [
+    "BUFFALO"
+   ],
    "box": {
     "page": 2,
     "x": 0.1646,
@@ -1079,9 +1295,13 @@
   },
   {
    "n": 71,
-   "form": "Fasi.",
+   "form": "Fafi.",
    "gloss": "Een Varken,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "pig",
+   "concepts": [
+    "PIG"
+   ],
    "box": {
     "page": 2,
     "x": 0.1646,
@@ -1093,9 +1313,20 @@
   },
   {
    "n": 72,
-   "form": "Assou.",
+   "form": "Affou.",
    "gloss": "Een Hond,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "dog",
+   "concepts": [
+    "DOG"
+   ],
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed 'ff' with clear crossbars, unlike the ſſ of Taſſi, Beſſi etc.",
+    "compare": null,
+    "checked": false
+   },
    "box": {
     "page": 2,
     "x": 0.1646,
@@ -1110,6 +1341,10 @@
    "form": "Meouk.",
    "gloss": "Eene Kat,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "cat",
+   "concepts": [
+    "CAT"
+   ],
    "box": {
     "page": 2,
     "x": 0.1617,
@@ -1124,6 +1359,10 @@
    "form": "Kolok.",
    "gloss": "Eene Vogel,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "bird",
+   "concepts": [
+    "BIRD"
+   ],
    "box": {
     "page": 2,
     "x": 0.1641,
@@ -1138,6 +1377,10 @@
    "form": "Bibi.",
    "gloss": "Eene Geit,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "goat",
+   "concepts": [
+    "GOAT"
+   ],
    "box": {
     "page": 2,
     "x": 0.1602,
@@ -1152,6 +1395,10 @@
    "form": "Any.",
    "gloss": "Ryst,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "rice",
+   "concepts": [
+    "RICE"
+   ],
    "box": {
     "page": 2,
     "x": 0.1602,
@@ -1166,6 +1413,10 @@
    "form": "Pena.",
    "gloss": "Turksch koorn,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "maize",
+   "concepts": [
+    "MAIZE"
+   ],
    "box": {
     "page": 2,
     "x": 0.1583,
@@ -1180,6 +1431,7 @@
    "form": "Liling.",
    "gloss": "Wasch,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "wax",
    "box": {
     "page": 2,
     "x": 0.1583,
@@ -1193,6 +1445,7 @@
    "form": "Aumeni.",
    "gloss": "Sandelhout,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "sandalwood",
    "box": {
     "page": 2,
     "x": 0.1568,
@@ -1206,6 +1459,10 @@
    "form": "Lapea.",
    "gloss": "Eene Munt,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "coin",
+   "concepts": [
+    "COIN"
+   ],
    "box": {
     "page": 2,
     "x": 0.1549,
@@ -1219,6 +1476,10 @@
    "form": "Tanoni manatou.",
    "gloss": "Goud,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "gold",
+   "concepts": [
+    "GOLD"
+   ],
    "box": {
     "page": 2,
     "x": 0.5392,
@@ -1232,6 +1493,10 @@
    "form": "Tanoni Pouti.",
    "gloss": "Zilver,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "silver",
+   "concepts": [
+    "SILVER"
+   ],
    "box": {
     "page": 3,
     "x": 0.4418,
@@ -1245,6 +1510,10 @@
    "form": "Netimera.",
    "gloss": "Koper,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "copper",
+   "concepts": [
+    "COPPER"
+   ],
    "box": {
     "page": 3,
     "x": 0.4699,
@@ -1258,6 +1527,10 @@
    "form": "Bessi.",
    "gloss": "Yzer,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "iron",
+   "concepts": [
+    "IRON"
+   ],
    "box": {
     "page": 3,
     "x": 0.4699,
@@ -1272,6 +1545,10 @@
    "form": "Noopens.",
    "gloss": "Lood,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "lead",
+   "concepts": [
+    "LEAD (GUIDE)"
+   ],
    "box": {
     "page": 3,
     "x": 0.4147,
@@ -1285,6 +1562,10 @@
    "form": "Mina.",
    "gloss": "Oly,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "oil",
+   "concepts": [
+    "OIL (FROM PLANTS)"
+   ],
    "box": {
     "page": 3,
     "x": 0.0643,
@@ -1299,6 +1580,7 @@
    "form": "Kenak.",
    "gloss": "Een Snaphaan,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "musket",
    "box": {
     "page": 3,
     "x": 0.467,
@@ -1312,6 +1594,10 @@
    "form": "Oupak.",
    "gloss": "Kruid,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "gunpowder",
+   "concepts": [
+    "GUNPOWDER"
+   ],
    "box": {
     "page": 3,
     "x": 0.4665,
@@ -1325,6 +1611,7 @@
    "form": "Sonmi.",
    "gloss": "Een Sabel,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "sabre",
    "box": {
     "page": 3,
     "x": 0.0957,
@@ -1339,6 +1626,10 @@
    "form": "Aoni.",
    "gloss": "Eene Piek,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "pike",
+   "concepts": [
+    "PIKE (FISH)"
+   ],
    "box": {
     "page": 3,
     "x": 0.0594,
@@ -1353,6 +1644,10 @@
    "form": "Anit.",
    "gloss": "Eene Boog,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "bow",
+   "concepts": [
+    "BOW"
+   ],
    "box": {
     "page": 3,
     "x": 0.0493,
@@ -1364,7 +1659,7 @@
    "note": {
     "kind": "compare",
     "label": "Note",
-    "text": "'Anit' could be 'Amt'; long s (ſ) normalised to s",
+    "text": "'Anit' could be 'Amt' (i undotted)",
     "compare": null,
     "checked": false
    }
@@ -1374,6 +1669,10 @@
    "form": "Betas.",
    "gloss": "Eene Pyl,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "arrow",
+   "concepts": [
+    "ARROW"
+   ],
    "box": {
     "page": 3,
     "x": 0.4631,
@@ -1387,6 +1686,7 @@
    "form": "Fena.",
    "gloss": "Een Snoeimes,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "pruning knife",
    "box": {
     "page": 3,
     "x": 0.057,
@@ -1401,6 +1701,10 @@
    "form": "Faany.",
    "gloss": "Een Byl,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "axe",
+   "concepts": [
+    "AXE"
+   ],
    "box": {
     "page": 3,
     "x": 0.4646,
@@ -1414,6 +1718,10 @@
    "form": "Bessi.",
    "gloss": "Een Mes,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "knife",
+   "concepts": [
+    "KNIFE"
+   ],
    "box": {
     "page": 3,
     "x": 0.0599,
@@ -1428,6 +1736,10 @@
    "form": "Taa",
    "gloss": "Eeten,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "eat",
+   "concepts": [
+    "EAT"
+   ],
    "box": {
     "page": 3,
     "x": 0.0565,
@@ -1435,6 +1747,13 @@
     "w": 0.2195,
     "h": 0.0249,
     "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no final stop printed",
+    "compare": null,
+    "checked": false
    }
   },
   {
@@ -1442,6 +1761,10 @@
    "form": "Minum euy.",
    "gloss": "Drinken,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "drink",
+   "concepts": [
+    "DRINK"
+   ],
    "box": {
     "page": 3,
     "x": 0.4617,
@@ -1455,6 +1778,10 @@
    "form": "Toupa.",
    "gloss": "Slaapen,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "sleep",
+   "concepts": [
+    "SLEEP"
+   ],
    "box": {
     "page": 3,
     "x": 0.4655,
@@ -1468,6 +1795,10 @@
    "form": "Kana leko.",
    "gloss": "Kwaad,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "bad",
+   "concepts": [
+    "BAD"
+   ],
    "box": {
     "page": 3,
     "x": 0.4588,
@@ -1481,6 +1812,10 @@
    "form": "Naaek.",
    "gloss": "Groot,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "big",
+   "concepts": [
+    "BIG"
+   ],
    "box": {
     "page": 3,
     "x": 0.4621,
@@ -1494,6 +1829,7 @@
    "form": "Kalyko.",
    "gloss": "Kleen,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "small",
    "box": {
     "page": 3,
     "x": 0.4592,
@@ -1507,6 +1843,10 @@
    "form": "Mouti.",
    "gloss": "Wit,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "white",
+   "concepts": [
+    "WHITE"
+   ],
    "box": {
     "page": 3,
     "x": 0.4583,
@@ -1519,25 +1859,41 @@
    "n": 103,
    "form": "Metom.",
    "gloss": "Zwart,",
-   "section": "Verzameling van eenige Timoreesche woorden"
+   "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "black",
+   "concepts": [
+    "BLACK"
+   ]
   },
   {
    "n": 104,
    "form": "Tassa.",
    "gloss": "Rood,",
-   "section": "Verzameling van eenige Timoreesche woorden"
+   "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "red",
+   "concepts": [
+    "RED"
+   ]
   },
   {
    "n": 105,
    "form": "Ouki.",
    "gloss": "Geel,",
-   "section": "Verzameling van eenige Timoreesche woorden"
+   "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "yellow",
+   "concepts": [
+    "YELLOW"
+   ]
   },
   {
    "n": 106,
    "form": "Mate.",
    "gloss": "Groen,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "green",
+   "concepts": [
+    "GREEN"
+   ],
    "box": {
     "page": 3,
     "x": 0.0575,
@@ -1552,6 +1908,10 @@
    "form": "Itam.",
    "gloss": "Blaauw,",
    "section": "Verzameling van eenige Timoreesche woorden",
+   "trans": "blue",
+   "concepts": [
+    "BLUE"
+   ],
    "box": {
     "page": 3,
     "x": 0.0536,
@@ -1562,10 +1922,192 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 87,
+  "excluded": [],
+  "leading": {
+   "name": "LUBU",
+   "family": "Austronesian",
+   "z": 4.31
+  },
+  "candidates": [
+   {
+    "name": "LUBU",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Malayo-Chamic",
+     "Malayic"
+    ],
+    "z": 4.31,
+    "n": 11
+   },
+   {
+    "name": "HAROI",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Malayo-Chamic",
+     "Aceh-Chamic"
+    ],
+    "z": 4.2,
+    "n": 11
+   },
+   {
+    "name": "UAB_METO",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Timor-Babar",
+     "Rote-Meto"
+    ],
+    "z": 3.8,
+    "n": 10
+   },
+   {
+    "name": "MUSI",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Malayo-Chamic",
+     "Malayic"
+    ],
+    "z": 3.73,
+    "n": 10
+   },
+   {
+    "name": "TALAUD",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Sangiric-Minahasan",
+     "Sangiric"
+    ],
+    "z": 3.68,
+    "n": 9
+   },
+   {
+    "name": "PROTO_CHAMIC_2",
+    "db": "ASJP",
+    "family": "PROTO_CHAMIC_2",
+    "path": [
+     "PROTO_CHAMIC_2"
+    ],
+    "z": 3.68,
+    "n": 8
+   },
+   {
+    "name": "SEBERUANG",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Malayo-Chamic",
+     "Malayic"
+    ],
+    "z": 3.64,
+    "n": 11
+   },
+   {
+    "name": "LIMOS_KALINGA",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Northern Luzon",
+     "Meso-Cordilleran"
+    ],
+    "z": 3.61,
+    "n": 9
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "fish",
+    "form": "Ikan",
+    "ref": "ikan",
+    "d": 0.0
+   },
+   {
+    "concept": "water",
+    "form": "Euy",
+    "ref": "aE",
+    "d": 0.0
+   },
+   {
+    "concept": "drink",
+    "form": "Minum euy",
+    "ref": "minoem",
+    "d": 0.17
+   },
+   {
+    "concept": "leaf",
+    "form": "Haunau",
+    "ref": "daoeno",
+    "d": 0.25
+   },
+   {
+    "concept": "two",
+    "form": "Noua",
+    "ref": "doewa",
+    "d": 0.25
+   },
+   {
+    "concept": "one",
+    "form": "Essa",
+    "ref": "satoe",
+    "d": 0.5
+   },
+   {
+    "concept": "star",
+    "form": "Fioun",
+    "ref": "bintaN",
+    "d": 0.5
+   },
+   {
+    "concept": "dog",
+    "form": "Affou",
+    "ref": "andyiN",
+    "d": 0.67
+   },
+   {
+    "concept": "fire",
+    "form": "Ayi",
+    "ref": "pi",
+    "d": 0.67
+   },
+   {
+    "concept": "sun",
+    "form": "Nenou",
+    "ref": "motobi",
+    "d": 0.67
+   },
+   {
+    "concept": "tree",
+    "form": "Au ouf",
+    "ref": "bataN kajoe",
+    "d": 0.78
+   }
+  ]
+ },
  "stats": {
   "entries": 107,
-  "notes": 9,
+  "notes": 10,
   "located": 104
  },
  "partial": null,

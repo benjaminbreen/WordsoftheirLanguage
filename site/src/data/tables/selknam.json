@@ -30,7 +30,7 @@
  "provenance": {
   "collector": "Polidoro A. Segers",
   "place": "Tierra del Fuego",
-  "heard": ""
+  "heard": "before 1891"
  },
  "scan": {
   "ia": "jstor-983176",
@@ -1522,7 +1522,191 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 60,
+  "excluded": [],
+  "leading": {
+   "name": "Murrinh-Patha",
+   "family": "Southern Daly",
+   "z": 3.84
+  },
+  "candidates": [
+   {
+    "name": "Murrinh-Patha",
+    "db": "Lexibank",
+    "family": "Southern Daly",
+    "path": [
+     "Southern Daly",
+     "Murriny Patha"
+    ],
+    "z": 3.84,
+    "n": 22
+   },
+   {
+    "name": "Selknam",
+    "db": "Lexibank",
+    "family": "Chonan",
+    "path": [
+     "Chonan",
+     "Nuclear Chonan",
+     "Insular Chonan",
+     "Selk'nam"
+    ],
+    "z": 3.82,
+    "n": 47
+   },
+   {
+    "name": "Southern Nambikuára",
+    "db": "Lexibank",
+    "family": "Nambiquaran",
+    "path": [
+     "Nambiquaran",
+     "Nambikwara Complex",
+     "Southern Nambikuára"
+    ],
+    "z": 3.4,
+    "n": 24
+   },
+   {
+    "name": "KUNIMAIPA_3",
+    "db": "ASJP",
+    "family": "Kunimaipan",
+    "path": [
+     "Kunimaipan",
+     "Kunimaipa"
+    ],
+    "z": 3.17,
+    "n": 14
+   },
+   {
+    "name": "BURIAT_RUSSIA_2",
+    "db": "ASJP",
+    "family": "Mongolic-Khitan",
+    "path": [
+     "Mongolic-Khitan",
+     "Mongolic",
+     "Eastern Mongolic",
+     "Khalkha-Buriat"
+    ],
+    "z": 3.11,
+    "n": 17
+   },
+   {
+    "name": "AFITTI",
+    "db": "ASJP",
+    "family": "Nyimang",
+    "path": [
+     "Nyimang",
+     "Afitti"
+    ],
+    "z": 3.07,
+    "n": 17
+   },
+   {
+    "name": "KILDIN_SAAMI_2",
+    "db": "ASJP",
+    "family": "Uralic",
+    "path": [
+     "Uralic",
+     "Saami",
+     "Eastern Saami",
+     "Peninsular Eastern Saami"
+    ],
+    "z": 2.97,
+    "n": 17
+   },
+   {
+    "name": "Apma (Suru Mwerani)",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 2.91,
+    "n": 21
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "drink",
+    "form": "kaieto",
+    "ref": "ɣuɖuk",
+    "d": 0.2
+   },
+   {
+    "concept": "belly",
+    "form": "kashtom",
+    "ref": "kuɳt̪ik",
+    "d": 0.33
+   },
+   {
+    "concept": "red",
+    "form": "poúetel",
+    "ref": "buukmant̪ar",
+    "d": 0.33
+   },
+   {
+    "concept": "ash",
+    "form": "óuen",
+    "ref": "yuliɳ",
+    "d": 0.4
+   },
+   {
+    "concept": "neck",
+    "form": "kóssel",
+    "ref": "t̪amaɭ",
+    "d": 0.4
+   },
+   {
+    "concept": "sun",
+    "form": "anigke",
+    "ref": "ŋuŋa",
+    "d": 0.4
+   },
+   {
+    "concept": "angry",
+    "form": "ódlá",
+    "ref": "maɖaɭaʈ",
+    "d": 0.43
+   },
+   {
+    "concept": "good",
+    "form": "shaike",
+    "ref": "pat̪a",
+    "d": 0.5
+   },
+   {
+    "concept": "run",
+    "form": "ua-akka",
+    "ref": "t̪ara",
+    "d": 0.5
+   },
+   {
+    "concept": "water",
+    "form": "oten",
+    "ref": "t̪ar",
+    "d": 0.5
+   },
+   {
+    "concept": "yawn",
+    "form": "tsha-isal",
+    "ref": "ɖəl",
+    "d": 0.5
+   },
+   {
+    "concept": "smell",
+    "form": "ke-shonuan",
+    "ref": "yiŋap",
+    "d": 0.57
+   }
+  ]
+ },
  "stats": {
   "entries": 84,
   "notes": 25,

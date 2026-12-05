@@ -3,7 +3,7 @@ import "../styles/global.css";
 import Footer from "../components/Footer.astro";
 
 interface Props { title?: string; description?: string; nav?: "tables" | "languages" | "search" | "about" | ""; image?: string }
-const { title, description = "Vocabularies of the world's languages printed in early modern books, shown as printed beside careful transcriptions.", nav = "", image } = Astro.props;
+const { title, description = "Early word lists of the world's languages, from printed books, journals and manuscripts, shown on the page beside careful transcriptions.", nav = "", image } = Astro.props;
 const full = title ? `${title} · Wordes of their Language` : "Wordes of their Language";
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const og = image ? new URL(image, Astro.site).href : undefined;

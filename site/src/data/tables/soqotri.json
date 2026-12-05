@@ -30,7 +30,7 @@
  "provenance": {
   "collector": "J. R. Wellsted",
   "place": "Socotra",
-  "heard": ""
+  "heard": "1834"
  },
  "scan": {
   "ia": "jstor-1797874",
@@ -5215,7 +5215,208 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Afro-Asiatic",
+   "Semitic",
+   "West Semitic",
+   "Central Semitic"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   1.0,
+   0.6
+  ],
+  "concepts": 123,
+  "excluded": [],
+  "leading": {
+   "name": "(Arabic) Ṣṓa",
+   "family": "Afro-Asiatic",
+   "z": 9.1
+  },
+  "candidates": [
+   {
+    "name": "(Arabic) Ṣṓa",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Central Semitic"
+    ],
+    "z": 9.1,
+    "n": 48
+   },
+   {
+    "name": "SOQOTRI_2",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Modern South Arabian"
+    ],
+    "z": 7.87,
+    "n": 16
+   },
+   {
+    "name": "SOQOTRI",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Modern South Arabian"
+    ],
+    "z": 7.47,
+    "n": 16
+   },
+   {
+    "name": "SYRIAC",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Central Semitic"
+    ],
+    "z": 6.48,
+    "n": 16
+   },
+   {
+    "name": "MalteseArabic",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Central Semitic"
+    ],
+    "z": 6.4,
+    "n": 31
+   },
+   {
+    "name": "MEHRI",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Modern South Arabian"
+    ],
+    "z": 6.37,
+    "n": 16
+   },
+   {
+    "name": "MLAHSO",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Central Semitic"
+    ],
+    "z": 5.4,
+    "n": 13
+   },
+   {
+    "name": "TUROYO",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Semitic",
+     "West Semitic",
+     "Central Semitic"
+    ],
+    "z": 5.25,
+    "n": 15
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "four",
+    "form": "'arba'ah",
+    "ref": "árba",
+    "d": 0.0
+   },
+   {
+    "concept": "hair",
+    "form": "shiff",
+    "ref": "suf",
+    "d": 0.0
+   },
+   {
+    "concept": "ear",
+    "form": "edahn (Ar.)",
+    "ref": "adā́nah",
+    "d": 0.17
+   },
+   {
+    "concept": "eight",
+    "form": "tamání",
+    "ref": "samā́ni",
+    "d": 0.17
+   },
+   {
+    "concept": "skin",
+    "form": "jild (Ar.)",
+    "ref": "dṣíldag",
+    "d": 0.17
+   },
+   {
+    "concept": "ten",
+    "form": "'ashrí",
+    "ref": "áṣara",
+    "d": 0.2
+   },
+   {
+    "concept": "seven",
+    "form": "yibí'ah",
+    "ref": "sába",
+    "d": 0.25
+   },
+   {
+    "concept": "six",
+    "form": "yítah",
+    "ref": "síte",
+    "d": 0.25
+   },
+   {
+    "concept": "book",
+    "form": "kitáb (Ar.)",
+    "ref": "kitā́b",
+    "d": 0.29
+   },
+   {
+    "concept": "dog",
+    "form": "kelb (Ar.)",
+    "ref": "kálb",
+    "d": 0.33
+   },
+   {
+    "concept": "head",
+    "form": "rí",
+    "ref": "rās",
+    "d": 0.33
+   },
+   {
+    "concept": "one",
+    "form": "káṭ",
+    "ref": "wā́hid",
+    "d": 0.33
+   }
+  ]
+ },
  "stats": {
   "entries": 236,
   "notes": 236,

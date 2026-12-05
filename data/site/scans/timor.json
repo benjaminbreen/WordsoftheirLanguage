@@ -34,7 +34,7 @@
     "900": "/scans/timor/0164-900.webp",
     "1800": "/scans/timor/0164-1800.webp"
    },
-   "score": 14
+   "score": 15
   },
   {
    "leaf": 165,
@@ -457,8 +457,8 @@
   },
   "63": {
    "page": 2,
-   "score": 97,
-   "form_score": 90,
+   "score": 100,
+   "form_score": 100,
    "box": [
     0.1621,
     0.3281,

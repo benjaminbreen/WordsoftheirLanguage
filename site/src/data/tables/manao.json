@@ -1,0 +1,741 @@
+{
+ "schema": 1,
+ "id": "manao",
+ "wtl": "WTL-0041c",
+ "heading": "English-Jivaro Vocabulary; English-Cholona Vocabulary; English-Manao Words; English-Bonari Vocabulary; Descripcion del Indio (Hongote)",
+ "headings": [
+  "English-Manao Words"
+ ],
+ "language": {
+  "name": "Manao",
+  "glottocode": "mana1299",
+  "family": "Arawakan",
+  "path": [
+   "Arawakan",
+   "Negro-Roraima",
+   "Bahuanaic",
+   "Cariai-Manao"
+  ],
+  "labels": [
+   "Manao"
+  ]
+ },
+ "region": "Caribbean & South America",
+ "book": {
+  "short": "Studies in South American Native Languages",
+  "title": "Studies in South American Native Languages",
+  "author": "Daniel G. Brinton",
+  "printed": 1892,
+  "imprint": "Proceedings of the American Philosophical Society, 30 (no. 137), 1892, pp. 65-67, 73-74, 77, 83-85",
+  "tcp": "",
+  "cover": "brinton1892"
+ },
+ "provenance": {
+  "collector": "Various (see sections)",
+  "place": "Upper Marañon (Jivaro/Xebero); upper Huallaga river (Cholona); lower Rio Negro (Manao); river Uatuma (Bonari); east coast of Patagonia (Hongote)",
+  "heard": "c. 1740"
+ },
+ "scan": {
+  "ia": "jstor-983209",
+  "url": "https://archive.org/details/jstor-983209",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "From a manuscript Doutrina christã in the language of the Manaos, apparently a copy of a work of 1740.",
+ "pages": [
+  {
+   "leaf": 33,
+   "w": 1531,
+   "h": 2383,
+   "sm": "/scans/brinton1892/0033-900.webp",
+   "lg": "/scans/brinton1892/0033-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "sabaque",
+   "gloss": "All",
+   "section": "English-Manao Words",
+   "concepts": [
+    "ALL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1165,
+    "y": 0.648,
+    "w": 0.1394,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 2,
+   "form": "lyxaöäri",
+   "gloss": "Always",
+   "section": "English-Manao Words",
+   "concepts": [
+    "ALWAYS"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1165,
+    "y": 0.6658,
+    "w": 0.1892,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 3,
+   "form": "sahi",
+   "gloss": "Be, to",
+   "section": "English-Manao Words",
+   "concepts": [
+    "BE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1165,
+    "y": 0.6824,
+    "w": 0.1335,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 4,
+   "form": "yaniqui",
+   "gloss": "Believe, to",
+   "section": "English-Manao Words",
+   "concepts": [
+    "BELIEVE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1165,
+    "y": 0.7013,
+    "w": 0.1892,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 5,
+   "form": "tuba",
+   "gloss": "Belly",
+   "section": "English-Manao Words",
+   "concepts": [
+    "BELLY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1158,
+    "y": 0.7187,
+    "w": 0.1899,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: tula, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 6,
+   "form": "cacadÿr",
+   "gloss": "Body",
+   "section": "English-Manao Words",
+   "concepts": [
+    "BODY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1165,
+    "y": 0.7365,
+    "w": 0.1892,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: katy, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 7,
+   "form": "samaco",
+   "gloss": "Day",
+   "section": "English-Manao Words",
+   "concepts": [
+    "DAY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1158,
+    "y": 0.7539,
+    "w": 0.1899,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: tzamâko, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 8,
+   "form": "matica",
+   "gloss": "Die, to",
+   "section": "English-Manao Words",
+   "concepts": [
+    "DIE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1165,
+    "y": 0.7711,
+    "w": 0.1892,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "first letter(s) of form damaged in print (m?tica); Brinton's Spix form in brackets: uamatika, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 9,
+   "form": "etudeo",
+   "gloss": "Earth",
+   "section": "English-Manao Words",
+   "concepts": [
+    "EARTH (SOIL)"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1171,
+    "y": 0.7894,
+    "w": 0.1886,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: ete'e, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 10,
+   "form": "yracary",
+   "gloss": "Father",
+   "section": "English-Manao Words",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1165,
+    "y": 0.8074,
+    "w": 0.1892,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: apakony, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 11,
+   "form": "Tupa",
+   "gloss": "God",
+   "section": "English-Manao Words",
+   "concepts": [
+    "GOD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1158,
+    "y": 0.8246,
+    "w": 0.1899,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "initial letter printed as broken T; text below has Tupa; Brinton adds Spix's form in brackets: mauary, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 12,
+   "form": "quinaucudeo",
+   "gloss": "Heaven",
+   "section": "English-Manao Words",
+   "concepts": [
+    "SKY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1165,
+    "y": 0.8423,
+    "w": 0.1892,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: ghinauigota, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 13,
+   "form": "caman latyma",
+   "gloss": "Hell",
+   "section": "English-Manao Words",
+   "concepts": [
+    "HELL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1178,
+    "y": 0.8758,
+    "w": 0.1879,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 14,
+   "form": "herenary",
+   "gloss": "Man",
+   "section": "English-Manao Words",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5025,
+    "y": 0.6501,
+    "w": 0.3066,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: yrinâly, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 15,
+   "form": "mehe",
+   "gloss": "No, not",
+   "section": "English-Manao Words",
+   "box": {
+    "page": 0,
+    "x": 0.5057,
+    "y": 0.6679,
+    "w": 0.2648,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: me'e, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 16,
+   "form": "öëne",
+   "gloss": "Our, us",
+   "section": "English-Manao Words",
+   "box": {
+    "page": 0,
+    "x": 0.5038,
+    "y": 0.6857,
+    "w": 0.2674,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: huene, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 17,
+   "form": "öâbata",
+   "gloss": "See, to",
+   "section": "English-Manao Words",
+   "concepts": [
+    "SEE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5057,
+    "y": 0.7032,
+    "w": 0.2922,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: pipata, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 18,
+   "form": "barâyda",
+   "gloss": "Sins",
+   "section": "English-Manao Words",
+   "concepts": [
+    "SIN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5051,
+    "y": 0.721,
+    "w": 0.1544,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 19,
+   "form": "bauri, dayri",
+   "gloss": "Son",
+   "section": "English-Manao Words",
+   "concepts": [
+    "SON"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5018,
+    "y": 0.7382,
+    "w": 0.302,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: tany, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 20,
+   "form": "kÿá",
+   "gloss": "Stone",
+   "section": "English-Manao Words",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5038,
+    "y": 0.7558,
+    "w": 0.2361,
+    "h": 0.0163,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: ghüa, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 21,
+   "form": "caÿna",
+   "gloss": "Teach, to",
+   "section": "English-Manao Words",
+   "concepts": [
+    "TEACH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5044,
+    "y": 0.7737,
+    "w": 0.1871,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 22,
+   "form": "piaduqui",
+   "gloss": "Three",
+   "section": "English-Manao Words",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5057,
+    "y": 0.7917,
+    "w": 0.3177,
+    "h": 0.0163
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton adds Spix's form in brackets: pialuky, S.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 23,
+   "form": "caura",
+   "gloss": "True",
+   "section": "English-Manao Words",
+   "concepts": [
+    "TRUE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5051,
+    "y": 0.8089,
+    "w": 0.1381,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 24,
+   "form": "sabyra",
+   "gloss": "Virgin",
+   "section": "English-Manao Words",
+   "box": {
+    "page": 0,
+    "x": 0.5051,
+    "y": 0.8265,
+    "w": 0.1629,
+    "h": 0.0163
+   }
+  },
+  {
+   "n": 25,
+   "form": "padeura",
+   "gloss": "Where?",
+   "section": "English-Manao Words",
+   "concepts": [
+    "WHERE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5051,
+    "y": 0.8436,
+    "w": 0.1629,
+    "h": 0.0163,
+    "approx": true
+   }
+  },
+  {
+   "n": 26,
+   "form": "capeda",
+   "gloss": "Why?",
+   "section": "English-Manao Words",
+   "concepts": [
+    "WHY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5051,
+    "y": 0.8607,
+    "w": 0.1551,
+    "h": 0.0163
+   }
+  }
+ ],
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 23,
+  "excluded": [],
+  "leading": {
+   "name": "Tarahumara",
+   "family": "Uto-Aztecan",
+   "z": 4.17
+  },
+  "candidates": [
+   {
+    "name": "Tarahumara",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Tarahumara-Guarijio",
+     "Tarahumaran"
+    ],
+    "z": 4.17,
+    "n": 8
+   },
+   {
+    "name": "Jiongnai",
+    "db": "Lexibank",
+    "family": "Hmong-Mien",
+    "path": [
+     "Hmong-Mien",
+     "Hmongic",
+     "Nuclear Hmongic-Ho Ne",
+     "Jiongnai-Ho Ne"
+    ],
+    "z": 3.43,
+    "n": 12
+   },
+   {
+    "name": "Yámana",
+    "db": "Lexibank",
+    "family": "Yámana",
+    "path": [
+     "Yámana"
+    ],
+    "z": 3.26,
+    "n": 11
+   },
+   {
+    "name": "Wiru",
+    "db": "Lexibank",
+    "family": "Wiru",
+    "path": [
+     "Wiru"
+    ],
+    "z": 3.13,
+    "n": 8
+   },
+   {
+    "name": "Merina",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Basap-Greater Barito",
+     "Greater Barito linkage"
+    ],
+    "z": 3.06,
+    "n": 11
+   },
+   {
+    "name": "Tanala",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Basap-Greater Barito",
+     "Greater Barito linkage"
+    ],
+    "z": 3.03,
+    "n": 11
+   },
+   {
+    "name": "girawa",
+    "db": "Lexibank",
+    "family": "Nuclear Trans New Guinea",
+    "path": [
+     "Nuclear Trans New Guinea",
+     "Madang",
+     "Croisilles",
+     "Mabuso"
+    ],
+    "z": 3.03,
+    "n": 10
+   },
+   {
+    "name": "Betsimisaraka",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Basap-Greater Barito",
+     "Greater Barito linkage"
+    ],
+    "z": 3.02,
+    "n": 11
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "belly",
+    "form": "tuba",
+    "ref": "ropá",
+    "d": 0.25
+   },
+   {
+    "concept": "die",
+    "form": "matica",
+    "ref": "mukú",
+    "d": 0.33
+   },
+   {
+    "concept": "sky",
+    "form": "quinaucudeo",
+    "ref": "riwigáči",
+    "d": 0.33
+   },
+   {
+    "concept": "see",
+    "form": "öâbata",
+    "ref": "načí",
+    "d": 0.4
+   },
+   {
+    "concept": "three",
+    "form": "piaduqui",
+    "ref": "bikiyá",
+    "d": 0.43
+   },
+   {
+    "concept": "all",
+    "form": "sabaque",
+    "ref": "omɑru̱ɑme",
+    "d": 0.62
+   },
+   {
+    "concept": "man",
+    "form": "herenary",
+    "ref": "rehói",
+    "d": 0.67
+   },
+   {
+    "concept": "earth (soil)",
+    "form": "etudeo",
+    "ref": "wée",
+    "d": 0.8
+   }
+  ]
+ },
+ "stats": {
+  "entries": 26,
+  "notes": 15,
+  "located": 26
+ },
+ "partial": null,
+ "relation": null
+}

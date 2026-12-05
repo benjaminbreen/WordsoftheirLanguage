@@ -3362,7 +3362,222 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Austronesian",
+   "Malayo-Polynesian",
+   "Eastern Malayo-Polynesian",
+   "Oceanic",
+   "Micronesian",
+   "Central Micronesian",
+   "Western Micronesian",
+   "Chuukic-Ponapeic",
+   "Trukic",
+   "Nuclear Trukic",
+   "Central Trukic"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.64,
+   0.41
+  ],
+  "concepts": 115,
+  "excluded": [],
+  "leading": {
+   "name": "Woleaian",
+   "family": "Austronesian",
+   "z": 7.0
+  },
+  "candidates": [
+   {
+    "name": "Woleaian",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 7.0,
+    "n": 37
+   },
+   {
+    "name": "Satawalese",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 6.86,
+    "n": 29
+   },
+   {
+    "name": "Ulithian",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 6.49,
+    "n": 29
+   },
+   {
+    "name": "Puluwatese",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 6.46,
+    "n": 38
+   },
+   {
+    "name": "TOBIAN_HATOHOBEIAN",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 5.44,
+    "n": 11
+   },
+   {
+    "name": "TOBIAN",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 5.07,
+    "n": 12
+   },
+   {
+    "name": "WOLEAIAN",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 4.34,
+    "n": 11
+   },
+   {
+    "name": "KULISUSU",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Celebic",
+     "Greater Eastern Celebic"
+    ],
+    "z": 4.21,
+    "n": 13
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "five",
+    "form": "limo′",
+    "ref": "liime",
+    "d": 0.0
+   },
+   {
+    "concept": "one",
+    "form": "su",
+    "ref": "se-",
+    "d": 0.0
+   },
+   {
+    "concept": "three",
+    "form": "saru′",
+    "ref": "seli-",
+    "d": 0.0
+   },
+   {
+    "concept": "back",
+    "form": "tŭkkalek′",
+    "ref": "taguru",
+    "d": 0.14
+   },
+   {
+    "concept": "drink",
+    "form": "lima",
+    "ref": "úlú-ma-",
+    "d": 0.2
+   },
+   {
+    "concept": "earth (soil)",
+    "form": "bŭr",
+    "ref": "bbelú",
+    "d": 0.25
+   },
+   {
+    "concept": "eat",
+    "form": "mŭkka",
+    "ref": "mʷoŋoo",
+    "d": 0.25
+   },
+   {
+    "concept": "fire",
+    "form": "yaf",
+    "ref": "yaafi",
+    "d": 0.25
+   },
+   {
+    "concept": "mosquito",
+    "form": "lam",
+    "ref": "-lomʷu",
+    "d": 0.25
+   },
+   {
+    "concept": "thou",
+    "form": "gŭr",
+    "ref": "geele",
+    "d": 0.25
+   },
+   {
+    "concept": "wind",
+    "form": "yang",
+    "ref": "yaaŋi",
+    "d": 0.25
+   },
+   {
+    "concept": "moon",
+    "form": "mŭkkŭm",
+    "ref": "me-rame",
+    "d": 0.33
+   }
+  ]
+ },
  "stats": {
   "entries": 226,
   "notes": 3,

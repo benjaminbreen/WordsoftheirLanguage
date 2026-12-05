@@ -1,0 +1,672 @@
+{
+ "schema": 1,
+ "id": "sino_popo",
+ "wtl": "WTL-0036a",
+ "heading": "The following words were obtained by the Rev. Mr. Crummell, from a crowd of recaptured Africans, landed at Sino, in Liberia, about two hundred miles west of Cape Palmas.",
+ "headings": [],
+ "language": {
+  "name": "Hausa",
+  "glottocode": "haus1257",
+  "family": "Afro-Asiatic",
+  "path": [
+   "Afro-Asiatic",
+   "Chadic",
+   "West Chadic",
+   "West Chadic A",
+   "West Chadic A.1"
+  ],
+  "labels": [
+   "Popo and Jelakufi People."
+  ]
+ },
+ "region": "Africa & Indian Ocean",
+ "book": {
+  "short": "Words from recaptured Africans landed at Sino, Liberia",
+  "title": "Stated Meeting, January 3, 1862",
+  "author": "J. P. Lesley (vocabularies obtained by Rev. Alexander Crummell)",
+  "printed": 1862,
+  "imprint": "Proceedings of the American Philosophical Society, 9, 1862, pp. 3-4",
+  "tcp": "",
+  "cover": "sino"
+ },
+ "provenance": {
+  "collector": "Rev. Alexander Crummell",
+  "place": "Sino, Liberia",
+  "heard": "before 1862"
+ },
+ "scan": {
+  "ia": "jstor-981531",
+  "url": "https://archive.org/details/jstor-981531",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Words taken by Alexander Crummell, with the help of interpreters, from about four hundred recaptured Africans landed from a United States war vessel at Sino, Liberia. Printed under the heading ‘Popo and Jelakufi People’; the words are Hausa.",
+ "pages": [
+  {
+   "leaf": 4,
+   "w": 1504,
+   "h": 2477,
+   "sm": "/scans/sino/0004-900.webp",
+   "lg": "/scans/sino/0004-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "Uli,",
+   "gloss": "1.",
+   "section": "",
+   "concepts": [
+    "ONE"
+   ]
+  },
+  {
+   "n": 2,
+   "form": "Biu,",
+   "gloss": "2.",
+   "section": "",
+   "concepts": [
+    "TWO"
+   ]
+  },
+  {
+   "n": 3,
+   "form": "Oku,",
+   "gloss": "3.",
+   "section": "",
+   "concepts": [
+    "THREE"
+   ]
+  },
+  {
+   "n": 4,
+   "form": "Hodu,",
+   "gloss": "4.",
+   "section": "",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3072,
+    "y": 0.2139,
+    "w": 0.2485,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 5,
+   "form": "Biat,",
+   "gloss": "5.",
+   "section": "",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3072,
+    "y": 0.2336,
+    "w": 0.2698,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 6,
+   "form": "Sid-da,",
+   "gloss": "6.",
+   "section": "",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3079,
+    "y": 0.2532,
+    "w": 0.2465,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 7,
+   "form": "Bok-koi,",
+   "gloss": "7.",
+   "section": "",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3053,
+    "y": 0.273,
+    "w": 0.3064,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 8,
+   "form": "Tok-quos,",
+   "gloss": "8.",
+   "section": "",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3059,
+    "y": 0.2928,
+    "w": 0.2499,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 9,
+   "form": "Tera,",
+   "gloss": "9.",
+   "section": "",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3059,
+    "y": 0.3124,
+    "w": 0.2698,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 10,
+   "form": "Go-mer,*",
+   "gloss": "10.",
+   "section": "",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3066,
+    "y": 0.3322,
+    "w": 0.2332,
+    "h": 0.0179
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "footnote: * Basque, 'amar.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 11,
+   "form": "Allar,",
+   "gloss": "Sun.",
+   "section": "",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1483,
+    "y": 0.3598,
+    "w": 0.2299,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 12,
+   "form": "Wa-ta,",
+   "gloss": "Moon.",
+   "section": "",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.147,
+    "y": 0.3877,
+    "w": 0.2419,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 13,
+   "form": "Bar-bar,",
+   "gloss": "Man.",
+   "section": "",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1477,
+    "y": 0.407,
+    "w": 0.2565,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 14,
+   "form": "Mut-chi,",
+   "gloss": "Woman.",
+   "section": "",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1463,
+    "y": 0.4268,
+    "w": 0.2612,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 15,
+   "form": "Han-nu,",
+   "gloss": "Hand.",
+   "section": "",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1463,
+    "y": 0.4464,
+    "w": 0.2572,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 16,
+   "form": "Koppa,",
+   "gloss": "Foot.",
+   "section": "",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1483,
+    "y": 0.4664,
+    "w": 0.2465,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 17,
+   "form": "Fis-ca,",
+   "gloss": "Face.",
+   "section": "",
+   "concepts": [
+    "FACE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.147,
+    "y": 0.4862,
+    "w": 0.2392,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 18,
+   "form": "Chik-i,",
+   "gloss": "Stomach.",
+   "section": "",
+   "concepts": [
+    "STOMACH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1477,
+    "y": 0.5057,
+    "w": 0.2426,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 19,
+   "form": "Dŭm-si,",
+   "gloss": "Arm.",
+   "section": "",
+   "concepts": [
+    "ARM"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1463,
+    "y": 0.5255,
+    "w": 0.2539,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 20,
+   "form": "Hai-ko-li,",
+   "gloss": "Teeth.",
+   "section": "",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1463,
+    "y": 0.5451,
+    "w": 0.2718,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 21,
+   "form": "Hal-lis-si,",
+   "gloss": "Tongue.",
+   "section": "",
+   "concepts": [
+    "TONGUE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1463,
+    "y": 0.5665,
+    "w": 0.2725,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 22,
+   "form": "Gai-si,",
+   "gloss": "Hair.",
+   "section": "",
+   "concepts": [
+    "HAIR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1483,
+    "y": 0.5843,
+    "w": 0.2359,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 23,
+   "form": "Kai-si,",
+   "gloss": "Head.",
+   "section": "",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.147,
+    "y": 0.6036,
+    "w": 0.2406,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 24,
+   "form": "Han-si,",
+   "gloss": "Nose.",
+   "section": "",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.147,
+    "y": 0.6234,
+    "w": 0.2472,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 25,
+   "form": "Quin-ni,",
+   "gloss": "Ear.",
+   "section": "",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1477,
+    "y": 0.6428,
+    "w": 0.2565,
+    "h": 0.0179
+   }
+  },
+  {
+   "n": 26,
+   "form": "Id-o,",
+   "gloss": "Eye.",
+   "section": "",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1463,
+    "y": 0.6644,
+    "w": 0.218,
+    "h": 0.0179
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Afro-Asiatic",
+   "Chadic",
+   "West Chadic",
+   "West Chadic A",
+   "West Chadic A.1",
+   "Hausa"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.98
+  ],
+  "concepts": 26,
+  "excluded": [],
+  "leading": {
+   "name": "Hausa",
+   "family": "Afro-Asiatic",
+   "z": 11.11
+  },
+  "candidates": [
+   {
+    "name": "Hausa",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "West Chadic",
+     "West Chadic A"
+    ],
+    "z": 11.11,
+    "n": 25
+   },
+   {
+    "name": "(Họ́usa) Káno",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "West Chadic",
+     "West Chadic A"
+    ],
+    "z": 10.67,
+    "n": 25
+   },
+   {
+    "name": "Hausa",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "West Chadic",
+     "West Chadic A"
+    ],
+    "z": 10.63,
+    "n": 25
+   },
+   {
+    "name": "(Họ́usa) Kádzīna",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "West Chadic",
+     "West Chadic A"
+    ],
+    "z": 10.41,
+    "n": 25
+   },
+   {
+    "name": "Hausa",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "West Chadic",
+     "West Chadic A"
+    ],
+    "z": 10.36,
+    "n": 24
+   },
+   {
+    "name": "HAUSA",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "West Chadic",
+     "West Chadic A"
+    ],
+    "z": 6.64,
+    "n": 14
+   },
+   {
+    "name": "HAUSA_5",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "West Chadic",
+     "West Chadic A"
+    ],
+    "z": 6.51,
+    "n": 14
+   },
+   {
+    "name": "HAUSA_4",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "West Chadic",
+     "West Chadic A"
+    ],
+    "z": 5.89,
+    "n": 14
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "eye",
+    "form": "Id-o",
+    "ref": "ido",
+    "d": 0.0
+   },
+   {
+    "concept": "face",
+    "form": "Fis-ca",
+    "ref": "fuska",
+    "d": 0.0
+   },
+   {
+    "concept": "foot",
+    "form": "Koppa",
+    "ref": "kˀafa",
+    "d": 0.0
+   },
+   {
+    "concept": "four",
+    "form": "Hodu",
+    "ref": "huɗu",
+    "d": 0.0
+   },
+   {
+    "concept": "hand",
+    "form": "Han-nu",
+    "ref": "hannu",
+    "d": 0.0
+   },
+   {
+    "concept": "moon",
+    "form": "Wa-ta",
+    "ref": "wata",
+    "d": 0.0
+   },
+   {
+    "concept": "nine",
+    "form": "Tera",
+    "ref": "tara",
+    "d": 0.0
+   },
+   {
+    "concept": "seven",
+    "form": "Bok-koi",
+    "ref": "bakwai",
+    "d": 0.0
+   },
+   {
+    "concept": "six",
+    "form": "Sid-da",
+    "ref": "shida",
+    "d": 0.0
+   },
+   {
+    "concept": "stomach",
+    "form": "Chik-i",
+    "ref": "ciki",
+    "d": 0.0
+   },
+   {
+    "concept": "three",
+    "form": "Oku",
+    "ref": "uku",
+    "d": 0.0
+   },
+   {
+    "concept": "tooth",
+    "form": "Hai-ko-li",
+    "ref": "hakˀori",
+    "d": 0.0
+   }
+  ]
+ },
+ "stats": {
+  "entries": 26,
+  "notes": 1,
+  "located": 23
+ },
+ "partial": null,
+ "relation": null
+}

@@ -1,0 +1,1885 @@
+{
+ "schema": 1,
+ "id": "piaroa",
+ "wtl": "WTL-0042c",
+ "heading": "I obtained lately a manuscript copy of the vocabularies of some languages spoken on the Upper Orinoco and its affluents which had been collected by Mr F. Montolieu, a Frenchman, who for several years acted first as secretary to the governor of the Venezuelan territory Amazonas and was finally governor himself (1870 to 1876).",
+ "headings": [
+  "III. Piaroa.",
+  "III. Piaroa. Some phrases.",
+  "III. Piaroa. Numerals."
+ ],
+ "language": {
+  "name": "Piaroa",
+  "glottocode": "piar1243",
+  "family": "Saliban",
+  "path": [
+   "Saliban",
+   "Maco-Piaroa"
+  ],
+  "labels": [
+   "Piaroa"
+  ]
+ },
+ "region": "Caribbean & South America",
+ "book": {
+  "short": "Upper Orinoco Vocabularies",
+  "title": "Upper Orinoco Vocabularies",
+  "author": "A. Ernst",
+  "printed": 1895,
+  "imprint": "The American Anthropologist, VIII, 1895, pp. 393-401",
+  "tcp": "",
+  "cover": "orinoco"
+ },
+ "provenance": {
+  "collector": "F. Montolieu",
+  "place": "Upper Orinoco",
+  "heard": "1870–76"
+ },
+ "scan": {
+  "ia": "jstor-658385",
+  "url": "https://archive.org/details/jstor-658385",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Spanish-keyed vocabularies of Yavitero (second half, from L), Puinabo and Piaroa collected by F. Montolieu, a former governor of the Venezuelan territory Amazonas, and published by A. Ernst from a manuscript copy.",
+ "pages": [
+  {
+   "leaf": 6,
+   "w": 1548,
+   "h": 2450,
+   "sm": "/scans/orinoco/0006-900.webp",
+   "lg": "/scans/orinoco/0006-1800.webp"
+  },
+  {
+   "leaf": 7,
+   "w": 1548,
+   "h": 2450,
+   "sm": "/scans/orinoco/0007-900.webp",
+   "lg": "/scans/orinoco/0007-1800.webp"
+  },
+  {
+   "leaf": 8,
+   "w": 1548,
+   "h": 2450,
+   "sm": "/scans/orinoco/0008-900.webp",
+   "lg": "/scans/orinoco/0008-1800.webp"
+  },
+  {
+   "leaf": 9,
+   "w": 1548,
+   "h": 2450,
+   "sm": "/scans/orinoco/0009-900.webp",
+   "lg": "/scans/orinoco/0009-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "aóua",
+   "gloss": "Ají",
+   "section": "III. Piaroa.",
+   "trans": "Capsicum",
+   "box": {
+    "page": 0,
+    "x": 0.5573,
+    "y": 0.7284,
+    "w": 0.0792,
+    "h": 0.017
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: Capsicum; also printed: erate, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 2,
+   "form": "anfuaté",
+   "gloss": "Anzuelo",
+   "section": "III. Piaroa.",
+   "trans": "fishing hook",
+   "box": {
+    "page": 1,
+    "x": 0.2012,
+    "y": 0.4086,
+    "w": 0.5305,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: fishing hook; also printed: awache, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 3,
+   "form": "ajuca",
+   "gloss": "Araña mono",
+   "section": "III. Piaroa.",
+   "trans": "a large spider, Avicularia blondi",
+   "box": {
+    "page": 1,
+    "x": 0.2012,
+    "y": 0.4284,
+    "w": 0.641,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: a large spider, Avicularia blondi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 4,
+   "form": "adigua",
+   "gloss": "Bien",
+   "section": "III. Piaroa.",
+   "trans": "well",
+   "concepts": [
+    "WELL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2031,
+    "y": 0.4486,
+    "w": 0.5221,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: well; also printed: adiba, Cr.; adigua, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 5,
+   "form": "uaraté-zapa",
+   "gloss": "Cabuya",
+   "section": "III. Piaroa.",
+   "trans": "string",
+   "concepts": [
+    "STRING"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2018,
+    "y": 0.4692,
+    "w": 0.3419,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: string",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 6,
+   "form": "aijá",
+   "gloss": "Café",
+   "section": "III. Piaroa.",
+   "trans": "coffee",
+   "concepts": [
+    "COFFEE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2018,
+    "y": 0.4894,
+    "w": 0.3393,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: coffee; also printed: cawe, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 7,
+   "form": "camarada",
+   "gloss": "Camarada",
+   "section": "III. Piaroa.",
+   "trans": "comrade",
+   "box": {
+    "page": 1,
+    "x": 0.2012,
+    "y": 0.5096,
+    "w": 0.5072,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: comrade; printed: (Spanish)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 8,
+   "form": "uadé",
+   "gloss": "Canalete",
+   "section": "III. Piaroa.",
+   "trans": "oar",
+   "concepts": [
+    "OAR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2018,
+    "y": 0.5296,
+    "w": 0.4355,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: oar; also printed: guaiguade, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 9,
+   "form": "puñatá",
+   "gloss": "Camisa",
+   "section": "III. Piaroa.",
+   "trans": "shirt",
+   "concepts": [
+    "SHIRT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2018,
+    "y": 0.55,
+    "w": 0.4678,
+    "h": 0.0175,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: shirt; also printed: asca hisata, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 10,
+   "form": "ufcú",
+   "gloss": "Candela",
+   "section": "III. Piaroa.",
+   "trans": "fire",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2018,
+    "y": 0.5702,
+    "w": 0.5286,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: fire; also printed: huskuk, Ch.; ocoura, Cr.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 11,
+   "form": "nanaja",
+   "gloss": "Canto de guerrá",
+   "section": "III. Piaroa.",
+   "trans": "war song",
+   "box": {
+    "page": 1,
+    "x": 0.2018,
+    "y": 0.5908,
+    "w": 0.4245,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: war song",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 12,
+   "form": "aje",
+   "gloss": "Caño",
+   "section": "III. Piaroa.",
+   "trans": "branch of a river",
+   "box": {
+    "page": 1,
+    "x": 0.2025,
+    "y": 0.6108,
+    "w": 0.3477,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: branch of a river",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 13,
+   "form": "majá",
+   "gloss": "Caña dulce",
+   "section": "III. Piaroa.",
+   "trans": "sugar cane",
+   "box": {
+    "page": 1,
+    "x": 0.2018,
+    "y": 0.6306,
+    "w": 0.4969,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: sugar cane; also printed: naha, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 14,
+   "form": "inichi",
+   "gloss": "Casaba",
+   "section": "III. Piaroa.",
+   "trans": "cassava bread",
+   "box": {
+    "page": 1,
+    "x": 0.2018,
+    "y": 0.651,
+    "w": 0.4898,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: cassava bread; also printed: ynisi, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 15,
+   "form": "añ-na",
+   "gloss": "Cebucan",
+   "section": "III. Piaroa.",
+   "trans": "cassava-press",
+   "box": {
+    "page": 1,
+    "x": 0.2025,
+    "y": 0.6714,
+    "w": 0.3774,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: cassava-press",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 16,
+   "form": "muijaca",
+   "gloss": "Cerro",
+   "section": "III. Piaroa.",
+   "trans": "mountain",
+   "concepts": [
+    "MOUNTAIN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2025,
+    "y": 0.6912,
+    "w": 0.4795,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: mountain; also printed: ynagua, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 17,
+   "form": "tryata",
+   "gloss": "Conversar",
+   "section": "III. Piaroa.",
+   "trans": "to talk",
+   "concepts": [
+    "TALK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2025,
+    "y": 0.7114,
+    "w": 0.3193,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: to talk",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 18,
+   "form": "guaipa",
+   "gloss": "Copahiba",
+   "section": "III. Piaroa.",
+   "trans": "copaiva",
+   "box": {
+    "page": 1,
+    "x": 0.2025,
+    "y": 0.732,
+    "w": 0.338,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: copaiva",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 19,
+   "form": "nauadé",
+   "gloss": "Cuchillo",
+   "section": "III. Piaroa.",
+   "trans": "knife",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2025,
+    "y": 0.7518,
+    "w": 0.4685,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: knife; also printed: naguade, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 20,
+   "form": "manana",
+   "gloss": "Curare",
+   "section": "III. Piaroa.",
+   "trans": "curare, arrow-poison",
+   "box": {
+    "page": 1,
+    "x": 0.2025,
+    "y": 0.7726,
+    "w": 0.6358,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: curare, arrow-poison; also printed: maeneme, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 21,
+   "form": "jit-t",
+   "gloss": "Dame",
+   "section": "III. Piaroa.",
+   "trans": "give me",
+   "box": {
+    "page": 1,
+    "x": 0.2044,
+    "y": 0.7926,
+    "w": 0.2585,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: give me",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 22,
+   "form": "anfu-etisa",
+   "gloss": "Diablo",
+   "section": "III. Piaroa.",
+   "trans": "devil",
+   "concepts": [
+    "DEVIL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2031,
+    "y": 0.8126,
+    "w": 0.3031,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: devil",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 23,
+   "form": "monó",
+   "gloss": "Dia",
+   "section": "III. Piaroa.",
+   "trans": "day",
+   "concepts": [
+    "DAY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2031,
+    "y": 0.8326,
+    "w": 0.4168,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: day; also printed: morho (sun), Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 24,
+   "form": "ten-né",
+   "gloss": "Donde",
+   "section": "III. Piaroa.",
+   "trans": "where",
+   "concepts": [
+    "WHERE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2037,
+    "y": 0.8512,
+    "w": 0.2721,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: where",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 25,
+   "form": "enucu-acuese",
+   "gloss": "No entiendo",
+   "section": "III. Piaroa.",
+   "trans": "I do not understand",
+   "box": {
+    "page": 1,
+    "x": 0.2031,
+    "y": 0.8716,
+    "w": 0.577,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: I do not understand",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 26,
+   "form": "culupa",
+   "gloss": "Escopeta",
+   "section": "III. Piaroa.",
+   "trans": "gun",
+   "concepts": [
+    "GUN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2037,
+    "y": 0.892,
+    "w": 0.5983,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: gun; also printed: cuhupe, Ch. (Span. chopo)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 27,
+   "form": "enucu",
+   "gloss": "Escucho",
+   "section": "III. Piaroa.",
+   "trans": "I listen",
+   "box": {
+    "page": 1,
+    "x": 0.2037,
+    "y": 0.9112,
+    "w": 0.5214,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: I listen; printed: (= I understand)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 28,
+   "form": "tejatoba",
+   "gloss": "Espejo",
+   "section": "III. Piaroa.",
+   "trans": "looking-glass",
+   "box": {
+    "page": 2,
+    "x": 0.201,
+    "y": 0.1072,
+    "w": 0.5005,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: looking-glass; also printed: tijata, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 29,
+   "form": "suraja",
+   "gloss": "Feo",
+   "section": "III. Piaroa.",
+   "trans": "ugly",
+   "concepts": [
+    "UGLY"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.201,
+    "y": 0.1274,
+    "w": 0.226,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: ugly",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 30,
+   "form": "jucua-cua",
+   "gloss": "Hablo",
+   "section": "III. Piaroa.",
+   "trans": "I speak",
+   "box": {
+    "page": 2,
+    "x": 0.2016,
+    "y": 0.1476,
+    "w": 0.3248,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: I speak",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 31,
+   "form": "jucua-ta",
+   "gloss": "Hablas",
+   "section": "III. Piaroa.",
+   "trans": "you speak",
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.1679,
+    "w": 0.3519,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: you speak",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 32,
+   "form": "jumeto",
+   "gloss": "Hombre",
+   "section": "III. Piaroa.",
+   "trans": "man",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.201,
+    "y": 0.1879,
+    "w": 0.3862,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: man; also printed: ovo, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 33,
+   "form": "eninajé",
+   "gloss": "Grande",
+   "section": "III. Piaroa.",
+   "trans": "large",
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.2076,
+    "w": 0.401,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: large; also printed: buio, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 34,
+   "form": "camuja",
+   "gloss": "Luna",
+   "section": "III. Piaroa.",
+   "trans": "moon",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.2016,
+    "y": 0.2274,
+    "w": 0.4068,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: moon; also printed: chawa, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 35,
+   "form": "ureda",
+   "gloss": "Machete",
+   "section": "III. Piaroa.",
+   "trans": "cutlas",
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.2476,
+    "w": 0.4424,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: cutlas; also printed: curoode, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 36,
+   "form": "itzu",
+   "gloss": "Maduro",
+   "section": "III. Piaroa.",
+   "trans": "ripe",
+   "concepts": [
+    "RIPE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.201,
+    "y": 0.2668,
+    "w": 0.2376,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: ripe",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 37,
+   "form": "chura",
+   "gloss": "Malo",
+   "section": "III. Piaroa.",
+   "trans": "bad",
+   "concepts": [
+    "BAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.201,
+    "y": 0.2883,
+    "w": 0.5412,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: bad; also printed: suraa hiso (very bad), Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 38,
+   "form": "duta",
+   "gloss": "Marima",
+   "section": "III. Piaroa.",
+   "trans": "the inner bark of a species of Lecythis, used as cloth",
+   "box": {
+    "page": 2,
+    "x": 0.2268,
+    "y": 0.3287,
+    "w": 0.151,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: the inner bark of a species of Lecythis, used as cloth",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 39,
+   "form": "naté",
+   "gloss": "Mujer",
+   "section": "III. Piaroa.",
+   "trans": "woman",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.3489,
+    "w": 0.3888,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: woman; also printed: isaho, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 40,
+   "form": "pujate",
+   "gloss": "Niña",
+   "section": "III. Piaroa.",
+   "trans": "girl",
+   "concepts": [
+    "GIRL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1997,
+    "y": 0.3685,
+    "w": 0.381,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: girl; also printed: chistiho, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 41,
+   "form": "iodó",
+   "gloss": "Noche",
+   "section": "III. Piaroa.",
+   "trans": "night",
+   "concepts": [
+    "NIGHT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1997,
+    "y": 0.3874,
+    "w": 0.2428,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: night",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 42,
+   "form": "u-uoto",
+   "gloss": "Nosotros",
+   "section": "III. Piaroa.",
+   "trans": "we",
+   "concepts": [
+    "WE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.4081,
+    "w": 0.2589,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: we",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 43,
+   "form": "corao",
+   "gloss": "Oro",
+   "section": "III. Piaroa.",
+   "trans": "gold",
+   "concepts": [
+    "GOLD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.4295,
+    "w": 0.2098,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: gold",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 44,
+   "form": "piquin-dian",
+   "gloss": "Pequeño",
+   "section": "III. Piaroa.",
+   "trans": "small",
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.4495,
+    "w": 0.4734,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: small; also printed: ykia, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 45,
+   "form": "muéké",
+   "gloss": "Periquito",
+   "section": "III. Piaroa.",
+   "trans": "a small parrot",
+   "concepts": [
+    "PARROT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.201,
+    "y": 0.4695,
+    "w": 0.3984,
+    "h": 0.018,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: a small parrot",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 46,
+   "form": "pubí",
+   "gloss": "Piapoco",
+   "section": "III. Piaroa.",
+   "trans": "a bird, Rhamphastos sp.",
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.4919,
+    "w": 0.4857,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: a bird, Rhamphastos sp.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 47,
+   "form": "baruru",
+   "gloss": "Plátano",
+   "section": "III. Piaroa.",
+   "trans": "plantain",
+   "concepts": [
+    "PLANTAIN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.5117,
+    "w": 0.4708,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: plantain; also printed: paruro, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 48,
+   "form": "tabuara",
+   "gloss": "Puerto",
+   "section": "III. Piaroa.",
+   "trans": "port, landing",
+   "box": {
+    "page": 2,
+    "x": 0.201,
+    "y": 0.5319,
+    "w": 0.3726,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: port, landing",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 49,
+   "form": "paragua",
+   "gloss": "Rio",
+   "section": "III. Piaroa.",
+   "trans": "river",
+   "concepts": [
+    "RIVER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.5519,
+    "w": 0.2479,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: river",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 50,
+   "form": "niña-ja-ia",
+   "gloss": "Ron",
+   "section": "III. Piaroa.",
+   "trans": "rum",
+   "box": {
+    "page": 2,
+    "x": 0.2003,
+    "y": 0.5723,
+    "w": 0.4786,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: rum; printed: (ahiia, water, Cr.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 51,
+   "form": "mono canuja",
+   "gloss": "Sol",
+   "section": "III. Piaroa.",
+   "trans": "sun",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.199,
+    "y": 0.5923,
+    "w": 0.4178,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: sun; also printed: morho, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 52,
+   "form": "cadi-uca",
+   "gloss": "Sombrero",
+   "section": "III. Piaroa.",
+   "trans": "hat",
+   "concepts": [
+    "HAT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1984,
+    "y": 0.6119,
+    "w": 0.4534,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: hat; also printed: kyuhak, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 53,
+   "form": "ja-jet-né",
+   "gloss": "Tabaco",
+   "section": "III. Piaroa.",
+   "trans": "tobacco",
+   "concepts": [
+    "TOBACCO"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1984,
+    "y": 0.6325,
+    "w": 0.5729,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: tobacco; also printed: haté, Cr.; haatei, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 54,
+   "form": "cañári",
+   "gloss": "Tinaja",
+   "section": "III. Piaroa.",
+   "trans": "water-vessel",
+   "box": {
+    "page": 2,
+    "x": 0.1984,
+    "y": 0.6528,
+    "w": 0.3455,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: water-vessel",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 55,
+   "form": "baraj",
+   "gloss": "Totuma",
+   "section": "III. Piaroa.",
+   "trans": "calabash",
+   "concepts": [
+    "CALABASH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1984,
+    "y": 0.6728,
+    "w": 0.642,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: calabash; also printed: mukiriba, Ch.; mourica, Cr.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 56,
+   "form": "u-cu",
+   "gloss": "Tú",
+   "section": "III. Piaroa.",
+   "trans": "thou, you",
+   "box": {
+    "page": 2,
+    "x": 0.1984,
+    "y": 0.6934,
+    "w": 0.2557,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: thou, you",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 57,
+   "form": "i-it",
+   "gloss": "Véndeme",
+   "section": "III. Piaroa.",
+   "trans": "sell me",
+   "box": {
+    "page": 2,
+    "x": 0.199,
+    "y": 0.7132,
+    "w": 0.2841,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: sell me",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 58,
+   "form": "u-cutu",
+   "gloss": "Vosotros",
+   "section": "III. Piaroa.",
+   "trans": "you, pl.",
+   "box": {
+    "page": 2,
+    "x": 0.1984,
+    "y": 0.7336,
+    "w": 0.3171,
+    "h": 0.018,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: you, pl.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 59,
+   "form": "erédaca",
+   "gloss": "Yeso blanco",
+   "section": "III. Piaroa.",
+   "trans": "white plaster, gypsum",
+   "box": {
+    "page": 2,
+    "x": 0.1971,
+    "y": 0.7536,
+    "w": 0.5412,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: white plaster, gypsum",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 60,
+   "form": "T-ten",
+   "gloss": "Yo",
+   "section": "III. Piaroa.",
+   "trans": "I",
+   "concepts": [
+    "I"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1984,
+    "y": 0.7734,
+    "w": 0.1659,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: I",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 61,
+   "form": "peneta-já",
+   "gloss": "Vamos á dormir",
+   "section": "III. Piaroa. Some phrases.",
+   "trans": "let us go to sleep",
+   "box": {
+    "page": 2,
+    "x": 0.1977,
+    "y": 0.8228,
+    "w": 0.5457,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: let us go to sleep",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 62,
+   "form": "chiratucua",
+   "gloss": "Vamos á comer",
+   "section": "III. Piaroa. Some phrases.",
+   "trans": "let us eat",
+   "box": {
+    "page": 2,
+    "x": 0.1977,
+    "y": 0.8428,
+    "w": 0.6795,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: let us eat; also printed: chuscua (to eat), Ch.; footnote: Cfr. the Chibcha bsoscua, to eat.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 63,
+   "form": "taratimua",
+   "gloss": "Vámonos",
+   "section": "III. Piaroa. Some phrases.",
+   "trans": "let us go",
+   "box": {
+    "page": 2,
+    "x": 0.1977,
+    "y": 0.8623,
+    "w": 0.3765,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: let us go",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 64,
+   "form": "ichi-ua",
+   "gloss": "Ven acá",
+   "section": "III. Piaroa. Some phrases.",
+   "trans": "come here!",
+   "box": {
+    "page": 2,
+    "x": 0.1977,
+    "y": 0.8819,
+    "w": 0.5005,
+    "h": 0.018
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "English as printed: come here!; also printed: thivaa, Ch.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 65,
+   "form": "nanté",
+   "gloss": "1",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "one",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2793,
+    "y": 0.1279,
+    "w": 0.1035,
+    "h": 0.0175
+   }
+  },
+  {
+   "n": 66,
+   "form": "tajo",
+   "gloss": "2",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "two",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2787,
+    "y": 0.1486,
+    "w": 0.0848,
+    "h": 0.0175
+   }
+  },
+  {
+   "n": 67,
+   "form": "uameta",
+   "gloss": "3",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "three",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2774,
+    "y": 0.1677,
+    "w": 0.1242,
+    "h": 0.0175
+   }
+  },
+  {
+   "n": 68,
+   "form": "imuté",
+   "gloss": "4",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "four",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2774,
+    "y": 0.1888,
+    "w": 0.1054,
+    "h": 0.0175
+   }
+  },
+  {
+   "n": 69,
+   "form": "imoterua",
+   "gloss": "5",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "five",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2774,
+    "y": 0.2088,
+    "w": 0.1403,
+    "h": 0.0175
+   }
+  },
+  {
+   "n": 70,
+   "form": "caramuté nanté",
+   "gloss": "6",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "six",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2774,
+    "y": 0.2288,
+    "w": 0.3102,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed: (5 + 1)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 71,
+   "form": "caramuté tajo",
+   "gloss": "7",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "seven",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2774,
+    "y": 0.2494,
+    "w": 0.2882,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed: (5 + 2)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 72,
+   "form": "caramuté uameta",
+   "gloss": "8",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "eight",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2774,
+    "y": 0.2696,
+    "w": 0.327,
+    "h": 0.0175
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed: (5 + 3)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 73,
+   "form": "tanmoredué",
+   "gloss": "9",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "nine",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.278,
+    "y": 0.29,
+    "w": 0.1694,
+    "h": 0.0175
+   }
+  },
+  {
+   "n": 74,
+   "form": "tanmoredé",
+   "gloss": "10",
+   "section": "III. Piaroa. Numerals.",
+   "trans": "ten",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2677,
+    "y": 0.309,
+    "w": 0.1681,
+    "h": 0.0175
+   }
+  }
+ ],
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 41,
+  "excluded": [],
+  "leading": {
+   "name": "DAMANA",
+   "family": "Chibchan",
+   "z": 3.73
+  },
+  "candidates": [
+   {
+    "name": "DAMANA",
+    "db": "ASJP",
+    "family": "Chibchan",
+    "path": [
+     "Chibchan",
+     "Core Chibchan",
+     "Magdalenic",
+     "Northern Magdalenic"
+    ],
+    "z": 3.73,
+    "n": 8
+   },
+   {
+    "name": "TOMINI",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Celebic",
+     "Greater Eastern Celebic"
+    ],
+    "z": 3.72,
+    "n": 8
+   },
+   {
+    "name": "MAXAKALI",
+    "db": "ASJP",
+    "family": "Nuclear-Macro-Je",
+    "path": [
+     "Nuclear-Macro-Je",
+     "Maxakali-Borum",
+     "Maxakalian",
+     "Nuclear Maxakalian"
+    ],
+    "z": 3.34,
+    "n": 8
+   },
+   {
+    "name": "AVAR_ZAKATALY",
+    "db": "ASJP",
+    "family": "Nakh-Daghestanian",
+    "path": [
+     "Nakh-Daghestanian",
+     "Daghestanian",
+     "Avar-Andic-Tsezic",
+     "Avar"
+    ],
+    "z": 3.28,
+    "n": 8
+   },
+   {
+    "name": "AVAR_KUSUR",
+    "db": "ASJP",
+    "family": "Nakh-Daghestanian",
+    "path": [
+     "Nakh-Daghestanian",
+     "Daghestanian",
+     "Avar-Andic-Tsezic",
+     "Avar"
+    ],
+    "z": 3.26,
+    "n": 8
+   },
+   {
+    "name": "AVAR_2",
+    "db": "ASJP",
+    "family": "Nakh-Daghestanian",
+    "path": [
+     "Nakh-Daghestanian",
+     "Daghestanian",
+     "Avar-Andic-Tsezic",
+     "Avar"
+    ],
+    "z": 3.25,
+    "n": 11
+   },
+   {
+    "name": "WARUNA",
+    "db": "ASJP",
+    "family": "Suki-Gogodala",
+    "path": [
+     "Suki-Gogodala",
+     "Gogodalic",
+     "Ari-Waruna",
+     "Waruna"
+    ],
+    "z": 3.23,
+    "n": 8
+   },
+   {
+    "name": "GYEM",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Kainji"
+    ],
+    "z": 3.17,
+    "n": 8
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "mountain",
+    "form": "muijaca",
+    "ref": "k3ngaga",
+    "d": 0.29
+   },
+   {
+    "concept": "sun",
+    "form": "mono canuja",
+    "ref": "mamaduisa jui",
+    "d": 0.3
+   },
+   {
+    "concept": "we",
+    "form": "u-uoto",
+    "ref": "nawind~ina",
+    "d": 0.44
+   },
+   {
+    "concept": "fire",
+    "form": "ufcú",
+    "ref": "gie",
+    "d": 0.5
+   },
+   {
+    "concept": "two",
+    "form": "tajo",
+    "ref": "mowa",
+    "d": 0.5
+   },
+   {
+    "concept": "one",
+    "form": "nanté",
+    "ref": "ingw~i",
+    "d": 0.6
+   },
+   {
+    "concept": "i",
+    "form": "T-ten",
+    "ref": "ra",
+    "d": 0.67
+   },
+   {
+    "concept": "night",
+    "form": "iodó",
+    "ref": "Se",
+    "d": 0.67
+   }
+  ]
+ },
+ "stats": {
+  "entries": 74,
+  "notes": 67,
+  "located": 74
+ },
+ "partial": null,
+ "relation": null
+}

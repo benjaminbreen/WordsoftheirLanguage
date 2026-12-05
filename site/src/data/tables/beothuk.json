@@ -1784,7 +1784,7 @@
    "gloss": "Needle",
    "section": "",
    "concepts": [
-    "NEEDLE (FOR SEWING)"
+    "NEEDLE (CLASSIFIER)"
    ],
    "box": {
     "page": 1,
@@ -3070,7 +3070,196 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Beothuk"
+  ],
+  "support": [
+   0.87
+  ],
+  "concepts": 121,
+  "excluded": [],
+  "leading": {
+   "name": "BEOTHUK",
+   "family": "Beothuk",
+   "z": 10.69
+  },
+  "candidates": [
+   {
+    "name": "BEOTHUK",
+    "db": "ASJP",
+    "family": "Beothuk",
+    "path": [
+     "Beothuk"
+    ],
+    "z": 10.69,
+    "n": 16
+   },
+   {
+    "name": "Malgana",
+    "db": "Lexibank",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "South-West Pama-Nyungan",
+     "Kartu-Nhanda",
+     "Kartu"
+    ],
+    "z": 5.26,
+    "n": 41
+   },
+   {
+    "name": "GULA_IRO",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "North Volta-Congo",
+     "Bua-Kim-Day"
+    ],
+    "z": 4.06,
+    "n": 24
+   },
+   {
+    "name": "DEWAS_RAI",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Indo-Iranian",
+     "Indo-Aryan"
+    ],
+    "z": 3.59,
+    "n": 26
+   },
+   {
+    "name": "ITONAMA",
+    "db": "ASJP",
+    "family": "Itonama",
+    "path": [
+     "Itonama"
+    ],
+    "z": 3.53,
+    "n": 16
+   },
+   {
+    "name": "G44a_NGAZIDJA",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 3.36,
+    "n": 15
+   },
+   {
+    "name": "AWABAKAL",
+    "db": "ASJP",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "Southeastern Pama-Nyungan",
+     "New South Wales Pama-Nyungan",
+     "Yuin-Kuri"
+    ],
+    "z": 3.32,
+    "n": 16
+   },
+   {
+    "name": "LOWER_SORBIAN_2",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Balto-Slavic",
+     "Slavic"
+    ],
+    "z": 3.18,
+    "n": 16
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "blood",
+    "form": "izzobauth",
+    "ref": "izobau8",
+    "d": 0.0
+   },
+   {
+    "concept": "breast",
+    "form": "begomot",
+    "ref": "bogomot",
+    "d": 0.0
+   },
+   {
+    "concept": "ear",
+    "form": "mooshaman",
+    "ref": "moSaman",
+    "d": 0.0
+   },
+   {
+    "concept": "fire",
+    "form": "woodrat",
+    "ref": "wodrat",
+    "d": 0.0
+   },
+   {
+    "concept": "hand",
+    "form": "memet",
+    "ref": "memet",
+    "d": 0.0
+   },
+   {
+    "concept": "knee",
+    "form": "hodamishit",
+    "ref": "hodamiSit",
+    "d": 0.0
+   },
+   {
+    "concept": "nose",
+    "form": "geen",
+    "ref": "gen",
+    "d": 0.0
+   },
+   {
+    "concept": "one",
+    "form": "gathet",
+    "ref": "ga8et",
+    "d": 0.0
+   },
+   {
+    "concept": "tongue",
+    "form": "memasuck",
+    "ref": "memasuk",
+    "d": 0.0
+   },
+   {
+    "concept": "two",
+    "form": "adasic",
+    "ref": "adasic",
+    "d": 0.0
+   },
+   {
+    "concept": "water",
+    "form": "ebautho",
+    "ref": "ebau8o",
+    "d": 0.0
+   },
+   {
+    "concept": "dog",
+    "form": "mammasmeet",
+    "ref": "mamasamet",
+    "d": 0.11
+   }
+  ]
+ },
  "stats": {
   "entries": 203,
   "notes": 1,

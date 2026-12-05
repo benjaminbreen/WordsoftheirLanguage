@@ -34,7 +34,7 @@
  "provenance": {
   "collector": "A. Campbell",
   "place": "Darjeeling",
-  "heard": ""
+  "heard": "before 1869"
  },
  "scan": {
   "ia": "jstor-3014347",
@@ -2916,7 +2916,7 @@
    "gloss": "needle",
    "section": "Limboo Vocabulary. Two Hundred Words.",
    "concepts": [
-    "NEEDLE (FOR SEWING)"
+    "NEEDLE (CLASSIFIER)"
    ],
    "box": {
     "page": 1,
@@ -5092,7 +5092,211 @@
    }
   }
  ],
- "identification": null,
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Sino-Tibetan",
+   "Himalayish",
+   "Mahakiranti",
+   "Kiranti",
+   "Eastern Kiranti",
+   "Tamar"
+  ],
+  "support": [
+   0.96,
+   0.69,
+   0.69,
+   0.69,
+   0.68,
+   0.47
+  ],
+  "concepts": 284,
+  "excluded": [],
+  "leading": {
+   "name": "Kiranti_Limbu",
+   "family": "Sino-Tibetan",
+   "z": 20.1
+  },
+  "candidates": [
+   {
+    "name": "Kiranti_Limbu",
+    "db": "Lexibank",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Himalayish",
+     "Mahakiranti",
+     "Kiranti"
+    ],
+    "z": 20.1,
+    "n": 116
+   },
+   {
+    "name": "LIMBU",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Himalayish",
+     "Mahakiranti",
+     "Kiranti"
+    ],
+    "z": 11.08,
+    "n": 33
+   },
+   {
+    "name": "MEWA_KHOLA_LIMBU",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Himalayish",
+     "Mahakiranti",
+     "Kiranti"
+    ],
+    "z": 10.09,
+    "n": 33
+   },
+   {
+    "name": "SOUTHERN_YAMPHU",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Himalayish",
+     "Mahakiranti",
+     "Kiranti"
+    ],
+    "z": 8.11,
+    "n": 31
+   },
+   {
+    "name": "BANTAWA",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Himalayish",
+     "Mahakiranti",
+     "Kiranti"
+    ],
+    "z": 7.35,
+    "n": 32
+   },
+   {
+    "name": "YAMPHU",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Himalayish",
+     "Mahakiranti",
+     "Kiranti"
+    ],
+    "z": 6.67,
+    "n": 33
+   },
+   {
+    "name": "TSHANGLA",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Bodic",
+     "Tshanglic",
+     "Tshangla"
+    ],
+    "z": 6.6,
+    "n": 31
+   },
+   {
+    "name": "RAWANG",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Nungish",
+     "Rawang"
+    ],
+    "z": 6.41,
+    "n": 33
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "bamboo",
+    "form": "phā",
+    "ref": "ph.a",
+    "d": 0.0
+   },
+   {
+    "concept": "far",
+    "form": "mánká",
+    "ref": "m.aː.ŋ.gh.a",
+    "d": 0.0
+   },
+   {
+    "concept": "fire",
+    "form": "may",
+    "ref": "m.i",
+    "d": 0.0
+   },
+   {
+    "concept": "five",
+    "form": "nashí",
+    "ref": "ŋ.a.s.i",
+    "d": 0.0
+   },
+   {
+    "concept": "goat",
+    "form": "mendá",
+    "ref": "m.ɛː.n.d.a",
+    "d": 0.0
+   },
+   {
+    "concept": "hand",
+    "form": "hook",
+    "ref": "h.u.k",
+    "d": 0.0
+   },
+   {
+    "concept": "horse",
+    "form": "on",
+    "ref": "ɔ.n",
+    "d": 0.0
+   },
+   {
+    "concept": "louse",
+    "form": "shee",
+    "ref": "s.i.ʔ",
+    "d": 0.0
+   },
+   {
+    "concept": "moon",
+    "form": "lhábá",
+    "ref": "l.a.b.a",
+    "d": 0.0
+   },
+   {
+    "concept": "mouth",
+    "form": "moorá",
+    "ref": "m.u.r.a",
+    "d": 0.0
+   },
+   {
+    "concept": "needle (for sewing)",
+    "form": "sumett",
+    "ref": "s.ɔ.m.m.e.t",
+    "d": 0.0
+   },
+   {
+    "concept": "nose",
+    "form": "nebáú",
+    "ref": "n.ɛ.b.o",
+    "d": 0.0
+   }
+  ]
+ },
  "stats": {
   "entries": 316,
   "notes": 9,
