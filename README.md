@@ -113,7 +113,7 @@ entry. Entries have permanent links for citation, and every table can be downloa
    sit beside everyday English glosses (*water*, *head*, *knife*). Later tables come from searches
    of the Internet Archive, JSTOR Early Journal Content, the Bavarian State Library and the
    GLOBALISE transcriptions of the Dutch East India Company archive, and from old bibliographies.
-   Lists not among Glottolog's references for a language are taken first.
+   Lists of extinct or thinly recorded languages are taken first.
 2. **Finding the pages.** Each book is matched to a public-domain scan on the Internet Archive,
    usually the John Carter Brown Library's copy. The table's pages are located from the scan's
    OCR, and each entry is aligned to its printed line. Positions that are estimated rather than
