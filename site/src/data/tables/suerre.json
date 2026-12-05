@@ -1,0 +1,159 @@
+{
+ "schema": 1,
+ "id": "suerre",
+ "wtl": "WTL-0054b",
+ "heading": "Vocabulary of “Ancient Talamanca” or Guetar.",
+ "headings": [],
+ "language": {
+  "name": "Suerre",
+  "glottocode": "",
+  "family": null,
+  "path": [],
+  "labels": [
+   "Suerre"
+  ]
+ },
+ "region": "North America",
+ "book": {
+  "short": "The Ethnic Affinities of the Guetares of Costa Rica",
+  "title": "The Ethnic Affinities of the Guetares of Costa Rica.",
+  "author": "Daniel G. Brinton",
+  "printed": 1897,
+  "imprint": "Proceedings of the American Philosophical Society, 36, 1897, pp. 496-498",
+  "tcp": "",
+  "cover": "huetar_src"
+ },
+ "provenance": {
+  "collector": "Girolamo Benzoni",
+  "place": "Suerre, Costa Rica",
+  "heard": "1540s"
+ },
+ "scan": {
+  "ia": "jstor-983406",
+  "url": "https://archive.org/details/jstor-983406",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Six words of the Suerre printed by Benzoni in 1572, as quoted by Brinton.",
+ "pages": [
+  {
+   "leaf": 2,
+   "w": 1541,
+   "h": 2411,
+   "sm": "/scans/huetar_src/0002-900.webp",
+   "lg": "/scans/huetar_src/0002-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "ischa",
+   "gloss": "Earth,",
+   "section": "",
+   "concepts": [
+    "EARTH (SOIL)"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.3926,
+    "w": 0.1508,
+    "h": 0.0161
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "quoted again in the following paragraph as ischia",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 2,
+   "form": "cici",
+   "gloss": "Men,",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.4123,
+    "w": 0.1184,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 3,
+   "form": "stasa",
+   "gloss": "Sickness,",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.4322,
+    "w": 0.18,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 4,
+   "form": "chiaruela",
+   "gloss": "Gold,",
+   "section": "",
+   "concepts": [
+    "GOLD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.4521,
+    "w": 0.1897,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 5,
+   "form": "matto",
+   "gloss": "Great,",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.4723,
+    "w": 0.1547,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 6,
+   "form": "cascuii",
+   "gloss": "A wild animal,",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1462,
+    "y": 0.4918,
+    "w": 0.2644,
+    "h": 0.0161
+   }
+  }
+ ],
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 2,
+  "excluded": [],
+  "leading": null,
+  "candidates": [],
+  "evidence": []
+ },
+ "stats": {
+  "entries": 6,
+  "notes": 1,
+  "located": 6
+ },
+ "partial": null,
+ "relation": null
+}

@@ -1,0 +1,7124 @@
+{
+ "schema": 1,
+ "id": "natchez",
+ "wtl": "WTL-0051",
+ "heading": "The vocabulary, which I now present, was prepared very carefully at my request by Mrs. A. E. W. Robertson, of the Tallahasse Mission, a most competent linguist, familiar with the Măskoke by practical use. It was obtained from Mr. Leslie, a pure-blood Nache.",
+ "headings": [
+  "Numerals.",
+  "Verbal Forms.",
+  "Indicative Forms."
+ ],
+ "language": {
+  "name": "Natchez",
+  "glottocode": "natc1249",
+  "family": "Natchez",
+  "path": [],
+  "labels": []
+ },
+ "region": "North America",
+ "book": {
+  "short": "On the Language of the Natchez",
+  "title": "On the Language of the Natchez",
+  "author": "D. G. Brinton, M. D.",
+  "printed": 1873,
+  "imprint": "Proceedings of the American Philosophical Society, 13, 1873, pp. 483-499",
+  "tcp": "",
+  "cover": "natchez"
+ },
+ "provenance": {
+  "collector": "Mrs. A. E. W. Robertson, from Mr. Leslie",
+  "place": "Tallahasse Mission",
+  "heard": "before 1873"
+ },
+ "scan": {
+  "ia": "jstor-981647",
+  "url": "https://archive.org/details/jstor-981647",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Mrs. A. E. W. Robertson of the Tallahasse Mission took the words down at Brinton's request from Mr. Leslie, a Natchez speaker who knew no English, using Muskogee (Creek) as the medium and its alphabet for the sounds; Brinton added words from Gallatin's earlier vocabulary, marked G.",
+ "pages": [
+  {
+   "leaf": 4,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0004-900.webp",
+   "lg": "/scans/natchez/0004-1800.webp"
+  },
+  {
+   "leaf": 5,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0005-900.webp",
+   "lg": "/scans/natchez/0005-1800.webp"
+  },
+  {
+   "leaf": 6,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0006-900.webp",
+   "lg": "/scans/natchez/0006-1800.webp"
+  },
+  {
+   "leaf": 7,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0007-900.webp",
+   "lg": "/scans/natchez/0007-1800.webp"
+  },
+  {
+   "leaf": 8,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0008-900.webp",
+   "lg": "/scans/natchez/0008-1800.webp"
+  },
+  {
+   "leaf": 9,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0009-900.webp",
+   "lg": "/scans/natchez/0009-1800.webp"
+  },
+  {
+   "leaf": 10,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0010-900.webp",
+   "lg": "/scans/natchez/0010-1800.webp"
+  },
+  {
+   "leaf": 11,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0011-900.webp",
+   "lg": "/scans/natchez/0011-1800.webp"
+  },
+  {
+   "leaf": 12,
+   "w": 1527,
+   "h": 2447,
+   "sm": "/scans/natchez/0012-900.webp",
+   "lg": "/scans/natchez/0012-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "hvmv",
+   "gloss": "Again",
+   "section": "",
+   "concepts": [
+    "AGAIN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4253,
+    "y": 0.5196,
+    "w": 0.0668,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 2,
+   "form": "lvtvse",
+   "gloss": "All",
+   "section": "",
+   "concepts": [
+    "ALL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4253,
+    "y": 0.5286,
+    "w": 0.1991,
+    "h": 0.0137,
+    "approx": true
+   }
+  },
+  {
+   "n": 3,
+   "form": "latakop",
+   "gloss": "All",
+   "section": "",
+   "concepts": [
+    "ALL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4253,
+    "y": 0.5376,
+    "w": 0.1991,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 4,
+   "form": "wĕ′le",
+   "gloss": "ant",
+   "section": "",
+   "concepts": [
+    "ANT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4267,
+    "y": 0.5539,
+    "w": 0.0609,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 5,
+   "form": "vpesurer",
+   "gloss": "apple (big-peach)",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1176,
+    "y": 0.5727,
+    "w": 0.408,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 6,
+   "form": "a′hvlv",
+   "gloss": "arm",
+   "section": "",
+   "concepts": [
+    "ARM"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4253,
+    "y": 0.5891,
+    "w": 0.1526,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 7,
+   "form": "ish",
+   "gloss": "arm",
+   "section": "",
+   "concepts": [
+    "ARM"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4253,
+    "y": 0.5891,
+    "w": 0.1526,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 8,
+   "form": "iyvmk",
+   "gloss": "ax",
+   "section": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "the m is broken in the type and could be read ni",
+    "compare": null,
+    "checked": false
+   },
+   "box": {
+    "page": 0,
+    "x": 0.4253,
+    "y": 0.5977,
+    "w": 0.2377,
+    "h": 0.0137,
+    "approx": true
+   }
+  },
+  {
+   "n": 9,
+   "form": "ohyaminoo",
+   "gloss": "ax",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.4247,
+    "y": 0.6063,
+    "w": 0.2377,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 10,
+   "form": "eshakwo",
+   "gloss": "arrow",
+   "section": "",
+   "concepts": [
+    "ARROW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4253,
+    "y": 0.6236,
+    "w": 0.1349,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 11,
+   "form": "u′sus",
+   "gloss": "Back",
+   "section": "",
+   "concepts": [
+    "BACK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4267,
+    "y": 0.6432,
+    "w": 0.0622,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 12,
+   "form": "okco′cu",
+   "gloss": "[Back] lower part",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1418,
+    "y": 0.6606,
+    "w": 0.368,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 13,
+   "form": "wvtvks",
+   "gloss": "bad",
+   "section": "",
+   "concepts": [
+    "BAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4234,
+    "y": 0.6786,
+    "w": 0.3746,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 14,
+   "form": "mesmeskep",
+   "gloss": "bad",
+   "section": "",
+   "concepts": [
+    "BAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4234,
+    "y": 0.6786,
+    "w": 0.3746,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed: wvtvks, or mesmeskep",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 15,
+   "form": "wattaks",
+   "gloss": "bad",
+   "section": "",
+   "concepts": [
+    "BAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4234,
+    "y": 0.6786,
+    "w": 0.3746,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 16,
+   "form": "puhshv",
+   "gloss": "ball",
+   "section": "",
+   "concepts": [
+    "BALL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.424,
+    "y": 0.696,
+    "w": 0.0832,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 17,
+   "form": "popkĕ",
+   "gloss": "beans",
+   "section": "",
+   "concepts": [
+    "BEAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4234,
+    "y": 0.7129,
+    "w": 0.0714,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 18,
+   "form": "pĕ′tkup",
+   "gloss": "bed",
+   "section": "",
+   "concepts": [
+    "BED"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4253,
+    "y": 0.7301,
+    "w": 0.0884,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 19,
+   "form": "ha′pvtv′yv",
+   "gloss": "bedstead",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1162,
+    "y": 0.7462,
+    "w": 0.425,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 20,
+   "form": "a′tolser",
+   "gloss": "bible (big book)",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1169,
+    "y": 0.7648,
+    "w": 0.391,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 21,
+   "form": "sorkor",
+   "gloss": "bird",
+   "section": "",
+   "concepts": [
+    "BIRD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.424,
+    "y": 0.7814,
+    "w": 0.2155,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 22,
+   "form": "shankolt",
+   "gloss": "bird",
+   "section": "",
+   "concepts": [
+    "BIRD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.424,
+    "y": 0.7814,
+    "w": 0.2155,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 23,
+   "form": "sokolenu",
+   "gloss": "[bird] young",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.4247,
+    "y": 0.7975,
+    "w": 0.0995,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 24,
+   "form": "cokokuph",
+   "gloss": "black",
+   "section": "",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4208,
+    "y": 0.8157,
+    "w": 0.2567,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 25,
+   "form": "tsokokop",
+   "gloss": "black",
+   "section": "",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4208,
+    "y": 0.8157,
+    "w": 0.2567,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 26,
+   "form": "onu",
+   "gloss": "blackberry",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1169,
+    "y": 0.8337,
+    "w": 0.3556,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 27,
+   "form": "haähsep",
+   "gloss": "blue",
+   "section": "",
+   "concepts": [
+    "BLUE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4227,
+    "y": 0.8502,
+    "w": 0.2109,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 28,
+   "form": "haasip",
+   "gloss": "blue",
+   "section": "",
+   "concepts": [
+    "BLUE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4227,
+    "y": 0.8502,
+    "w": 0.2109,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 29,
+   "form": "a′tol",
+   "gloss": "book",
+   "section": "",
+   "concepts": [
+    "BOOK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4234,
+    "y": 0.8662,
+    "w": 0.0544,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 30,
+   "form": "kvpena′nu",
+   "gloss": "boy",
+   "section": "",
+   "concepts": [
+    "BOY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.1184,
+    "w": 0.2951,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 31,
+   "form": "tamunoonoo",
+   "gloss": "boy",
+   "section": "",
+   "concepts": [
+    "BOY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.1184,
+    "w": 0.2951,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 32,
+   "form": "tvmhkvpe′nanu",
+   "gloss": "[boy] small",
+   "section": "",
+   "concepts": [
+    "BOY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.1354,
+    "w": 0.1713,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 33,
+   "form": "pĕhĕ′lu",
+   "gloss": "bread",
+   "section": "",
+   "concepts": [
+    "BREAD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.1523,
+    "w": 0.2139,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 34,
+   "form": "beheloo",
+   "gloss": "bread",
+   "section": "",
+   "concepts": [
+    "BREAD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.1523,
+    "w": 0.2139,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 35,
+   "form": "heleksĕ′nēs",
+   "gloss": "breath",
+   "section": "",
+   "concepts": [
+    "BREATH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.1683,
+    "w": 0.1255,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 36,
+   "form": "tsokohp",
+   "gloss": "bear",
+   "section": "",
+   "concepts": [
+    "BEAR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.1867,
+    "w": 0.1294,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 37,
+   "form": "itsch",
+   "gloss": "blood",
+   "section": "",
+   "concepts": [
+    "BLOOD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.2038,
+    "w": 0.096,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 38,
+   "form": "kwagtolt",
+   "gloss": "boat",
+   "section": "",
+   "concepts": [
+    "BOAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.2212,
+    "w": 0.1399,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 39,
+   "form": "iwit",
+   "gloss": "body",
+   "section": "",
+   "concepts": [
+    "BODY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.2382,
+    "w": 0.0881,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 40,
+   "form": "ikwel",
+   "gloss": "bone",
+   "section": "",
+   "concepts": [
+    "BONE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.2549,
+    "w": 0.1032,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 41,
+   "form": "kakanesha",
+   "gloss": "brother",
+   "section": "",
+   "concepts": [
+    "BROTHER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.2721,
+    "w": 0.1549,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 42,
+   "form": "wastanem",
+   "gloss": "buffalo",
+   "section": "",
+   "concepts": [
+    "BUFFALO"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.2899,
+    "w": 0.1497,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 43,
+   "form": "ki",
+   "gloss": "Cabbage",
+   "section": "",
+   "concepts": [
+    "CABBAGE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.3103,
+    "w": 0.3652,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 44,
+   "form": "pĕhĕ′lu cvkv′lgup",
+   "gloss": "cake",
+   "section": "",
+   "concepts": [
+    "CAKE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.3307,
+    "w": 0.3652,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "followed in print by: (globular bread)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 45,
+   "form": "wenvtu",
+   "gloss": "cat",
+   "section": "",
+   "concepts": [
+    "CAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4278,
+    "y": 0.3467,
+    "w": 0.0855,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 46,
+   "form": "wenvte′nu",
+   "gloss": "[cat] young",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4265,
+    "y": 0.364,
+    "w": 0.117,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 47,
+   "form": "cu′spedĕl",
+   "gloss": "chair",
+   "section": "",
+   "concepts": [
+    "CHAIR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4265,
+    "y": 0.382,
+    "w": 0.1032,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 48,
+   "form": "kvbahtev′",
+   "gloss": "chicken",
+   "section": "",
+   "concepts": [
+    "CHICKEN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.3975,
+    "w": 0.1117,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 49,
+   "form": "kvbahte′nu",
+   "gloss": "[chicken] young",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4265,
+    "y": 0.4147,
+    "w": 0.1268,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 50,
+   "form": "cu′nv",
+   "gloss": "chief",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.4333,
+    "w": 0.2047,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 51,
+   "form": "tarnwap",
+   "gloss": "chief",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.4333,
+    "w": 0.2047,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); rn could be read m",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 52,
+   "form": "unkwvyv",
+   "gloss": "chin",
+   "section": "",
+   "concepts": [
+    "CHIN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4284,
+    "y": 0.4505,
+    "w": 0.1045,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 53,
+   "form": "lutumkuph",
+   "gloss": "circular",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.4676,
+    "w": 0.1268,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 54,
+   "form": "kahve′v",
+   "gloss": "clean",
+   "section": "",
+   "concepts": [
+    "CLEAN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.4834,
+    "w": 0.0908,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 55,
+   "form": "ha′kuyv",
+   "gloss": "corn",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.5015,
+    "w": 0.21,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 56,
+   "form": "hokko",
+   "gloss": "corn",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4251,
+    "y": 0.5015,
+    "w": 0.21,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 57,
+   "form": "wvstan",
+   "gloss": "cow",
+   "section": "",
+   "concepts": [
+    "COW"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4265,
+    "y": 0.5351,
+    "w": 0.1209,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 58,
+   "form": "wvstanenu",
+   "gloss": "[cow] calf",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4265,
+    "y": 0.5351,
+    "w": 0.1209,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 59,
+   "form": "lutugv",
+   "gloss": "cylindrical",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.12,
+    "y": 0.5536,
+    "w": 0.3842,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 60,
+   "form": "tsitsie",
+   "gloss": "child",
+   "section": "",
+   "concepts": [
+    "CHILD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.57,
+    "w": 0.1098,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 61,
+   "form": "tzitakopana",
+   "gloss": "cold",
+   "section": "",
+   "concepts": [
+    "COLD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.5876,
+    "w": 0.172,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 62,
+   "form": "we′tv",
+   "gloss": "Day",
+   "section": "",
+   "concepts": [
+    "DAY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4278,
+    "y": 0.6115,
+    "w": 0.1517,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 63,
+   "form": "wit",
+   "gloss": "Day",
+   "section": "",
+   "concepts": [
+    "DAY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4278,
+    "y": 0.6115,
+    "w": 0.1517,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 64,
+   "form": "ca′",
+   "gloss": "deer",
+   "section": "",
+   "concepts": [
+    "DEER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4278,
+    "y": 0.6464,
+    "w": 0.0881,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 65,
+   "form": "tza",
+   "gloss": "deer",
+   "section": "",
+   "concepts": [
+    "DEER"
+   ]
+  },
+  {
+   "n": 66,
+   "form": "caye′nu",
+   "gloss": "[deer] young",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4278,
+    "y": 0.6464,
+    "w": 0.0881,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 67,
+   "form": "wvskup",
+   "gloss": "dog",
+   "section": "",
+   "concepts": [
+    "DOG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.6634,
+    "w": 0.2309,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 68,
+   "form": "waskkop",
+   "gloss": "dog",
+   "section": "",
+   "concepts": [
+    "DOG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.6634,
+    "w": 0.2309,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 69,
+   "form": "wvskupenu",
+   "gloss": "[dog] young",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.6809,
+    "w": 0.1274,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 70,
+   "form": "pv′evlv",
+   "gloss": "dress, (a)",
+   "section": "",
+   "concepts": [
+    "DRESS"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1206,
+    "y": 0.6989,
+    "w": 0.3907,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 71,
+   "form": "mahnoonoo",
+   "gloss": "daughter",
+   "section": "",
+   "concepts": [
+    "DAUGHTER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1206,
+    "y": 0.7159,
+    "w": 0.4699,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 72,
+   "form": "ē′puk",
+   "gloss": "Ear",
+   "section": "",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.7382,
+    "w": 0.1661,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 73,
+   "form": "ipok",
+   "gloss": "Ear",
+   "section": "",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.7382,
+    "w": 0.1661,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 74,
+   "form": "kwahsep",
+   "gloss": "east",
+   "section": "",
+   "concepts": [
+    "EAST"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.7553,
+    "w": 0.2008,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 75,
+   "form": "kakunef",
+   "gloss": "east",
+   "section": "",
+   "concepts": [
+    "EAST"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4258,
+    "y": 0.7553,
+    "w": 0.2008,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 76,
+   "form": "oktur",
+   "gloss": "eye",
+   "section": "",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.7723,
+    "w": 0.1838,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 77,
+   "form": "oktool",
+   "gloss": "eye",
+   "section": "",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.7723,
+    "w": 0.1838,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 78,
+   "form": "wihih",
+   "gloss": "earth (or land)",
+   "section": "",
+   "concepts": [
+    "EARTH (SOIL)",
+    "LAND"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1213,
+    "y": 0.7907,
+    "w": 0.3756,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 79,
+   "form": "u′wvh",
+   "gloss": "Fire",
+   "section": "",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.8099,
+    "w": 0.1674,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 80,
+   "form": "wah",
+   "gloss": "Fire",
+   "section": "",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.8099,
+    "w": 0.1674,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 81,
+   "form": "kvhvëlu′se",
+   "gloss": "flowers",
+   "section": "",
+   "concepts": [
+    "FLOWER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4271,
+    "y": 0.826,
+    "w": 0.1196,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 82,
+   "form": "a′tv",
+   "gloss": "foot",
+   "section": "",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1206,
+    "y": 0.8446,
+    "w": 0.0508,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 83,
+   "form": "atpĕ′sev",
+   "gloss": "[foot] broad part of",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.1337,
+    "y": 0.8618,
+    "w": 0.5767,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 84,
+   "form": "hatpeshè",
+   "gloss": "[foot] broad part of",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.1337,
+    "y": 0.8618,
+    "w": 0.5767,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); printed: hatpeshè, feet, G.; gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 85,
+   "form": "ēcakst",
+   "gloss": "frog",
+   "section": "",
+   "concepts": [
+    "FROG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4291,
+    "y": 0.8779,
+    "w": 0.0744,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 86,
+   "form": "abishnisha",
+   "gloss": "father",
+   "section": "",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4278,
+    "y": 0.8959,
+    "w": 0.1563,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 87,
+   "form": "henn",
+   "gloss": "fish",
+   "section": "",
+   "concepts": [
+    "FISH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4356,
+    "y": 0.1254,
+    "w": 0.0986,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 88,
+   "form": "ketanesoo",
+   "gloss": "friend, my",
+   "section": "",
+   "concepts": [
+    "FRIEND"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1311,
+    "y": 0.145,
+    "w": 0.4536,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 89,
+   "form": "omkvhap",
+   "gloss": "Ginseng (white medicine)",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1311,
+    "y": 0.1705,
+    "w": 0.411,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 90,
+   "form": "horv",
+   "gloss": "girl, large",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1305,
+    "y": 0.1881,
+    "w": 0.3639,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 91,
+   "form": "hole′nu",
+   "gloss": "[girl] little",
+   "section": "",
+   "concepts": [
+    "GIRL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4356,
+    "y": 0.2042,
+    "w": 0.2309,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 92,
+   "form": "hohlenoo",
+   "gloss": "[girl] little",
+   "section": "",
+   "concepts": [
+    "GIRL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4356,
+    "y": 0.2042,
+    "w": 0.2309,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 93,
+   "form": "sokonen",
+   "gloss": "good",
+   "section": "",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4369,
+    "y": 0.2212,
+    "w": 0.2145,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 94,
+   "form": "sokone",
+   "gloss": "good",
+   "section": "",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4369,
+    "y": 0.2212,
+    "w": 0.2145,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 95,
+   "form": "ĕ′wĕl",
+   "gloss": "grass",
+   "section": "",
+   "concepts": [
+    "GRASS"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4382,
+    "y": 0.2388,
+    "w": 0.1805,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 96,
+   "form": "ohwell",
+   "gloss": "grass",
+   "section": "",
+   "concepts": [
+    "GRASS"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4382,
+    "y": 0.2388,
+    "w": 0.1805,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 97,
+   "form": "shela′tkēha",
+   "gloss": "grasshopper",
+   "section": "",
+   "concepts": [
+    "GRASSHOPPER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1298,
+    "y": 0.2568,
+    "w": 0.4339,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 98,
+   "form": "poökup",
+   "gloss": "green",
+   "section": "",
+   "concepts": [
+    "GREEN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4376,
+    "y": 0.2729,
+    "w": 0.265,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 99,
+   "form": "chwellhayah",
+   "gloss": "green",
+   "section": "",
+   "concepts": [
+    "GREEN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4376,
+    "y": 0.2729,
+    "w": 0.265,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 100,
+   "form": "aleksandiste tza",
+   "gloss": "God",
+   "section": "",
+   "concepts": [
+    "GOD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4363,
+    "y": 0.289,
+    "w": 0.2119,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 101,
+   "form": "tōyv",
+   "gloss": "Hair, or leaves",
+   "section": "",
+   "concepts": [
+    "HAIR",
+    "LEAF"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1311,
+    "y": 0.3185,
+    "w": 0.3612,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 102,
+   "form": "ĕ′dĕn",
+   "gloss": "[Hair] (of the head)",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1514,
+    "y": 0.3354,
+    "w": 0.4555,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 103,
+   "form": "etene",
+   "gloss": "[Hair] (of the head)",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1514,
+    "y": 0.3354,
+    "w": 0.4555,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 104,
+   "form": "ē′sv",
+   "gloss": "hand",
+   "section": "",
+   "concepts": [
+    "HAND"
+   ]
+  },
+  {
+   "n": 105,
+   "form": "ēspĕ′hsĕv",
+   "gloss": "[hand] the palm",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4369,
+    "y": 0.3691,
+    "w": 0.2309,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 106,
+   "form": "ispeshe",
+   "gloss": "[hand] the palm",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4369,
+    "y": 0.3691,
+    "w": 0.2309,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 107,
+   "form": "shemhawes",
+   "gloss": "handkerchief",
+   "section": "",
+   "concepts": [
+    "HANDKERCHIEF"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1305,
+    "y": 0.3859,
+    "w": 0.4326,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 108,
+   "form": "shemhawesker",
+   "gloss": "[handkerchief] large",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4376,
+    "y": 0.4022,
+    "w": 0.1602,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 109,
+   "form": "a′puyv",
+   "gloss": "head",
+   "section": "",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4382,
+    "y": 0.4208,
+    "w": 0.1798,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 110,
+   "form": "apoo",
+   "gloss": "head",
+   "section": "",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4382,
+    "y": 0.4208,
+    "w": 0.1798,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 111,
+   "form": "atv′ntcv",
+   "gloss": "heel",
+   "section": "",
+   "concepts": [
+    "HEEL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4382,
+    "y": 0.4366,
+    "w": 0.0934,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 112,
+   "form": "es′hvk",
+   "gloss": "high",
+   "section": "",
+   "concepts": [
+    "HIGH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4382,
+    "y": 0.4535,
+    "w": 0.0757,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 113,
+   "form": "kwĕ′hser",
+   "gloss": "hog",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4382,
+    "y": 0.4709,
+    "w": 0.1026,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 114,
+   "form": "kwĕhsele′nu",
+   "gloss": "[hog] young",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4396,
+    "y": 0.4879,
+    "w": 0.1353,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 115,
+   "form": "wvskupser",
+   "gloss": "horse",
+   "section": "",
+   "concepts": [
+    "HORSE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4402,
+    "y": 0.5064,
+    "w": 0.1183,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 116,
+   "form": "wvskupsele′nu",
+   "gloss": "[horse] young",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4389,
+    "y": 0.5236,
+    "w": 0.1602,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 117,
+   "form": "ĕ′dv",
+   "gloss": "house",
+   "section": "",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4396,
+    "y": 0.5408,
+    "w": 0.1569,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 118,
+   "form": "hahit",
+   "gloss": "house",
+   "section": "",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4396,
+    "y": 0.5408,
+    "w": 0.1569,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 119,
+   "form": "oontza",
+   "gloss": "heart",
+   "section": "",
+   "concepts": [
+    "HEART"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4402,
+    "y": 0.5583,
+    "w": 0.113,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 120,
+   "form": "kweya",
+   "gloss": "hill",
+   "section": "",
+   "concepts": [
+    "HILL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4396,
+    "y": 0.5751,
+    "w": 0.1137,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 121,
+   "form": "wahiloohie",
+   "gloss": "hat",
+   "section": "",
+   "concepts": [
+    "HAT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4389,
+    "y": 0.5921,
+    "w": 0.1589,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); gloss printed hat; the article's later text (p. 494) gives wahiloohie G. as hot",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 122,
+   "form": "tamahl nesoo",
+   "gloss": "husband",
+   "section": "",
+   "concepts": [
+    "HUSBAND"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4363,
+    "y": 0.608,
+    "w": 0.1851,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 123,
+   "form": "tvmh-pakup",
+   "gloss": "Indian, red man",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1318,
+    "y": 0.6374,
+    "w": 0.5767,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 124,
+   "form": "tapakop",
+   "gloss": "Indian, red man",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1318,
+    "y": 0.6374,
+    "w": 0.5767,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 125,
+   "form": "se′ce",
+   "gloss": "infant",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4409,
+    "y": 0.6528,
+    "w": 0.0574,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 126,
+   "form": "koowatanul",
+   "gloss": "ice",
+   "section": "",
+   "concepts": [
+    "ICE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4389,
+    "y": 0.6709,
+    "w": 0.1674,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 127,
+   "form": "cu′nv",
+   "gloss": "King, or chief",
+   "section": "",
+   "concepts": [
+    "KING"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1344,
+    "y": 0.6934,
+    "w": 0.3717,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 128,
+   "form": "oksuyv",
+   "gloss": "kneepan",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4396,
+    "y": 0.7089,
+    "w": 0.0829,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 129,
+   "form": "pihĕwes",
+   "gloss": "knife",
+   "section": "",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4396,
+    "y": 0.7261,
+    "w": 0.2401,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 130,
+   "form": "pyhewish",
+   "gloss": "knife",
+   "section": "",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4396,
+    "y": 0.7261,
+    "w": 0.2401,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 131,
+   "form": "a′hvyv",
+   "gloss": "Lake",
+   "section": "",
+   "concepts": [
+    "LAKE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4409,
+    "y": 0.7504,
+    "w": 0.0777,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 132,
+   "form": "lēkep",
+   "gloss": "large",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4409,
+    "y": 0.7672,
+    "w": 0.1811,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 133,
+   "form": "lehkip",
+   "gloss": "large",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4409,
+    "y": 0.7672,
+    "w": 0.1811,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 134,
+   "form": "atka′hkvr",
+   "gloss": "leg, lower part",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1331,
+    "y": 0.7856,
+    "w": 0.4182,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 135,
+   "form": "atwen′cev",
+   "gloss": "[leg] calf of",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1468,
+    "y": 0.8013,
+    "w": 0.4051,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 136,
+   "form": "heleksĕ′nēs",
+   "gloss": "life (breath)",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1331,
+    "y": 0.8203,
+    "w": 0.4339,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 137,
+   "form": "e′hecer",
+   "gloss": "lips",
+   "section": "",
+   "concepts": [
+    "LIP"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4415,
+    "y": 0.8348,
+    "w": 0.0829,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 138,
+   "form": "sakulcvcvt",
+   "gloss": "lizard",
+   "section": "",
+   "concepts": [
+    "LIZARD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4415,
+    "y": 0.852,
+    "w": 0.1196,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 139,
+   "form": "ehepapv",
+   "gloss": "[lizard] blue-tailed",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.4422,
+    "y": 0.8706,
+    "w": 0.094,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 140,
+   "form": "tsiatoll",
+   "gloss": "leaf",
+   "section": "",
+   "concepts": [
+    "LEAF"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4409,
+    "y": 0.8875,
+    "w": 0.1196,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 141,
+   "form": "pooloopooloonul",
+   "gloss": "lightning",
+   "section": "",
+   "concepts": [
+    "LIGHTNING"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1344,
+    "y": 0.9065,
+    "w": 0.521,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 142,
+   "form": "kvpe′nv",
+   "gloss": "Male",
+   "section": "",
+   "concepts": [
+    "MALE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4422,
+    "y": 0.1168,
+    "w": 0.0921,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 143,
+   "form": "tvmh′kvpena′",
+   "gloss": "man",
+   "section": "",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.134,
+    "w": 0.3305,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 144,
+   "form": "tomhukpena",
+   "gloss": "man",
+   "section": "",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.134,
+    "w": 0.3305,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 145,
+   "form": "tvlu′en",
+   "gloss": "many",
+   "section": "",
+   "concepts": [
+    "MANY"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.1511,
+    "w": 0.2303,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 146,
+   "form": "pookoseh",
+   "gloss": "many",
+   "section": "",
+   "concepts": [
+    "MANY"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.1511,
+    "w": 0.2303,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 147,
+   "form": "wen′cev",
+   "gloss": "meat",
+   "section": "",
+   "concepts": [
+    "MEAT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4415,
+    "y": 0.1683,
+    "w": 0.21,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 148,
+   "form": "wintse",
+   "gloss": "meat",
+   "section": "",
+   "concepts": [
+    "MEAT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4415,
+    "y": 0.1683,
+    "w": 0.21,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 149,
+   "form": "omv",
+   "gloss": "medicine",
+   "section": "",
+   "concepts": [
+    "MEDICINE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1363,
+    "y": 0.1834,
+    "w": 0.3593,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 150,
+   "form": "nvrkv′tuho′p",
+   "gloss": "money",
+   "section": "",
+   "concepts": [
+    "MONEY"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4422,
+    "y": 0.2026,
+    "w": 0.1445,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 151,
+   "form": "kwa′hsep kvha′p",
+   "gloss": "moon (white Sun)",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.1357,
+    "y": 0.2192,
+    "w": 0.6134,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 152,
+   "form": "kwasip",
+   "gloss": "moon (white Sun)",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.1357,
+    "y": 0.2192,
+    "w": 0.6134,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 153,
+   "form": "tuwa′cen",
+   "gloss": "morning",
+   "section": "",
+   "concepts": [
+    "MORNING"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.135,
+    "y": 0.2365,
+    "w": 0.4097,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 154,
+   "form": "e′heyv",
+   "gloss": "mouth",
+   "section": "",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4435,
+    "y": 0.2539,
+    "w": 0.1851,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 155,
+   "form": "heche",
+   "gloss": "mouth",
+   "section": "",
+   "concepts": [
+    "MOUTH"
+   ]
+  },
+  {
+   "n": 156,
+   "form": "yeweskmvtvk",
+   "gloss": "muskmelon",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.135,
+    "y": 0.2692,
+    "w": 0.4568,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 157,
+   "form": "kwalneshoo",
+   "gloss": "mother",
+   "section": "",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4415,
+    "y": 0.2882,
+    "w": 0.1674,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 158,
+   "form": "a′tul",
+   "gloss": "Needle",
+   "section": "",
+   "concepts": [
+    "NEEDLE (CLASSIFIER)"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4422,
+    "y": 0.3109,
+    "w": 0.0574,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 159,
+   "form": "cokonuh",
+   "gloss": "negro",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.4415,
+    "y": 0.3281,
+    "w": 0.0967,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 160,
+   "form": "mvyukuph",
+   "gloss": "night",
+   "section": "",
+   "concepts": [
+    "NIGHT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4415,
+    "y": 0.3467,
+    "w": 0.2335,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 161,
+   "form": "toowa",
+   "gloss": "night",
+   "section": "",
+   "concepts": [
+    "NIGHT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4415,
+    "y": 0.3467,
+    "w": 0.2335,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 162,
+   "form": "cetakuph",
+   "gloss": "north",
+   "section": "",
+   "concepts": [
+    "NORTH"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4428,
+    "y": 0.3634,
+    "w": 0.1039,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 163,
+   "form": "la′mve",
+   "gloss": "nose",
+   "section": "",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.3802,
+    "w": 0.2132,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 164,
+   "form": "shamats",
+   "gloss": "nose",
+   "section": "",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.3802,
+    "w": 0.2132,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 165,
+   "form": "kooshats",
+   "gloss": "no",
+   "section": "",
+   "concepts": [
+    "NO"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4402,
+    "y": 0.3973,
+    "w": 0.1373,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 166,
+   "form": "tssoelekep",
+   "gloss": "Oak",
+   "section": "",
+   "concepts": [
+    "OAK"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.4182,
+    "w": 0.153,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 167,
+   "form": "tapsel",
+   "gloss": "old",
+   "section": "",
+   "concepts": [
+    "OLD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4415,
+    "y": 0.4353,
+    "w": 0.1084,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 168,
+   "form": "okvphv′sku",
+   "gloss": "Pants",
+   "section": "",
+   "concepts": [
+    "PANT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4422,
+    "y": 0.4556,
+    "w": 0.1287,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 169,
+   "form": "vpesur",
+   "gloss": "peach",
+   "section": "",
+   "concepts": [
+    "PEACH"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4415,
+    "y": 0.4748,
+    "w": 0.079,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 170,
+   "form": "tvmh",
+   "gloss": "person",
+   "section": "",
+   "concepts": [
+    "PERSON"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4382,
+    "y": 0.4891,
+    "w": 0.0639,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 171,
+   "form": "tv′myv",
+   "gloss": "[person] young",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.4402,
+    "y": 0.5075,
+    "w": 0.0829,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 172,
+   "form": "kvsahtēp",
+   "gloss": "piebald",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.5244,
+    "w": 0.1026,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 173,
+   "form": "hĕ′sunts",
+   "gloss": "pillow",
+   "section": "",
+   "concepts": [
+    "PILLOW"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4402,
+    "y": 0.5404,
+    "w": 0.0954,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 174,
+   "form": "hakhesk",
+   "gloss": "pipe",
+   "section": "",
+   "concepts": [
+    "TOBACCO PIPE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4402,
+    "y": 0.5573,
+    "w": 0.096,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 175,
+   "form": "luhu",
+   "gloss": "place",
+   "section": "",
+   "concepts": [
+    "PLACE (POSITION)"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.135,
+    "y": 0.5763,
+    "w": 0.0613,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 176,
+   "form": "ahtvpesur",
+   "gloss": "plum",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.4409,
+    "y": 0.5929,
+    "w": 0.1117,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 177,
+   "form": "vcv",
+   "gloss": "potato",
+   "section": "",
+   "concepts": [
+    "POTATO"
+   ]
+  },
+  {
+   "n": 178,
+   "form": "yewe′skvyv",
+   "gloss": "pumpkin",
+   "section": "",
+   "concepts": [
+    "PUMPKIN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.135,
+    "y": 0.6276,
+    "w": 0.4339,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 179,
+   "form": "tsohl",
+   "gloss": "pine tree",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.1337,
+    "y": 0.6454,
+    "w": 0.4038,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 180,
+   "form": "somōl",
+   "gloss": "Quickly",
+   "section": "",
+   "concepts": [
+    "QUICKLY"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4396,
+    "y": 0.6638,
+    "w": 0.0692,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 181,
+   "form": "nvsv",
+   "gloss": "Rain",
+   "section": "",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4363,
+    "y": 0.6856,
+    "w": 0.2257,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 182,
+   "form": "nasnayobik",
+   "gloss": "Rain",
+   "section": "",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4363,
+    "y": 0.6856,
+    "w": 0.2257,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 183,
+   "form": "kutvpker",
+   "gloss": "rib",
+   "section": "",
+   "concepts": [
+    "RIB"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4389,
+    "y": 0.7026,
+    "w": 0.1045,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 184,
+   "form": "kuhnsher",
+   "gloss": "river (large water)",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.1337,
+    "y": 0.7204,
+    "w": 0.5014,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 185,
+   "form": "wōl",
+   "gloss": "river (large water)",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.1337,
+    "y": 0.7204,
+    "w": 0.5014,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 186,
+   "form": "o′fvh",
+   "gloss": "rock",
+   "section": "",
+   "concepts": [
+    "ROCK"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4402,
+    "y": 0.7357,
+    "w": 0.0626,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 187,
+   "form": "pahkop",
+   "gloss": "red",
+   "section": "",
+   "concepts": [
+    "RED"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4389,
+    "y": 0.7545,
+    "w": 0.1235,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 188,
+   "form": "pĕtkupes",
+   "gloss": "Saddle",
+   "section": "",
+   "concepts": [
+    "SADDLE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4382,
+    "y": 0.7753,
+    "w": 0.1026,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 189,
+   "form": "wih",
+   "gloss": "salt",
+   "section": "",
+   "concepts": [
+    "SALT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4389,
+    "y": 0.7909,
+    "w": 0.0475,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 190,
+   "form": "hvpha′wes",
+   "gloss": "scissors",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.4389,
+    "y": 0.8095,
+    "w": 0.1183,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 191,
+   "form": "wa′rv",
+   "gloss": "sea",
+   "section": "",
+   "concepts": [
+    "SEA"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4382,
+    "y": 0.826,
+    "w": 0.2054,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 192,
+   "form": "kootshel",
+   "gloss": "sea",
+   "section": "",
+   "concepts": [
+    "SEA"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4382,
+    "y": 0.826,
+    "w": 0.2054,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 193,
+   "form": "warsher",
+   "gloss": "[sea] large",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.4382,
+    "y": 0.8424,
+    "w": 0.0921,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 194,
+   "form": "pofhesku",
+   "gloss": "shirt",
+   "section": "",
+   "concepts": [
+    "SHIRT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4382,
+    "y": 0.861,
+    "w": 0.1045,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 195,
+   "form": "pupvce",
+   "gloss": "shoes",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.4402,
+    "y": 0.8781,
+    "w": 0.2113,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 196,
+   "form": "popatse",
+   "gloss": "shoes",
+   "section": "",
+   "box": {
+    "page": 3,
+    "x": 0.4402,
+    "y": 0.8781,
+    "w": 0.2113,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 197,
+   "form": "mocmockup",
+   "gloss": "short",
+   "section": "",
+   "concepts": [
+    "SHORT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4389,
+    "y": 0.8951,
+    "w": 0.132,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 198,
+   "form": "cekeskap",
+   "gloss": "small",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.4682,
+    "y": 0.1245,
+    "w": 0.4369,
+    "h": 0.0148
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "entry printed: cekeskap, (pl) cekestanu (simg) tsikisti tenoo, G.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 199,
+   "form": "cekestanu",
+   "gloss": "small",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.4682,
+    "y": 0.1245,
+    "w": 0.4369,
+    "h": 0.0148
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "entry printed: cekeskap, (pl) cekestanu (simg) tsikisti tenoo, G.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 200,
+   "form": "tsikisti tenoo",
+   "gloss": "small",
+   "section": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); entry printed: cekeskap, (pl) cekestanu (simg) tsikisti tenoo, G.",
+    "compare": null,
+    "checked": false
+   },
+   "box": {
+    "page": 4,
+    "x": 0.4682,
+    "y": 0.136,
+    "w": 0.4369,
+    "h": 0.0148,
+    "approx": true
+   }
+  },
+  {
+   "n": 201,
+   "form": "u′lv",
+   "gloss": "snake",
+   "section": "",
+   "concepts": [
+    "SNAKE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4682,
+    "y": 0.1475,
+    "w": 0.4369,
+    "h": 0.0148,
+    "approx": true
+   }
+  },
+  {
+   "n": 202,
+   "form": "woollah",
+   "gloss": "snake",
+   "section": "",
+   "concepts": [
+    "SNAKE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4675,
+    "y": 0.159,
+    "w": 0.1815,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 203,
+   "form": "rowiyv",
+   "gloss": "snow",
+   "section": "",
+   "concepts": [
+    "SNOW"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4649,
+    "y": 0.176,
+    "w": 0.1881,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 204,
+   "form": "kowa",
+   "gloss": "snow",
+   "section": "",
+   "concepts": [
+    "SNOW"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4649,
+    "y": 0.176,
+    "w": 0.1881,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 205,
+   "form": "kencuahvlles",
+   "gloss": "soap",
+   "section": "",
+   "concepts": [
+    "SOAP"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4662,
+    "y": 0.1919,
+    "w": 0.1429,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 206,
+   "form": "kvyumhkuph",
+   "gloss": "sour",
+   "section": "",
+   "concepts": [
+    "SOUR"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4662,
+    "y": 0.2103,
+    "w": 0.1488,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 207,
+   "form": "hvmepvstek",
+   "gloss": "south (warm place)",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.1591,
+    "y": 0.2268,
+    "w": 0.4389,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 208,
+   "form": "popupkup",
+   "gloss": "spherical",
+   "section": "",
+   "concepts": [
+    "SPHERICAL (ROUND IN THREE DIMENSIONS)"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1597,
+    "y": 0.2436,
+    "w": 0.4199,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 209,
+   "form": "tuku′r",
+   "gloss": "stars",
+   "section": "",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4656,
+    "y": 0.2616,
+    "w": 0.1933,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 210,
+   "form": "tookul",
+   "gloss": "stars",
+   "section": "",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4656,
+    "y": 0.2616,
+    "w": 0.1933,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 211,
+   "form": "ho′stcahawes",
+   "gloss": "stockings",
+   "section": "",
+   "concepts": [
+    "STOCKING"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1584,
+    "y": 0.2783,
+    "w": 0.4507,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 212,
+   "form": "uwvh-luhu",
+   "gloss": "stove",
+   "section": "",
+   "concepts": [
+    "STOVE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4662,
+    "y": 0.2945,
+    "w": 0.1206,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 213,
+   "form": "svpupkup",
+   "gloss": "straight",
+   "section": "",
+   "concepts": [
+    "STRAIGHT"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4649,
+    "y": 0.3129,
+    "w": 0.1108,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 214,
+   "form": "owih",
+   "gloss": "sugar",
+   "section": "",
+   "concepts": [
+    "SUGAR"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4656,
+    "y": 0.3288,
+    "w": 0.0597,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 215,
+   "form": "kwahsep",
+   "gloss": "sun",
+   "section": "",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4636,
+    "y": 0.3468,
+    "w": 0.2162,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 216,
+   "form": "wahsil",
+   "gloss": "sun",
+   "section": "",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4636,
+    "y": 0.3468,
+    "w": 0.2162,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 217,
+   "form": "cvkvlguph",
+   "gloss": "sweet",
+   "section": "",
+   "concepts": [
+    "SWEET"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4629,
+    "y": 0.3646,
+    "w": 0.118,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 218,
+   "form": "aluwuch, nesoo",
+   "gloss": "sister, my",
+   "section": "",
+   "concepts": [
+    "SISTER"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1565,
+    "y": 0.3825,
+    "w": 0.5129,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 219,
+   "form": "nasookta",
+   "gloss": "sky",
+   "section": "",
+   "concepts": [
+    "SKY"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4642,
+    "y": 0.3983,
+    "w": 0.137,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 220,
+   "form": "akwalnesuta",
+   "gloss": "son",
+   "section": "",
+   "concepts": [
+    "SON"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4629,
+    "y": 0.415,
+    "w": 0.1763,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 221,
+   "form": "amekone",
+   "gloss": "spring",
+   "section": "",
+   "concepts": [
+    "SPRING (OF WATER)"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4629,
+    "y": 0.4324,
+    "w": 0.1383,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 222,
+   "form": "ohk",
+   "gloss": "stone",
+   "section": "",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1565,
+    "y": 0.4479,
+    "w": 0.0637,
+    "h": 0.0148,
+    "approx": true
+   }
+  },
+  {
+   "n": 223,
+   "form": "amehika",
+   "gloss": "summer",
+   "section": "",
+   "concepts": [
+    "SUMMER"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4623,
+    "y": 0.4663,
+    "w": 0.1357,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 224,
+   "form": "kenhv′skushvpvt",
+   "gloss": "Table",
+   "section": "",
+   "concepts": [
+    "TABLE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.461,
+    "y": 0.4874,
+    "w": 0.1868,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 225,
+   "form": "wvtakuph",
+   "gloss": "tall, or long",
+   "section": "",
+   "concepts": [
+    "LONG",
+    "TALL"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1551,
+    "y": 0.5037,
+    "w": 0.5987,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 226,
+   "form": "wvtvntakuph",
+   "gloss": "tall, or long",
+   "section": "",
+   "concepts": [
+    "LONG",
+    "TALL"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1551,
+    "y": 0.5037,
+    "w": 0.5987,
+    "h": 0.0148
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed: wvtakuph, or wvtvntakuph",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 227,
+   "form": "e′ntv",
+   "gloss": "teeth",
+   "section": "",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1558,
+    "y": 0.5192,
+    "w": 0.063,
+    "h": 0.0148,
+    "approx": true
+   }
+  },
+  {
+   "n": 228,
+   "form": "int",
+   "gloss": "teeth",
+   "section": "",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1558,
+    "y": 0.5192,
+    "w": 0.063,
+    "h": 0.0148,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); printed: int (tooth), G.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 229,
+   "form": "a′nkwvyv",
+   "gloss": "thigh",
+   "section": "",
+   "concepts": [
+    "THIGH"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4629,
+    "y": 0.5384,
+    "w": 0.1088,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 230,
+   "form": "waskv′lkul",
+   "gloss": "toad",
+   "section": "",
+   "concepts": [
+    "TOAD"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4616,
+    "y": 0.5538,
+    "w": 0.1232,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 231,
+   "form": "hakvu",
+   "gloss": "tobacco",
+   "section": "",
+   "concepts": [
+    "TOBACCO"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4623,
+    "y": 0.5719,
+    "w": 0.2097,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 232,
+   "form": "hakshoo",
+   "gloss": "tobacco",
+   "section": "",
+   "concepts": [
+    "TOBACCO"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4623,
+    "y": 0.5719,
+    "w": 0.2097,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 233,
+   "form": "hakhesk",
+   "gloss": "[tobacco] pipe",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.4623,
+    "y": 0.5877,
+    "w": 0.0964,
+    "h": 0.0148
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 234,
+   "form": "kawet",
+   "gloss": "to-day",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.4623,
+    "y": 0.6053,
+    "w": 0.0728,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 235,
+   "form": "cuyv",
+   "gloss": "tree",
+   "section": "",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4616,
+    "y": 0.6241,
+    "w": 0.1658,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 236,
+   "form": "tshoo",
+   "gloss": "tree",
+   "section": "",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4616,
+    "y": 0.6241,
+    "w": 0.1658,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 237,
+   "form": "sokorser",
+   "gloss": "turkey",
+   "section": "",
+   "concepts": [
+    "TURKEY"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4629,
+    "y": 0.6396,
+    "w": 0.0964,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 238,
+   "form": "sokorselenu",
+   "gloss": "[turkey] young",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.4616,
+    "y": 0.6567,
+    "w": 0.1305,
+    "h": 0.0148
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 239,
+   "form": "ki′ansher",
+   "gloss": "turnip (large cabbage)",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.1551,
+    "y": 0.6753,
+    "w": 0.414,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 240,
+   "form": "walt",
+   "gloss": "town",
+   "section": "",
+   "concepts": [
+    "TOWN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1558,
+    "y": 0.6909,
+    "w": 0.0623,
+    "h": 0.0148,
+    "approx": true
+   }
+  },
+  {
+   "n": 241,
+   "form": "patkop",
+   "gloss": "Valley",
+   "section": "",
+   "concepts": [
+    "VALLEY"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4616,
+    "y": 0.7129,
+    "w": 0.1174,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 242,
+   "form": "cetu′tukup",
+   "gloss": "Wagon",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.461,
+    "y": 0.7334,
+    "w": 0.1232,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 243,
+   "form": "kuhn",
+   "gloss": "water",
+   "section": "",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4623,
+    "y": 0.7501,
+    "w": 0.1697,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 244,
+   "form": "koon",
+   "gloss": "water",
+   "section": "",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4623,
+    "y": 0.7501,
+    "w": 0.1697,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 245,
+   "form": "yeweskvyap",
+   "gloss": "watermelon",
+   "section": "",
+   "concepts": [
+    "WATERMELON"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1551,
+    "y": 0.7659,
+    "w": 0.4422,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 246,
+   "form": "makup",
+   "gloss": "well ! (interject. of assent)",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.1551,
+    "y": 0.7845,
+    "w": 0.5273,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 247,
+   "form": "makupiye",
+   "gloss": "well ! (interject. of assent)",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.1551,
+    "y": 0.7845,
+    "w": 0.5273,
+    "h": 0.0148
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed: makup or makupiye",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 248,
+   "form": "kahap",
+   "gloss": "white",
+   "section": "",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.461,
+    "y": 0.8016,
+    "w": 0.1861,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 249,
+   "form": "hahap",
+   "gloss": "white",
+   "section": "",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.461,
+    "y": 0.8016,
+    "w": 0.1861,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 250,
+   "form": "royokup",
+   "gloss": "white man",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.1558,
+    "y": 0.8188,
+    "w": 0.4035,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 251,
+   "form": "tvmhtvma′te",
+   "gloss": "wicked (person)",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.1551,
+    "y": 0.8357,
+    "w": 0.4507,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 252,
+   "form": "tvmhkoyugo",
+   "gloss": "wild (of animals)",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.1551,
+    "y": 0.8529,
+    "w": 0.4454,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 253,
+   "form": "helbunvlles",
+   "gloss": "wisdom",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.4623,
+    "y": 0.8686,
+    "w": 0.1278,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 254,
+   "form": "tvmar",
+   "gloss": "woman",
+   "section": "",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4629,
+    "y": 0.8872,
+    "w": 0.209,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 255,
+   "form": "tahmahl",
+   "gloss": "woman",
+   "section": "",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.4629,
+    "y": 0.8872,
+    "w": 0.209,
+    "h": 0.0148
+   }
+  },
+  {
+   "n": 256,
+   "form": "tvmalenu",
+   "gloss": "[woman] young (girl)",
+   "section": "",
+   "box": {
+    "page": 4,
+    "x": 0.4616,
+    "y": 0.9032,
+    "w": 0.1075,
+    "h": 0.0148
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed with a ditto mark for the bracketed word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 257,
+   "form": "kaastshel",
+   "gloss": "warrior",
+   "section": "",
+   "concepts": [
+    "WARRIOR"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4251,
+    "y": 0.1219,
+    "w": 0.1438,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 258,
+   "form": "stepe nesoo",
+   "gloss": "wife",
+   "section": "",
+   "concepts": [
+    "WIFE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4265,
+    "y": 0.1397,
+    "w": 0.1635,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 259,
+   "form": "kwithitsetakop",
+   "gloss": "winter",
+   "section": "",
+   "concepts": [
+    "WINTER"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4258,
+    "y": 0.1562,
+    "w": 0.2001,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 260,
+   "form": "uttuwah",
+   "gloss": "wolf",
+   "section": "",
+   "concepts": [
+    "WOLF"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4265,
+    "y": 0.1732,
+    "w": 0.1373,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 261,
+   "form": "tshootop",
+   "gloss": "wood",
+   "section": "",
+   "concepts": [
+    "WOOD"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4238,
+    "y": 0.1906,
+    "w": 0.1353,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 262,
+   "form": "hahiahop",
+   "gloss": "Yellow",
+   "section": "",
+   "concepts": [
+    "YELLOW"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4258,
+    "y": 0.211,
+    "w": 0.1418,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 263,
+   "form": "mahkoop",
+   "gloss": "yes",
+   "section": "",
+   "concepts": [
+    "YES"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4251,
+    "y": 0.2281,
+    "w": 0.1412,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 264,
+   "form": "tapkoppinah",
+   "gloss": "young",
+   "section": "",
+   "concepts": [
+    "YOUNG"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4271,
+    "y": 0.2453,
+    "w": 0.1798,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 265,
+   "form": "tugĕha",
+   "gloss": "I",
+   "section": "",
+   "concepts": [
+    "I"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4265,
+    "y": 0.2688,
+    "w": 0.2165,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 266,
+   "form": "tukehah",
+   "gloss": "I",
+   "section": "",
+   "concepts": [
+    "I"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4265,
+    "y": 0.2688,
+    "w": 0.2165,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 267,
+   "form": "uhkehah",
+   "gloss": "thou",
+   "section": "",
+   "concepts": [
+    "THOU"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4284,
+    "y": 0.286,
+    "w": 0.136,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 268,
+   "form": "akoonikia",
+   "gloss": "lve (this here)",
+   "section": "",
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.3038,
+    "w": 0.4542,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "marked G. (from Gallatin's vocabulary, in his orthography); gloss printed lve, apparently for he",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 269,
+   "form": "tukahanehi",
+   "gloss": "we",
+   "section": "",
+   "concepts": [
+    "WE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.4278,
+    "y": 0.3203,
+    "w": 0.1635,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 270,
+   "form": "we′tan",
+   "gloss": "One",
+   "section": "Numerals.",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.3681,
+    "w": 0.2997,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 271,
+   "form": "witahu",
+   "gloss": "One",
+   "section": "Numerals.",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.3681,
+    "w": 0.2997,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 272,
+   "form": "a′wete",
+   "gloss": "two",
+   "section": "Numerals.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.3857,
+    "w": 0.2971,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 273,
+   "form": "ahwetie",
+   "gloss": "two",
+   "section": "Numerals.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.3857,
+    "w": 0.2971,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 274,
+   "form": "ne′de",
+   "gloss": "three",
+   "section": "Numerals.",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4024,
+    "w": 0.2853,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 275,
+   "form": "nayetie",
+   "gloss": "three",
+   "section": "Numerals.",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4024,
+    "w": 0.2853,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 276,
+   "form": "tenv′wete",
+   "gloss": "four",
+   "section": "Numerals.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.4192,
+    "w": 0.3291,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 277,
+   "form": "ganooetie",
+   "gloss": "four",
+   "section": "Numerals.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.4192,
+    "w": 0.3291,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 278,
+   "form": "spē′de",
+   "gloss": "five",
+   "section": "Numerals.",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4366,
+    "w": 0.2938,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 279,
+   "form": "shpedee",
+   "gloss": "five",
+   "section": "Numerals.",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4366,
+    "w": 0.2938,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 280,
+   "form": "la′hvnvf",
+   "gloss": "six",
+   "section": "Numerals.",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4537,
+    "w": 0.3167,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 281,
+   "form": "lahono",
+   "gloss": "six",
+   "section": "Numerals.",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4537,
+    "w": 0.3167,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 282,
+   "form": "un′hkwv",
+   "gloss": "seven",
+   "section": "Numerals.",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4725,
+    "w": 0.32,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 283,
+   "form": "ukwoh",
+   "gloss": "seven",
+   "section": "Numerals.",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4725,
+    "w": 0.32,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 284,
+   "form": "v′pkvtepes",
+   "gloss": "eight",
+   "section": "Numerals.",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4897,
+    "w": 0.3363,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 285,
+   "form": "upkutepish",
+   "gloss": "eight",
+   "section": "Numerals.",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.4897,
+    "w": 0.3363,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 286,
+   "form": "wete′pkvtepes",
+   "gloss": "nine",
+   "section": "Numerals.",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.5052,
+    "w": 0.3756,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 287,
+   "form": "wedipkatepish",
+   "gloss": "nine",
+   "section": "Numerals.",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.5052,
+    "w": 0.3756,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 288,
+   "form": "ogu",
+   "gloss": "ten",
+   "section": "Numerals.",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.523,
+    "w": 0.2676,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 289,
+   "form": "ōkwah",
+   "gloss": "ten",
+   "section": "Numerals.",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.523,
+    "w": 0.2676,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 290,
+   "form": "ogu wetan koü′se",
+   "gloss": "eleven",
+   "section": "Numerals.",
+   "concepts": [
+    "ELEVEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.5398,
+    "w": 0.409,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 291,
+   "form": "ogu äwete koü′se",
+   "gloss": "twelve",
+   "section": "Numerals.",
+   "concepts": [
+    "TWELVE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.5567,
+    "w": 0.4045,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 292,
+   "form": "ogu nĕ′de koü′se",
+   "gloss": "thirteen",
+   "section": "Numerals.",
+   "concepts": [
+    "THIRTEEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.5737,
+    "w": 0.4025,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 293,
+   "form": "ogu tenv′wete kou′se",
+   "gloss": "fourteen",
+   "section": "Numerals.",
+   "concepts": [
+    "FOURTEEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.5912,
+    "w": 0.4451,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 294,
+   "form": "ogu spēde kou′se",
+   "gloss": "fifteen",
+   "section": "Numerals.",
+   "concepts": [
+    "FIFTEEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.6082,
+    "w": 0.4064,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 295,
+   "form": "ogu la′hvnvf kou′se",
+   "gloss": "sixteen",
+   "section": "Numerals.",
+   "concepts": [
+    "SIXTEEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.6256,
+    "w": 0.4365,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 296,
+   "form": "ogu vnhkwvk ou′se",
+   "gloss": "seventeen",
+   "section": "Numerals.",
+   "concepts": [
+    "SEVENTEEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.6429,
+    "w": 0.428,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word division as printed",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 297,
+   "form": "ogu vpkvtepeskou′se",
+   "gloss": "eighteen",
+   "section": "Numerals.",
+   "concepts": [
+    "EIGHTEEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1187,
+    "y": 0.6615,
+    "w": 0.4437,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 298,
+   "form": "ogu wetep kvtepes kou′se",
+   "gloss": "nineteen",
+   "section": "Numerals.",
+   "concepts": [
+    "NINETEEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.6773,
+    "w": 0.4935,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 299,
+   "form": "ogaphv",
+   "gloss": "twenty",
+   "section": "Numerals.",
+   "concepts": [
+    "TWENTY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.713,
+    "w": 0.4365,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 300,
+   "form": "okapoo",
+   "gloss": "twenty",
+   "section": "Numerals.",
+   "concepts": [
+    "TWENTY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.713,
+    "w": 0.4365,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 301,
+   "form": "ogaph wetan kou′se",
+   "gloss": "twenty-one",
+   "section": "Numerals.",
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.713,
+    "w": 0.4365,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 302,
+   "form": "ok nĕ′de",
+   "gloss": "thirty",
+   "section": "Numerals.",
+   "concepts": [
+    "THIRTY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.73,
+    "w": 0.316,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 303,
+   "form": "ok kenvf",
+   "gloss": "forty",
+   "section": "Numerals.",
+   "concepts": [
+    "FORTY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.7469,
+    "w": 0.3226,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 304,
+   "form": "ok spēde",
+   "gloss": "fifty",
+   "section": "Numerals.",
+   "concepts": [
+    "FIFTY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1187,
+    "y": 0.7639,
+    "w": 0.3187,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "mark over the second e is damaged; read as a macron",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 305,
+   "form": "ok la hvnvf",
+   "gloss": "sixty",
+   "section": "Numerals.",
+   "concepts": [
+    "SIXTY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.7813,
+    "w": 0.3475,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "spaces as printed, perhaps where accent marks failed to print",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 306,
+   "form": "ok vn h kwv",
+   "gloss": "seventy",
+   "section": "Numerals.",
+   "concepts": [
+    "SEVENTY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1213,
+    "y": 0.7984,
+    "w": 0.358,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "spaces as printed, perhaps where accent marks failed to print",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 307,
+   "form": "ok vpk vtepes",
+   "gloss": "eighty",
+   "section": "Numerals.",
+   "concepts": [
+    "EIGHTY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.8156,
+    "w": 0.373,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "spaces as printed, perhaps where accent marks failed to print",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 308,
+   "form": "ok wete pk vtepes",
+   "gloss": "ninety",
+   "section": "Numerals.",
+   "concepts": [
+    "NINETY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1193,
+    "y": 0.8328,
+    "w": 0.4143,
+    "h": 0.0142
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "spaces as printed, perhaps where accent marks failed to print",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 309,
+   "form": "pu pu we′tan",
+   "gloss": "one hundred",
+   "section": "Numerals.",
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.8499,
+    "w": 0.3652,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 310,
+   "form": "poopwitahu",
+   "gloss": "one hundred",
+   "section": "Numerals.",
+   "box": {
+    "page": 5,
+    "x": 0.12,
+    "y": 0.8499,
+    "w": 0.3652,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 311,
+   "form": "pupu a′we′te",
+   "gloss": "two hundred",
+   "section": "Numerals.",
+   "box": {
+    "page": 5,
+    "x": 0.1206,
+    "y": 0.8661,
+    "w": 0.3619,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 312,
+   "form": "puputvmse we′tan",
+   "gloss": "one thousand",
+   "section": "Numerals.",
+   "box": {
+    "page": 5,
+    "x": 0.1213,
+    "y": 0.8841,
+    "w": 0.4176,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 313,
+   "form": "pooptalshel",
+   "gloss": "one thousand",
+   "section": "Numerals.",
+   "box": {
+    "page": 5,
+    "x": 0.1213,
+    "y": 0.8841,
+    "w": 0.4176,
+    "h": 0.0142,
+    "approx": true
+   }
+  },
+  {
+   "n": 314,
+   "form": "pupu tvmser we′tan",
+   "gloss": "one million",
+   "section": "Numerals.",
+   "box": {
+    "page": 5,
+    "x": 0.1219,
+    "y": 0.9016,
+    "w": 0.4352,
+    "h": 0.0142
+   }
+  },
+  {
+   "n": 315,
+   "form": "erhvlles",
+   "gloss": "To see",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "SEE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1208,
+    "y": 0.1443,
+    "w": 0.2855,
+    "h": 0.0137,
+    "approx": true
+   }
+  },
+  {
+   "n": 316,
+   "form": "pushvlles",
+   "gloss": "to write",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "WRITE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1202,
+    "y": 0.16,
+    "w": 0.2999,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 317,
+   "form": "hawvteës",
+   "gloss": "to die",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "DIE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.1772,
+    "w": 0.5625,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(sing.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 318,
+   "form": "wewvteëkek",
+   "gloss": "to die",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "DIE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.1772,
+    "w": 0.5625,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 319,
+   "form": "tahanks",
+   "gloss": "to kill",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "KILL"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.1943,
+    "w": 0.7498,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(sing. obj)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 320,
+   "form": "wewvthvlles",
+   "gloss": "to kill",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "KILL"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.1943,
+    "w": 0.7498,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl. obj)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 321,
+   "form": "appawe",
+   "gloss": "to kill",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "KILL"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.1943,
+    "w": 0.7498,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 322,
+   "form": "eplehvlles",
+   "gloss": "to hear",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "HEAR"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.2115,
+    "w": 0.3065,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "the p and l are damaged in the type",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 323,
+   "form": "hĕkĕrhvlles",
+   "gloss": "to lift",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "LIFT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.2286,
+    "w": 0.3235,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 324,
+   "form": "pĕrhvlles",
+   "gloss": "to sweep",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "SWEEP"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.2481,
+    "w": 0.3012,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 325,
+   "form": "cuahvlles",
+   "gloss": "to wash",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "WASH"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.2632,
+    "w": 0.4145,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(see soap).",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 326,
+   "form": "kahvhvlles",
+   "gloss": "to cleanse",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.2801,
+    "w": 0.4368,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(see clean).",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 327,
+   "form": "cokohvlles",
+   "gloss": "to blacken",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.2973,
+    "w": 0.4335,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(see black).",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 328,
+   "form": "hĕ′ces",
+   "gloss": "to sit",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "SIT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.3145,
+    "w": 0.4984,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(sing.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 329,
+   "form": "hĕtukses",
+   "gloss": "to sit",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "SIT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.3145,
+    "w": 0.4984,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 330,
+   "form": "cashvkes",
+   "gloss": "to stand",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "STAND"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1221,
+    "y": 0.3316,
+    "w": 0.4538,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(sing. and pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 331,
+   "form": "kahvsahkus",
+   "gloss": "to come",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "COME"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1202,
+    "y": 0.3502,
+    "w": 0.6156,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(sing.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 332,
+   "form": "hvhapesahkus",
+   "gloss": "to come",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "COME"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1202,
+    "y": 0.3502,
+    "w": 0.6156,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 333,
+   "form": "kwvrhĕs kus",
+   "gloss": "to run",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "RUN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.367,
+    "w": 0.761,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(sing.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 334,
+   "form": "hĕkĕrhvkes",
+   "gloss": "to run",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "RUN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.367,
+    "w": 0.761,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 335,
+   "form": "kwalneskoop",
+   "gloss": "to run",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "RUN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.367,
+    "w": 0.761,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 336,
+   "form": "wvthvkes",
+   "gloss": "to be lost",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.3827,
+    "w": 0.5494,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(sing.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 337,
+   "form": "wvtvhvkes",
+   "gloss": "to be lost",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.3827,
+    "w": 0.5494,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 338,
+   "form": "hv′petes",
+   "gloss": "to be about",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.3999,
+    "w": 0.6811,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(s.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 339,
+   "form": "hvpe′kses",
+   "gloss": "to be about",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.3999,
+    "w": 0.6811,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(dual)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 340,
+   "form": "wehvkes",
+   "gloss": "to be about",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.3999,
+    "w": 0.6811,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 341,
+   "form": "hahtes",
+   "gloss": "to go",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "GO"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.4199,
+    "w": 0.6025,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(s.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 342,
+   "form": "haksēs",
+   "gloss": "to go",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "GO"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.4199,
+    "w": 0.6025,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(d.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 343,
+   "form": "pĕhĕgus",
+   "gloss": "to go",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "GO"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.4199,
+    "w": 0.6025,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 344,
+   "form": "hvĕhtek",
+   "gloss": "to have come (?)",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.435,
+    "w": 0.6523,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(s.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 345,
+   "form": "hvĕksek",
+   "gloss": "to have come (?)",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.435,
+    "w": 0.6523,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(d.); the mark over the e could be a diaeresis",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 346,
+   "form": "kvpeëkuk",
+   "gloss": "to have come (?)",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.435,
+    "w": 0.6523,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 347,
+   "form": "hv′ces",
+   "gloss": "to lie down",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.4512,
+    "w": 0.6575,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(s.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 348,
+   "form": "hvtv′nces",
+   "gloss": "to lie down",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.4512,
+    "w": 0.6575,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(d.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 349,
+   "form": "hvlvhv′ces",
+   "gloss": "to lie down",
+   "section": "Verbal Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.4512,
+    "w": 0.6575,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "(pl.)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 350,
+   "form": "kenhvskus",
+   "gloss": "to eat",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "EAT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.4689,
+    "w": 0.4676,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 351,
+   "form": "kimposko",
+   "gloss": "to eat",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "EAT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.4689,
+    "w": 0.4676,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 352,
+   "form": "pokoo",
+   "gloss": "to drink",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "DRINK"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.4859,
+    "w": 0.3058,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 353,
+   "form": "nanole",
+   "gloss": "to sleep",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "SLEEP"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.5041,
+    "w": 0.3137,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 354,
+   "form": "naktek",
+   "gloss": "to walk",
+   "section": "Verbal Forms.",
+   "concepts": [
+    "WALK"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.5202,
+    "w": 0.3183,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 355,
+   "form": "tĕgusa",
+   "gloss": "I want",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.4267,
+    "y": 0.5756,
+    "w": 0.0766,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 356,
+   "form": "pĕnĕgusa",
+   "gloss": "thou wantest",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.5917,
+    "w": 0.4086,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 357,
+   "form": "nĕgusa",
+   "gloss": "he wants",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.6085,
+    "w": 0.387,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 358,
+   "form": "tĕtĕnĕgusa",
+   "gloss": "we two want",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1202,
+    "y": 0.6263,
+    "w": 0.4224,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 359,
+   "form": "tĕpēgusa",
+   "gloss": "we want",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.6445,
+    "w": 0.4054,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 360,
+   "form": "lvtvse tĕpēgusa",
+   "gloss": "we all want",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.6604,
+    "w": 0.4722,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 361,
+   "form": "pĕmpĕgusa",
+   "gloss": "you want",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1202,
+    "y": 0.68,
+    "w": 0.427,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 362,
+   "form": "nĕpēgusa",
+   "gloss": "they want",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.696,
+    "w": 0.41,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 363,
+   "form": "pĕnĕguse ?",
+   "gloss": "dost thou want ?",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.7115,
+    "w": 0.4211,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 364,
+   "form": "pĕmpĕguse ?",
+   "gloss": "do ye want ?",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.7289,
+    "w": 0.4414,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 365,
+   "form": "lvtvse pĕmpĕguse ?",
+   "gloss": "do ye all want ?",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.7456,
+    "w": 0.5062,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 366,
+   "form": "kōs pĕnĕguse ?",
+   "gloss": "what dost thou want ?",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1189,
+    "y": 0.7624,
+    "w": 0.4617,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 367,
+   "form": "kuhn pĕnĕguse ?",
+   "gloss": "do you want water ?",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.7797,
+    "w": 0.48,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 368,
+   "form": "kenhvskus tĕgusa",
+   "gloss": "I want to eat",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.7971,
+    "w": 0.4951,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 369,
+   "form": "pĕhĕlu hvskus tĕgusa",
+   "gloss": "I want to eat bread",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1202,
+    "y": 0.8136,
+    "w": 0.5311,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 370,
+   "form": "hahtēs pĕnĕguse ?",
+   "gloss": "do you want to go",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.8312,
+    "w": 0.4925,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 371,
+   "form": "hahtēs tĕgusa",
+   "gloss": "I want to go",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.8486,
+    "w": 0.4538,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 372,
+   "form": "hakses tĕtĕnegusa",
+   "gloss": "we two want to go",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1208,
+    "y": 0.8655,
+    "w": 0.4984,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 373,
+   "form": "pĕhĕgus tĕpēgusa",
+   "gloss": "we want to go",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1202,
+    "y": 0.8839,
+    "w": 0.4931,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 374,
+   "form": "weteshvtvnges tĕtĕne′gusa",
+   "gloss": "we two want to go out",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 6,
+    "x": 0.1195,
+    "y": 0.9003,
+    "w": 0.5861,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 375,
+   "form": "warvgus pĕhĕgus tepĕgusa",
+   "gloss": "we want to go to the river",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1189,
+    "y": 0.1236,
+    "w": 0.5868,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 376,
+   "form": "hahtes kawe′tvwv kahvsa′hgus tĕ′gusa",
+   "gloss": "I want to go and come back this very day",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1208,
+    "y": 0.1394,
+    "w": 0.761,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed beneath the words: (to go) (this very day) (to come back) (I want)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 377,
+   "form": "e′htene kvkv e′sahgu",
+   "gloss": "I went and came back",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1208,
+    "y": 0.1735,
+    "w": 0.5305,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 378,
+   "form": "peēkune kvkv ē′pe sahgu",
+   "gloss": "we went and came back",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1202,
+    "y": 0.1911,
+    "w": 0.575,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 379,
+   "form": "hvpekses tĕtĕne′gusa",
+   "gloss": "we want to go (or, to be) about",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.4267,
+    "y": 0.2262,
+    "w": 0.2246,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 380,
+   "form": "lvtvse wĕ′hvkes tepĕgusa",
+   "gloss": "we all want to go (or, to be) about",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.426,
+    "y": 0.2591,
+    "w": 0.2692,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 381,
+   "form": "kaku′ëge tvluen",
+   "gloss": "many are sitting",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1228,
+    "y": 0.2777,
+    "w": 0.4787,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 382,
+   "form": "nvcepsev ?",
+   "gloss": "have you any ?",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1221,
+    "y": 0.2963,
+    "w": 0.4178,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 383,
+   "form": "nvcecv.",
+   "gloss": "I have",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1221,
+    "y": 0.2963,
+    "w": 0.4178,
+    "h": 0.0137,
+    "approx": true
+   }
+  },
+  {
+   "n": 384,
+   "form": "tvmar lvtvse nĕpĕgusa atul",
+   "gloss": "the girls all want books",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1221,
+    "y": 0.3275,
+    "w": 0.5907,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 385,
+   "form": "lvtvsets nepegusa atul naguses tĕgusa",
+   "gloss": "I want to give to all wanting books",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.4253,
+    "y": 0.3635,
+    "w": 0.3988,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 386,
+   "form": "lvtvse pukeluse",
+   "gloss": "he excels all",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1228,
+    "y": 0.3821,
+    "w": 0.4735,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 387,
+   "form": "hvcoko′wes",
+   "gloss": "to know",
+   "section": "Indicative Forms.",
+   "concepts": [
+    "KNOW"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.4299,
+    "y": 0.3991,
+    "w": 0.127,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 388,
+   "form": "tacuka",
+   "gloss": "I know",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.4299,
+    "y": 0.416,
+    "w": 0.0786,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 389,
+   "form": "estucoko",
+   "gloss": "I do not know",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.433,
+    "w": 0.4034,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 390,
+   "form": "pĕlecoko",
+   "gloss": "know thou",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1248,
+    "y": 0.4501,
+    "w": 0.4014,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 391,
+   "form": "mehvlles",
+   "gloss": "to cast away",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1234,
+    "y": 0.4675,
+    "w": 0.4041,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 392,
+   "form": "mehpale",
+   "gloss": "cast (it) away (imp. sing.)",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1228,
+    "y": 0.4857,
+    "w": 0.4001,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 393,
+   "form": "mvkvmmehpvl",
+   "gloss": "cast (it) not away",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.5029,
+    "w": 0.4656,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 394,
+   "form": "kwvrpĕsku",
+   "gloss": "run thou",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1234,
+    "y": 0.537,
+    "w": 0.4997,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 395,
+   "form": "kwvrpĕsku somōp",
+   "gloss": "run thou quickly",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1234,
+    "y": 0.537,
+    "w": 0.4997,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 396,
+   "form": "pa′hte",
+   "gloss": "go thou",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.4286,
+    "y": 0.5541,
+    "w": 0.0733,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 397,
+   "form": "pa′kse",
+   "gloss": "go you two",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.5725,
+    "w": 0.3785,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 398,
+   "form": "pĕpĕgu",
+   "gloss": "go ye",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.4293,
+    "y": 0.5899,
+    "w": 0.0812,
+    "h": 0.0137,
+    "approx": true
+   }
+  },
+  {
+   "n": 399,
+   "form": "kvba′guce",
+   "gloss": "give to me",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.6054,
+    "w": 0.4165,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 400,
+   "form": "hvbagece",
+   "gloss": "bring to me",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.6224,
+    "w": 0.408,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 401,
+   "form": "kae′wete",
+   "gloss": "he died",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.428,
+    "y": 0.6379,
+    "w": 0.1002,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 402,
+   "form": "mvkvce′ak",
+   "gloss": "he fell down",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.6555,
+    "w": 0.4224,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 403,
+   "form": "pĕĕguk lvtvsets erhvles tepĕgusa",
+   "gloss": "let us all go and see it",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1234,
+    "y": 0.6725,
+    "w": 0.6647,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed beneath the words: (going) (all) (to see) (we want)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 404,
+   "form": "tahtva′",
+   "gloss": "I am going",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1234,
+    "y": 0.7254,
+    "w": 0.4558,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 405,
+   "form": "kawet tahtva′",
+   "gloss": "to day I am going",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1234,
+    "y": 0.7254,
+    "w": 0.4558,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 406,
+   "form": "kawetvn tahtva′",
+   "gloss": "now I am going",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.7425,
+    "w": 0.48,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 407,
+   "form": "aksek kahvsa′hgus tĕtĕ nĕgusa ka′wetvwv′",
+   "gloss": "we two want to go and come back this very day",
+   "section": "Indicative Forms.",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed beneath the words: (having gone) (to come back) (we two want) (this very day)",
+    "compare": null,
+    "checked": false
+   },
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.7869,
+    "w": 0.5796,
+    "h": 0.0137,
+    "approx": true
+   }
+  },
+  {
+   "n": 408,
+   "form": "e′htene kv′kvkuno′wesku",
+   "gloss": "having gone, he returned",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1234,
+    "y": 0.8312,
+    "w": 0.5796,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 409,
+   "form": "tvluen kvkvepe sa′hku",
+   "gloss": "many came (yesterday)",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1241,
+    "y": 0.8484,
+    "w": 0.5494,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 410,
+   "form": "ĕlĕ′nĕēn kvkv-supesahku",
+   "gloss": "long ago they came",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1228,
+    "y": 0.8658,
+    "w": 0.5743,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 411,
+   "form": "awe′nu kwvrhĕ′skus tĕtĕnĕ′gusa",
+   "gloss": "we two want to run",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1234,
+    "y": 0.8815,
+    "w": 0.649,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 412,
+   "form": "wvthokes ekusattaá",
+   "gloss": "I don’t want to be lost",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 7,
+    "x": 0.1254,
+    "y": 0.8984,
+    "w": 0.5187,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 413,
+   "form": "kawv′tege",
+   "gloss": "he was lost",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.1202,
+    "y": 0.1232,
+    "w": 0.5743,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 414,
+   "form": "kawvtsugu",
+   "gloss": "he was lost",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.1202,
+    "y": 0.1232,
+    "w": 0.5743,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed: kawv′tege, or kawvtsugu; type worn",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 415,
+   "form": "awe′nu wvthvkes ekusattvtvnea′",
+   "gloss": "we two don’t want to be lost",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.1195,
+    "y": 0.14,
+    "w": 0.6523,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "type worn in the last word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 416,
+   "form": "pahtek kvbvsa′hkup tvgĕ′ha hvmv maa′tek",
+   "gloss": "I having gone, when you you come back, I again will go",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.4247,
+    "y": 0.1923,
+    "w": 0.4565,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss repeats you as printed",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 417,
+   "form": "manv ta′v",
+   "gloss": "I am he, or that one",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.1208,
+    "y": 0.2096,
+    "w": 0.4145,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 418,
+   "form": "manv pvna′a",
+   "gloss": "you are he, or that one",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.1195,
+    "y": 0.2268,
+    "w": 0.4473,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 419,
+   "form": "mana a",
+   "gloss": "he is that one",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.1195,
+    "y": 0.2425,
+    "w": 0.3903,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 420,
+   "form": "manv pvmpeya",
+   "gloss": "they are those",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.1195,
+    "y": 0.2611,
+    "w": 0.4709,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 421,
+   "form": "mana a yepvnuwv ?",
+   "gloss": "do you think it is he ?",
+   "section": "Indicative Forms.",
+   "box": {
+    "page": 8,
+    "x": 0.1208,
+    "y": 0.2769,
+    "w": 0.5141,
+    "h": 0.0137
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Natchez"
+  ],
+  "support": [
+   1.0
+  ],
+  "concepts": 200,
+  "excluded": [],
+  "leading": {
+   "name": "Natchez",
+   "family": "Natchez",
+   "z": 26.25
+  },
+  "candidates": [
+   {
+    "name": "Natchez",
+    "db": "Lexibank",
+    "family": "Natchez",
+    "path": [
+     "Natchez"
+    ],
+    "z": 26.25,
+    "n": 85
+   },
+   {
+    "name": "NATCHEZ",
+    "db": "ASJP",
+    "family": "Natchez",
+    "path": [
+     "Natchez"
+    ],
+    "z": 14.57,
+    "n": 28
+   },
+   {
+    "name": "BAETORA_TAM",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 3.81,
+    "n": 26
+   },
+   {
+    "name": "BAETORA_NAROVOROVO",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 3.81,
+    "n": 26
+   },
+   {
+    "name": "BAETORA_NASAWA",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 3.77,
+    "n": 28
+   },
+   {
+    "name": "SIO",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 3.69,
+    "n": 24
+   },
+   {
+    "name": "BAETORA_NAVENEVENE",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 3.69,
+    "n": 28
+   },
+   {
+    "name": "GUDE",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "Biu-Mandara",
+     "South Biu-Mandara"
+    ],
+    "z": 3.62,
+    "n": 24
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "ant",
+    "form": "wĕ′le",
+    "ref": "wele",
+    "d": 0.0
+   },
+   {
+    "concept": "back",
+    "form": "u′sus",
+    "ref": "uʃuʃ",
+    "d": 0.0
+   },
+   {
+    "concept": "bad",
+    "form": "wattaks",
+    "ref": "wətəkʃ",
+    "d": 0.0
+   },
+   {
+    "concept": "bird",
+    "form": "sorkor",
+    "ref": "ʃorkor",
+    "d": 0.0
+   },
+   {
+    "concept": "blue",
+    "form": "haasip",
+    "ref": "həʃep",
+    "d": 0.0
+   },
+   {
+    "concept": "bone",
+    "form": "ikwel",
+    "ref": "ekwel",
+    "d": 0.0
+   },
+   {
+    "concept": "dog",
+    "form": "waskkop",
+    "ref": "Wəʃkup",
+    "d": 0.0
+   },
+   {
+    "concept": "earth (soil)",
+    "form": "wihih",
+    "ref": "weheh",
+    "d": 0.0
+   },
+   {
+    "concept": "eight",
+    "form": "upkutepish",
+    "ref": "əpkətepeʃ",
+    "d": 0.0
+   },
+   {
+    "concept": "eleven",
+    "form": "ogu wetan koü′se",
+    "ref": "oku_wetən_kouʃe",
+    "d": 0.0
+   },
+   {
+    "concept": "eye",
+    "form": "oktool",
+    "ref": "uktul",
+    "d": 0.0
+   },
+   {
+    "concept": "grass",
+    "form": "ohwell",
+    "ref": "ewel",
+    "d": 0.0
+   }
+  ]
+ },
+ "stats": {
+  "entries": 421,
+  "notes": 79,
+  "located": 417
+ },
+ "partial": null,
+ "relation": null
+}

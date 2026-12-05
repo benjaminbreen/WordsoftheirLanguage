@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "id": "andoa",
+ "wtl": "WTL-0046a",
+ "heading": "He gives only five words, which are as follows : [Gay]; I subjoin a comparison : [Catoquina of Bach, Catoquina of Spix, Arawack dialects]",
+ "headings": [],
+ "language": {
+  "name": "Andoa (“Gay”)",
+  "glottocode": "ando1255",
+  "family": "Zaparoan",
+  "path": [
+   "Zaparoan",
+   "Iquito-Arabela",
+   "Arabela-Andoa"
+  ],
+  "labels": [
+   "Gay"
+  ]
+ },
+ "region": "Caribbean & South America",
+ "book": {
+  "short": "On Two Unclassified Recent Vocabularies from South America",
+  "title": "On Two Unclassified Recent Vocabularies from South America",
+  "author": "Daniel G. Brinton",
+  "printed": 1898,
+  "imprint": "Proceedings of the American Philosophical Society, 37, 1898, pp. 321-323",
+  "tcp": "",
+  "cover": "brinton1898"
+ },
+ "provenance": {
+  "collector": "A. Rimbach",
+  "place": "Lower Pastaza",
+  "heard": "before 1897"
+ },
+ "scan": {
+  "ia": "jstor-983856",
+  "url": "https://archive.org/details/jstor-983856",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Five words taken by Rimbach from Andoas Indians on the lower Pastaza, as printed by Brinton.",
+ "pages": [
+  {
+   "leaf": 1,
+   "w": 1547,
+   "h": 2447,
+   "sm": "/scans/brinton1898/0001-900.webp",
+   "lg": "/scans/brinton1898/0001-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "mpanán",
+   "gloss": "Sun",
+   "section": "",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4055,
+    "y": 0.6459,
+    "w": 0.1754,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 2,
+   "form": "genamíe",
+   "gloss": "Eye",
+   "section": "",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4068,
+    "y": 0.6631,
+    "w": 0.1748,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 3,
+   "form": "ité",
+   "gloss": "House",
+   "section": "",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4055,
+    "y": 0.6786,
+    "w": 0.125,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 4,
+   "form": "muaká",
+   "gloss": "Water",
+   "section": "",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4048,
+    "y": 0.6958,
+    "w": 0.1651,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 5,
+   "form": "núguako",
+   "gloss": "Path",
+   "section": "",
+   "concepts": [
+    "PATH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4048,
+    "y": 0.7146,
+    "w": 0.1838,
+    "h": 0.0159
+   }
+  }
+ ],
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 5,
+  "excluded": [],
+  "leading": null,
+  "candidates": [],
+  "evidence": []
+ },
+ "stats": {
+  "entries": 5,
+  "notes": 0,
+  "located": 5
+ },
+ "partial": null,
+ "relation": null
+}

@@ -14,7 +14,7 @@ import unicodedata
 def loose(s):
     s = unicodedata.normalize("NFC", (s or "").replace("\u0307", ""))  # same accents, however encoded
     s = re.sub(r"\[[^\]]*\]|\([^)]*\)", "", s)
-    s = s.replace("ſ", "s").replace("ᶜ", "").replace("ʿ", "").replace("’", "'")
+    s = s.replace("ſ", "s").replace("ᶜ", "").replace("ʿ", "").replace("’", "'").replace("′", "'")
     return re.sub(r"[\s.,;:!?*\-—'\"“”]+", "", s).lower()
 
 

@@ -1,0 +1,444 @@
+{
+ "schema": 1,
+ "id": "katukina_spix",
+ "wtl": "WTL-0046c",
+ "heading": "He gives only five words, which are as follows : [Gay]; I subjoin a comparison : [Catoquina of Bach, Catoquina of Spix, Arawack dialects]",
+ "headings": [
+  "I subjoin a comparison :"
+ ],
+ "language": {
+  "name": "Katukina (Spix)",
+  "glottocode": "",
+  "family": null,
+  "path": [],
+  "labels": [
+   "Catoquina of Spix"
+  ]
+ },
+ "region": "Caribbean & South America",
+ "book": {
+  "short": "On Two Unclassified Recent Vocabularies from South America",
+  "title": "On Two Unclassified Recent Vocabularies from South America",
+  "author": "Daniel G. Brinton",
+  "printed": 1898,
+  "imprint": "Proceedings of the American Philosophical Society, 37, 1898, pp. 321-323",
+  "tcp": "",
+  "cover": "brinton1898"
+ },
+ "provenance": {
+  "collector": "J. B. von Spix",
+  "place": "Juruá, Brazil",
+  "heard": "1820"
+ },
+ "scan": {
+  "ia": "jstor-983856",
+  "url": "https://archive.org/details/jstor-983856",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Words collected by von Spix on the Juruá and printed by von Martius in 1867, set beside Bach's list by Brinton.",
+ "pages": [
+  {
+   "leaf": 3,
+   "w": 1547,
+   "h": 2447,
+   "sm": "/scans/brinton1898/0003-900.webp",
+   "lg": "/scans/brinton1898/0003-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "pang",
+   "gloss": "Arm",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "ARM"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4831,
+    "y": 0.3989,
+    "w": 0.273,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 2,
+   "form": "tshamâna-ghyta",
+   "gloss": "Breast",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "BREAST"
+   ]
+  },
+  {
+   "n": 3,
+   "form": "yghó",
+   "gloss": "Eyes",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3053,
+    "y": 0.4663,
+    "w": 0.2414,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 4,
+   "form": "ghoatâ",
+   "gloss": "Eyebrows",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "EYEBROW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4863,
+    "y": 0.4839,
+    "w": 0.2834,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 5,
+   "form": "achman",
+   "gloss": "Feet",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4908,
+    "y": 0.4992,
+    "w": 0.0869,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 6,
+   "form": "ghytai",
+   "gloss": "Hair",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "HAIR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4869,
+    "y": 0.5178,
+    "w": 0.3008,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 7,
+   "form": "paghy",
+   "gloss": "Hands",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4876,
+    "y": 0.5522,
+    "w": 0.3067,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 8,
+   "form": "ghy",
+   "gloss": "Head",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1308,
+    "y": 0.5687,
+    "w": 0.2472,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 9,
+   "form": "nunaghy",
+   "gloss": "Mouth",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4921,
+    "y": 0.6212,
+    "w": 0.2543,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 10,
+   "form": "ghyúan",
+   "gloss": "Neck",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "NECK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4876,
+    "y": 0.638,
+    "w": 0.0882,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 11,
+   "form": "opaghpó",
+   "gloss": "Nose",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4915,
+    "y": 0.6553,
+    "w": 0.2304,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 12,
+   "form": "ý",
+   "gloss": "Teeth",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4915,
+    "y": 0.6725,
+    "w": 0.2549,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 13,
+   "form": "uata-hy",
+   "gloss": "Water",
+   "section": "I subjoin a comparison :",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4902,
+    "y": 0.6897,
+    "w": 0.2549,
+    "h": 0.0159
+   }
+  }
+ ],
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 12,
+  "excluded": [],
+  "leading": {
+   "name": "AKOYE",
+   "family": "Angan",
+   "z": 3.92
+  },
+  "candidates": [
+   {
+    "name": "AKOYE",
+    "db": "ASJP",
+    "family": "Angan",
+    "path": [
+     "Angan",
+     "Nuclear Angan",
+     "Ankave-Tainae-Akoye",
+     "Tainae-Akoye"
+    ],
+    "z": 3.92,
+    "n": 10
+   },
+   {
+    "name": "Shakacho",
+    "db": "Lexibank",
+    "family": "Ta-Ne-Omotic",
+    "path": [
+     "Ta-Ne-Omotic",
+     "Kefoid",
+     "South Gonga",
+     "Shekkacho"
+    ],
+    "z": 3.59,
+    "n": 10
+   },
+   {
+    "name": "Katcha",
+    "db": "Lexibank",
+    "family": "Kadugli-Krongo",
+    "path": [
+     "Kadugli-Krongo",
+     "Central-Western Kadugli-Krongo",
+     "Katcha-Kadugli-Miri-Kanga",
+     "Katcha-Kadugli-Miri"
+    ],
+    "z": 3.39,
+    "n": 10
+   },
+   {
+    "name": "Babuza Ts82",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Western Plains Austronesian",
+     "Central Western Plains",
+     "Babuza"
+    ],
+    "z": 2.95,
+    "n": 9
+   },
+   {
+    "name": "Kuni-Boazi",
+    "db": "Lexibank",
+    "family": "Anim",
+    "path": [
+     "Anim",
+     "Marind-Boazi-Yaqai",
+     "Boazi",
+     "Kuni-Boazi"
+    ],
+    "z": 2.92,
+    "n": 8
+   },
+   {
+    "name": "North Puebla Nahuatl",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 2.89,
+    "n": 10
+   },
+   {
+    "name": "KANDE",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 2.83,
+    "n": 8
+   },
+   {
+    "name": "MPUTU_2",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 2.82,
+    "n": 8
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "hand",
+    "form": "paghy",
+    "ref": "fay",
+    "d": 0.33
+   },
+   {
+    "concept": "nose",
+    "form": "opaghpó",
+    "ref": "amapa",
+    "d": 0.33
+   },
+   {
+    "concept": "head",
+    "form": "ghy",
+    "ref": "mk",
+    "d": 0.5
+   },
+   {
+    "concept": "water",
+    "form": "uata-hy",
+    "ref": "inak",
+    "d": 0.5
+   },
+   {
+    "concept": "hair",
+    "form": "ghytai",
+    "ref": "mt3p3",
+    "d": 0.6
+   },
+   {
+    "concept": "eye",
+    "form": "yghó",
+    "ref": "3kw",
+    "d": 0.67
+   },
+   {
+    "concept": "foot",
+    "form": "achman",
+    "ref": "3fk3p3",
+    "d": 0.67
+   },
+   {
+    "concept": "mouth",
+    "form": "nunaghy",
+    "ref": "m3k3p3",
+    "d": 0.67
+   },
+   {
+    "concept": "neck",
+    "form": "ghyúan",
+    "ref": "3y3fse",
+    "d": 0.67
+   },
+   {
+    "concept": "breast",
+    "form": "tshamâna-ghyta",
+    "ref": "3mk",
+    "d": 0.7
+   }
+  ]
+ },
+ "stats": {
+  "entries": 13,
+  "notes": 0,
+  "located": 12
+ },
+ "partial": null,
+ "relation": null
+}

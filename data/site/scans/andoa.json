@@ -1,0 +1,79 @@
+{
+ "table": "andoa",
+ "ia": "jstor-983856",
+ "scan_note": "",
+ "ia_title": "On Two Unclassified Recent Vocabularies from South America",
+ "contributor": "JSTOR",
+ "rights": null,
+ "pages": [
+  {
+   "leaf": 1,
+   "w": 1547,
+   "h": 2447,
+   "img": {
+    "900": "/scans/brinton1898/0001-900.webp",
+    "1800": "/scans/brinton1898/0001-1800.webp"
+   },
+   "score": 0
+  }
+ ],
+ "boxes": {
+  "5": {
+   "page": 0,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.4048,
+    0.7146,
+    0.1838,
+    0.0159
+   ]
+  },
+  "4": {
+   "page": 0,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.4048,
+    0.6958,
+    0.1651,
+    0.0159
+   ]
+  },
+  "3": {
+   "page": 0,
+   "score": 83,
+   "form_score": 67,
+   "box": [
+    0.4055,
+    0.6786,
+    0.125,
+    0.0159
+   ]
+  },
+  "2": {
+   "page": 0,
+   "score": 86,
+   "form_score": 71,
+   "box": [
+    0.4068,
+    0.6631,
+    0.1748,
+    0.0159
+   ]
+  },
+  "1": {
+   "page": 0,
+   "score": 92,
+   "form_score": 83,
+   "box": [
+    0.4055,
+    0.6459,
+    0.1754,
+    0.0159
+   ]
+  }
+ },
+ "n_entries": 5,
+ "n_aligned": 5
+}

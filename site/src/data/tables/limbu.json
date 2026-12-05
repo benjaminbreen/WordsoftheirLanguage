@@ -5104,18 +5104,18 @@
   ],
   "support": [
    0.96,
-   0.69,
-   0.69,
-   0.69,
-   0.68,
-   0.47
+   0.67,
+   0.67,
+   0.67,
+   0.66,
+   0.44
   ],
   "concepts": 284,
   "excluded": [],
   "leading": {
    "name": "Kiranti_Limbu",
    "family": "Sino-Tibetan",
-   "z": 20.1
+   "z": 17.77
   },
   "candidates": [
    {
@@ -5128,8 +5128,8 @@
      "Mahakiranti",
      "Kiranti"
     ],
-    "z": 20.1,
-    "n": 116
+    "z": 17.77,
+    "n": 115
    },
    {
     "name": "LIMBU",
@@ -5167,7 +5167,7 @@
      "Mahakiranti",
      "Kiranti"
     ],
-    "z": 8.11,
+    "z": 8.06,
     "n": 31
    },
    {
@@ -5180,7 +5180,7 @@
      "Mahakiranti",
      "Kiranti"
     ],
-    "z": 7.35,
+    "z": 7.31,
     "n": 32
    },
    {
@@ -5193,7 +5193,7 @@
      "Mahakiranti",
      "Kiranti"
     ],
-    "z": 6.67,
+    "z": 6.73,
     "n": 33
    },
    {
@@ -5206,7 +5206,7 @@
      "Tshanglic",
      "Tshangla"
     ],
-    "z": 6.6,
+    "z": 6.65,
     "n": 31
    },
    {
@@ -5218,7 +5218,7 @@
      "Nungish",
      "Rawang"
     ],
-    "z": 6.41,
+    "z": 6.44,
     "n": 33
    }
   ],
@@ -5284,15 +5284,15 @@
     "d": 0.0
    },
    {
-    "concept": "needle (for sewing)",
-    "form": "sumett",
-    "ref": "s.ɔ.m.m.e.t",
-    "d": 0.0
-   },
-   {
     "concept": "nose",
     "form": "nebáú",
     "ref": "n.ɛ.b.o",
+    "d": 0.0
+   },
+   {
+    "concept": "one",
+    "form": "teek",
+    "ref": "tʰ.i.k",
     "d": 0.0
    }
   ]

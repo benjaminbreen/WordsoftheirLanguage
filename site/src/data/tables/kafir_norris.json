@@ -1,0 +1,1718 @@
+{
+ "schema": 1,
+ "id": "kafir_norris",
+ "wtl": "WTL-0045",
+ "heading": "APPENDIX III. Some additional words, communicated by E. Norris, Esq.",
+ "headings": [
+  "Some additional words, communicated by E. Norris, Esq."
+ ],
+ "language": {
+  "name": "Kafir (Nuristani)",
+  "glottocode": "nuri1243",
+  "family": "Indo-European",
+  "path": [
+   "Indo-European",
+   "Classical Indo-European",
+   "Indo-Iranian",
+   "Iranian-Nuristani"
+  ],
+  "labels": [
+   "Kāfir"
+  ]
+ },
+ "region": "Asia",
+ "book": {
+  "short": "Some additional words, communicated by E. Norris",
+  "title": "On the Language of the so-called Kafirs of the Indian Caucasus",
+  "author": "Ernest Trumpp (Appendix III by E. Norris)",
+  "printed": 1862,
+  "imprint": "Journal of the Royal Asiatic Society of Great Britain and Ireland, 19, 1862, pp. 1-29 (Appendix III, pp. 27-29)",
+  "tcp": "",
+  "cover": "kafir_norris"
+ },
+ "provenance": {
+  "collector": "not named; forwarded through T. Villiers Lister of the Foreign Office",
+  "place": "Teheran",
+  "heard": "before 1862"
+ },
+ "scan": {
+  "ia": "jstor-25228711",
+  "url": "https://archive.org/details/jstor-25228711",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "E. Norris printed a list of barely a hundred Kāfir words procured at Teheran from a woman of the tribe residing in that city, sent to him by T. Villiers Lister of the Foreign Office and given as written by the unnamed gentleman who took it down, in ordinary English spelling.",
+ "pages": [
+  {
+   "leaf": 27,
+   "w": 1525,
+   "h": 2425,
+   "sm": "/scans/kafir_norris/0027-900.webp",
+   "lg": "/scans/kafir_norris/0027-1800.webp"
+  },
+  {
+   "leaf": 28,
+   "w": 1525,
+   "h": 2425,
+   "sm": "/scans/kafir_norris/0028-900.webp",
+   "lg": "/scans/kafir_norris/0028-1800.webp"
+  },
+  {
+   "leaf": 29,
+   "w": 1525,
+   "h": 2425,
+   "sm": "/scans/kafir_norris/0029-900.webp",
+   "lg": "/scans/kafir_norris/0029-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "kantaur",
+   "gloss": "God",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "GOD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1257,
+    "y": 0.7081,
+    "w": 0.3304,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 2,
+   "form": "goorata",
+   "gloss": "Man",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.127,
+    "y": 0.7347,
+    "w": 0.1788,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 3,
+   "form": "meeshee",
+   "gloss": "Woman",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1283,
+    "y": 0.7551,
+    "w": 0.3278,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 4,
+   "form": "taula",
+   "gloss": "Father",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1283,
+    "y": 0.7778,
+    "w": 0.3278,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 5,
+   "form": "mor",
+   "gloss": "Mother",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1264,
+    "y": 0.8023,
+    "w": 0.3297,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 6,
+   "form": "berār",
+   "gloss": "Brother",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "BROTHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1277,
+    "y": 0.8238,
+    "w": 0.3284,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 7,
+   "form": "sous",
+   "gloss": "Sister",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SISTER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.127,
+    "y": 0.8487,
+    "w": 0.3291,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 8,
+   "form": "dāvala",
+   "gloss": "Son",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SON"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.127,
+    "y": 0.8706,
+    "w": 0.3291,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 9,
+   "form": "davalēē",
+   "gloss": "Daughter",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "DAUGHTER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.141,
+    "y": 0.1232,
+    "w": 0.2366,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 10,
+   "form": "dosht",
+   "gloss": "Hand",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.141,
+    "y": 0.1486,
+    "w": 0.3154,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 11,
+   "form": "pay",
+   "gloss": "Foot",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.141,
+    "y": 0.1739,
+    "w": 0.3154,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 12,
+   "form": "shay",
+   "gloss": "Head",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1397,
+    "y": 0.1954,
+    "w": 0.3168,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 13,
+   "form": "aush",
+   "gloss": "Mouth",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1404,
+    "y": 0.217,
+    "w": 0.3161,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 14,
+   "form": "nāsoo",
+   "gloss": "Nose",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1391,
+    "y": 0.2426,
+    "w": 0.3174,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 15,
+   "form": "ajeen",
+   "gloss": "Eye",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1397,
+    "y": 0.2657,
+    "w": 0.3168,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 16,
+   "form": "au",
+   "gloss": "Bread",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "BREAD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1391,
+    "y": 0.2898,
+    "w": 0.3174,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 17,
+   "form": "ou",
+   "gloss": "Milk",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "MILK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1384,
+    "y": 0.3135,
+    "w": 0.3181,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 18,
+   "form": "chookara",
+   "gloss": "Wine",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "WINE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1365,
+    "y": 0.3349,
+    "w": 0.32,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 19,
+   "form": "drauss",
+   "gloss": "Fruit",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "FRUIT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1371,
+    "y": 0.3578,
+    "w": 0.3194,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 20,
+   "form": "veeza",
+   "gloss": "Nut",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "NUT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1365,
+    "y": 0.3832,
+    "w": 0.32,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 21,
+   "form": "ee",
+   "gloss": "Fire",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1358,
+    "y": 0.4065,
+    "w": 0.3207,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 22,
+   "form": "yoor",
+   "gloss": "Water",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1351,
+    "y": 0.4329,
+    "w": 0.3213,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 23,
+   "form": "zem",
+   "gloss": "Snow",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SNOW"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1332,
+    "y": 0.4535,
+    "w": 0.3233,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 24,
+   "form": "ko",
+   "gloss": "Cow",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "COW"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1325,
+    "y": 0.4747,
+    "w": 0.1127,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 25,
+   "form": "soon",
+   "gloss": "Dog",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "DOG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1345,
+    "y": 0.5007,
+    "w": 0.322,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 26,
+   "form": "gooah",
+   "gloss": "Horse",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "HORSE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1351,
+    "y": 0.5248,
+    "w": 0.3213,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 27,
+   "form": "taula",
+   "gloss": "Uncle",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "UNCLE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1358,
+    "y": 0.5465,
+    "w": 0.1625,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 28,
+   "form": "dilo",
+   "gloss": "Sky",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SKY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1351,
+    "y": 0.5708,
+    "w": 0.1264,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 29,
+   "form": "waush",
+   "gloss": "Rain",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1351,
+    "y": 0.5939,
+    "w": 0.1586,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 30,
+   "form": "ooshtou",
+   "gloss": "Tree",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1345,
+    "y": 0.6174,
+    "w": 0.1756,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 31,
+   "form": "goon",
+   "gloss": "Wheat",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "MAIZE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1358,
+    "y": 0.6455,
+    "w": 0.1684,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 32,
+   "form": "kela",
+   "gloss": "Cheese",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "CHEESE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1358,
+    "y": 0.6682,
+    "w": 0.194,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 33,
+   "form": "waumee",
+   "gloss": "Sheep",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SHEEP"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1338,
+    "y": 0.6908,
+    "w": 0.194,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 34,
+   "form": "wausay",
+   "gloss": "Goat",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "GOAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1332,
+    "y": 0.7152,
+    "w": 0.1769,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 35,
+   "form": "neear",
+   "gloss": "Ass",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 1,
+    "x": 0.1325,
+    "y": 0.7356,
+    "w": 0.1422,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 36,
+   "form": "toon",
+   "gloss": "Gold",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "GOLD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1312,
+    "y": 0.758,
+    "w": 0.1435,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 37,
+   "form": "nokrah",
+   "gloss": "Silver",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SILVER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1299,
+    "y": 0.7799,
+    "w": 0.1907,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 38,
+   "form": "cheemah",
+   "gloss": "Iron",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "IRON"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1306,
+    "y": 0.803,
+    "w": 0.1835,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 39,
+   "form": "dou",
+   "gloss": "Door",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "DOOR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1299,
+    "y": 0.8263,
+    "w": 0.1389,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 40,
+   "form": "hanūm",
+   "gloss": "Room",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "ROOM"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1306,
+    "y": 0.8799,
+    "w": 0.1822,
+    "h": 0.0182
+   }
+  },
+  {
+   "n": 41,
+   "form": "deren",
+   "gloss": "Stone",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1299,
+    "y": 0.9038,
+    "w": 0.1631,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 42,
+   "form": "dev",
+   "gloss": "Wood",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "WOOD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1306,
+    "y": 0.9275,
+    "w": 0.1389,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 43,
+   "form": "anmaree",
+   "gloss": "Charcoal",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "CHARCOAL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5142,
+    "y": 0.8836,
+    "w": 0.2477,
+    "h": 0.0182
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "The third and fourth letters are a run of minims; anmaree or ammaree.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 44,
+   "form": "ganloo",
+   "gloss": "Basin",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 1,
+    "x": 0.5161,
+    "y": 0.9077,
+    "w": 0.1776,
+    "h": 0.0182
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "First letter is g or y in the italic type; ganloo or yanloo.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 45,
+   "form": "shaw",
+   "gloss": "Pitcher",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 1,
+    "x": 0.5142,
+    "y": 0.9292,
+    "w": 0.1795,
+    "h": 0.0182,
+    "approx": true
+   }
+  },
+  {
+   "n": 46,
+   "form": "shooneshay",
+   "gloss": "Chair",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "CHAIR"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1098,
+    "y": 0.1,
+    "w": 0.2264,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 47,
+   "form": "eesha",
+   "gloss": "Bedclothes",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.1104,
+    "y": 0.1227,
+    "w": 0.2231,
+    "h": 0.0177,
+    "approx": true
+   }
+  },
+  {
+   "n": 48,
+   "form": "satrunjee",
+   "gloss": "Carpet",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.1111,
+    "y": 0.1486,
+    "w": 0.2191,
+    "h": 0.0177,
+    "approx": true
+   }
+  },
+  {
+   "n": 49,
+   "form": "boghāseh",
+   "gloss": "Bottle",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "BOTTLE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1117,
+    "y": 0.1717,
+    "w": 0.206,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 50,
+   "form": "kaurd",
+   "gloss": "Knife",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1124,
+    "y": 0.1942,
+    "w": 0.1673,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 51,
+   "form": "terjeh",
+   "gloss": "Sack",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SACK"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1111,
+    "y": 0.2196,
+    "w": 0.1529,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 52,
+   "form": "keshau",
+   "gloss": "Spade",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SPADE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1111,
+    "y": 0.2434,
+    "w": 0.1929,
+    "h": 0.0177,
+    "approx": true
+   }
+  },
+  {
+   "n": 53,
+   "form": "kolbah",
+   "gloss": "Plough",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "PLOUGH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.113,
+    "y": 0.2672,
+    "w": 0.1929,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 54,
+   "form": "dieu",
+   "gloss": "Light",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "LIGHT (COLOR)"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1117,
+    "y": 0.2905,
+    "w": 0.149,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 55,
+   "form": "jood",
+   "gloss": "Grandfather",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "GRANDFATHER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.113,
+    "y": 0.3138,
+    "w": 0.231,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 56,
+   "form": "joodeh",
+   "gloss": "Grandmother",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "GRANDMOTHER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.113,
+    "y": 0.3369,
+    "w": 0.2696,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 57,
+   "form": "meteh",
+   "gloss": "Aunt",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "AUNT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.115,
+    "y": 0.3592,
+    "w": 0.1569,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 58,
+   "form": "aubroo",
+   "gloss": "Eyebrow",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "EYEBROW"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1137,
+    "y": 0.3831,
+    "w": 0.2172,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 59,
+   "form": "poos",
+   "gloss": "Skin",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SKIN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1137,
+    "y": 0.4088,
+    "w": 0.1411,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 60,
+   "form": "kishmish",
+   "gloss": "Grapes",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.1137,
+    "y": 0.4274,
+    "w": 0.2178,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 61,
+   "form": "paula",
+   "gloss": "Apples",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.1163,
+    "y": 0.4534,
+    "w": 0.1785,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 62,
+   "form": "yoon",
+   "gloss": "Walnuts",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "WALNUT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1163,
+    "y": 0.4798,
+    "w": 0.1844,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 63,
+   "form": "roe",
+   "gloss": "Eggs",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "EGG"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.117,
+    "y": 0.5014,
+    "w": 0.1306,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 64,
+   "form": "toora",
+   "gloss": "Sour milk",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.117,
+    "y": 0.5231,
+    "w": 0.2152,
+    "h": 0.0177,
+    "approx": true
+   }
+  },
+  {
+   "n": 65,
+   "form": "broujah",
+   "gloss": "Rice",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "RICE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.117,
+    "y": 0.5484,
+    "w": 0.1778,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 66,
+   "form": "annau",
+   "gloss": "Ghee",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.1176,
+    "y": 0.5724,
+    "w": 0.1673,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 67,
+   "form": "ana",
+   "gloss": "Meat",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "MEAT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.117,
+    "y": 0.5959,
+    "w": 0.1398,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 68,
+   "form": "makon",
+   "gloss": "Fox",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "FOX"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4927,
+    "y": 0.0975,
+    "w": 0.1555,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 69,
+   "form": "choon",
+   "gloss": "Kid",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.4927,
+    "y": 0.1212,
+    "w": 0.1457,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 70,
+   "form": "peeshee",
+   "gloss": "Cat",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "CAT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4921,
+    "y": 0.1476,
+    "w": 0.1562,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 71,
+   "form": "lanysha",
+   "gloss": "Hare",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "HARE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.494,
+    "y": 0.1711,
+    "w": 0.1824,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 72,
+   "form": "vatsala",
+   "gloss": "Calf",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "CALF"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4921,
+    "y": 0.193,
+    "w": 0.166,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 73,
+   "form": "boom",
+   "gloss": "Earth",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "EARTH (SOIL)"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4947,
+    "y": 0.2167,
+    "w": 0.1667,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 74,
+   "form": "aushee",
+   "gloss": "Nail",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "NAIL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.494,
+    "y": 0.241,
+    "w": 0.1608,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 75,
+   "form": "sheeau",
+   "gloss": "Love",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "LOVE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4947,
+    "y": 0.2647,
+    "w": 0.1687,
+    "h": 0.0177,
+    "approx": true
+   }
+  },
+  {
+   "n": 76,
+   "form": "thíau",
+   "gloss": "Hatred",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.4953,
+    "y": 0.2886,
+    "w": 0.1778,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 77,
+   "form": "khoob",
+   "gloss": "Good",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4953,
+    "y": 0.3113,
+    "w": 0.1628,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 78,
+   "form": "abaree",
+   "gloss": "Bad",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "BAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4953,
+    "y": 0.3348,
+    "w": 0.1569,
+    "h": 0.0177,
+    "approx": true
+   }
+  },
+  {
+   "n": 79,
+   "form": "chokrapeeay",
+   "gloss": "Drunkenness",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.496,
+    "y": 0.3606,
+    "w": 0.3293,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 80,
+   "form": "námajeh",
+   "gloss": "Ill",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "box": {
+    "page": 2,
+    "x": 0.4967,
+    "y": 0.3837,
+    "w": 0.1575,
+    "h": 0.0177,
+    "approx": true
+   }
+  },
+  {
+   "n": 81,
+   "form": "kasheeree",
+   "gloss": "White",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4993,
+    "y": 0.4041,
+    "w": 0.2126,
+    "h": 0.0177,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "worn type; a second reading gives kusheeree",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 82,
+   "form": "kaujee",
+   "gloss": "Black",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.498,
+    "y": 0.4303,
+    "w": 0.1752,
+    "h": 0.0177,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Fourth letter is j or y; kaujee or kauyee.",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 83,
+   "form": "tilyanee",
+   "gloss": "Yellow",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "YELLOW"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4967,
+    "y": 0.4542,
+    "w": 0.2073,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 84,
+   "form": "sheen",
+   "gloss": "Blue",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "BLUE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4967,
+    "y": 0.475,
+    "w": 0.149,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 85,
+   "form": "jeeyaus",
+   "gloss": "To kill",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "KILL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.496,
+    "y": 0.4994,
+    "w": 0.1995,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 86,
+   "form": "veeyaus",
+   "gloss": "To beat",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "BEAT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4973,
+    "y": 0.5225,
+    "w": 0.2172,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 87,
+   "form": "koordan teeyaus",
+   "gloss": "To walk",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "WALK"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4973,
+    "y": 0.5466,
+    "w": 0.3234,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 88,
+   "form": "poorshah keeyaus",
+   "gloss": "To sleep",
+   "section": "Some additional words, communicated by E. Norris, Esq.",
+   "concepts": [
+    "SLEEP"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4986,
+    "y": 0.5719,
+    "w": 0.3359,
+    "h": 0.0177
+   }
+  },
+  {
+   "n": 89,
+   "form": "Taraskeen",
+   "gloss": "a silver idol in the form of a bird, which has a temple, and is worshipped once a year",
+   "section": "Some additional words, communicated by E. Norris, Esq."
+  },
+  {
+   "n": 90,
+   "form": "Mauday",
+   "gloss": "an idol of wood, formed like a woman",
+   "section": "Some additional words, communicated by E. Norris, Esq."
+  },
+  {
+   "n": 91,
+   "form": "Yamree",
+   "gloss": "an idol of wood, in the form of a man. (The Yamrai of Burnes.)",
+   "section": "Some additional words, communicated by E. Norris, Esq."
+  },
+  {
+   "n": 92,
+   "form": "Kashau",
+   "gloss": "a wooden idol, in the form of a man",
+   "section": "Some additional words, communicated by E. Norris, Esq."
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Indo-European",
+   "Classical Indo-European",
+   "Indo-Iranian",
+   "Iranian-Nuristani"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   1.0,
+   0.71
+  ],
+  "concepts": 75,
+  "excluded": [],
+  "leading": {
+   "name": "Kalaṣa-alâ: Nišeigrâm",
+   "family": "Indo-European",
+   "z": 8.34
+  },
+  "candidates": [
+   {
+    "name": "Kalaṣa-alâ: Nišeigrâm",
+    "db": "Lexibank",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Indo-Iranian",
+     "Iranian-Nuristani"
+    ],
+    "z": 8.34,
+    "n": 27
+   },
+   {
+    "name": "Gawarbati",
+    "db": "Lexibank",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Indo-Iranian",
+     "Indo-Aryan"
+    ],
+    "z": 5.92,
+    "n": 28
+   },
+   {
+    "name": "LURISTANI_RURAL",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Indo-Iranian",
+     "Iranian-Nuristani"
+    ],
+    "z": 4.2,
+    "n": 17
+   },
+   {
+    "name": "MANDARIN_2",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Sinitic",
+     "Classical-Middle-Modern Sinitic",
+     "Middle-Modern Sinitic"
+    ],
+    "z": 4.18,
+    "n": 8
+   },
+   {
+    "name": "S_LURI_KOHGILUYEH",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Indo-Iranian",
+     "Iranian-Nuristani"
+    ],
+    "z": 4.06,
+    "n": 12
+   },
+   {
+    "name": "UYUM_NAGAR_BURUSHASKI",
+    "db": "ASJP",
+    "family": "Burushaski",
+    "path": [
+     "Burushaski"
+    ],
+    "z": 3.65,
+    "n": 8
+   },
+   {
+    "name": "GANISH_HUNZA_BURUSHASKI",
+    "db": "ASJP",
+    "family": "Burushaski",
+    "path": [
+     "Burushaski"
+    ],
+    "z": 3.58,
+    "n": 8
+   },
+   {
+    "name": "MANDARIN_LIUZHOU_LIUJIANG",
+    "db": "ASJP",
+    "family": "Sino-Tibetan",
+    "path": [
+     "Sino-Tibetan",
+     "Sinitic",
+     "Classical-Middle-Modern Sinitic",
+     "Middle-Modern Sinitic"
+    ],
+    "z": 3.57,
+    "n": 9
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "bad",
+    "form": "abaree",
+    "ref": "apala",
+    "d": 0.0
+   },
+   {
+    "concept": "earth (soil)",
+    "form": "boom",
+    "ref": "büm",
+    "d": 0.0
+   },
+   {
+    "concept": "hand",
+    "form": "dosht",
+    "ref": "dost",
+    "d": 0.0
+   },
+   {
+    "concept": "mouth",
+    "form": "aush",
+    "ref": "âš",
+    "d": 0.0
+   },
+   {
+    "concept": "sky",
+    "form": "dilo",
+    "ref": "dilu",
+    "d": 0.0
+   },
+   {
+    "concept": "snow",
+    "form": "zem",
+    "ref": "zim",
+    "d": 0.0
+   },
+   {
+    "concept": "white",
+    "form": "kasheeree",
+    "ref": "kašira",
+    "d": 0.0
+   },
+   {
+    "concept": "woman",
+    "form": "meeshee",
+    "ref": "meši",
+    "d": 0.0
+   },
+   {
+    "concept": "black",
+    "form": "kaujee",
+    "ref": "kâča",
+    "d": 0.25
+   },
+   {
+    "concept": "meat",
+    "form": "ana",
+    "ref": "andâ",
+    "d": 0.25
+   },
+   {
+    "concept": "nose",
+    "form": "nāsoo",
+    "ref": "nâs",
+    "d": 0.25
+   },
+   {
+    "concept": "head",
+    "form": "shay",
+    "ref": "ṣai",
+    "d": 0.33
+   }
+  ]
+ },
+ "stats": {
+  "entries": 92,
+  "notes": 4,
+  "located": 88
+ },
+ "partial": null,
+ "relation": null
+}

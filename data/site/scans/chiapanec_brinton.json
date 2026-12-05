@@ -1,0 +1,353 @@
+{
+ "table": "chiapanec_brinton",
+ "ia": "jstor-983235",
+ "scan_note": "",
+ "ia_title": "Notes on the Mangue; An Extinct Dialect Formerly Spoken in Nicaragua",
+ "contributor": "JSTOR",
+ "rights": null,
+ "pages": [
+  {
+   "leaf": 8,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0008-900.webp",
+    "1800": "/scans/mangue_src/0008-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 9,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0009-900.webp",
+    "1800": "/scans/mangue_src/0009-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 10,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0010-900.webp",
+    "1800": "/scans/mangue_src/0010-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 11,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0011-900.webp",
+    "1800": "/scans/mangue_src/0011-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 12,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0012-900.webp",
+    "1800": "/scans/mangue_src/0012-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 13,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0013-900.webp",
+    "1800": "/scans/mangue_src/0013-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 14,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0014-900.webp",
+    "1800": "/scans/mangue_src/0014-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 15,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0015-900.webp",
+    "1800": "/scans/mangue_src/0015-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 16,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0016-900.webp",
+    "1800": "/scans/mangue_src/0016-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 17,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0017-900.webp",
+    "1800": "/scans/mangue_src/0017-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 18,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0018-900.webp",
+    "1800": "/scans/mangue_src/0018-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 19,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0019-900.webp",
+    "1800": "/scans/mangue_src/0019-1800.webp"
+   },
+   "score": 0
+  },
+  {
+   "leaf": 20,
+   "w": 1541,
+   "h": 2437,
+   "img": {
+    "900": "/scans/mangue_src/0020-900.webp",
+    "1800": "/scans/mangue_src/0020-1800.webp"
+   },
+   "score": 0
+  }
+ ],
+ "boxes": {
+  "19": {
+   "page": 12,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.6615,
+    0.2797,
+    0.1034,
+    0.0159
+   ]
+  },
+  "18": {
+   "page": 12,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1735,
+    0.2522,
+    0.6012,
+    0.0159
+   ]
+  },
+  "17": {
+   "page": 12,
+   "score": 94,
+   "form_score": 78,
+   "box": [
+    0.1728,
+    0.2233,
+    0.3714,
+    0.0159
+   ]
+  },
+  "16": {
+   "page": 12,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.6589,
+    0.2017,
+    0.0898,
+    0.0159
+   ]
+  },
+  "15": {
+   "page": 12,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.6589,
+    0.1835,
+    0.1008,
+    0.0159
+   ]
+  },
+  "14": {
+   "page": 8,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1457,
+    0.7182,
+    0.6723,
+    0.0192
+   ]
+  },
+  "13": {
+   "page": 7,
+   "score": 92,
+   "form_score": 83,
+   "box": [
+    0.1468,
+    0.608,
+    0.7259,
+    0.0198
+   ]
+  },
+  "12": {
+   "page": 7,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1442,
+    0.5271,
+    0.5637,
+    0.0198
+   ]
+  },
+  "11": {
+   "page": 7,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1422,
+    0.3855,
+    0.6253,
+    0.0198
+   ]
+  },
+  "10": {
+   "page": 5,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1431,
+    0.5221,
+    0.294,
+    0.0192
+   ]
+  },
+  "9": {
+   "page": 5,
+   "score": 93,
+   "form_score": 86,
+   "box": [
+    0.1411,
+    0.2802,
+    0.6561,
+    0.0192
+   ]
+  },
+  "8": {
+   "page": 5,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1424,
+    0.2601,
+    0.4367,
+    0.0192
+   ]
+  },
+  "7": {
+   "page": 3,
+   "score": 94,
+   "form_score": 89,
+   "box": [
+    0.1487,
+    0.897,
+    0.6097,
+    0.0198
+   ]
+  },
+  "6": {
+   "page": 3,
+   "score": 80,
+   "form_score": 60,
+   "box": [
+    0.1487,
+    0.6937,
+    0.7324,
+    0.0198
+   ]
+  },
+  "5": {
+   "page": 3,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1448,
+    0.2245,
+    0.7097,
+    0.0198
+   ]
+  },
+  "4": {
+   "page": 1,
+   "score": 94,
+   "form_score": 88,
+   "box": [
+    0.1447,
+    0.7979,
+    0.7326,
+    0.0165
+   ]
+  },
+  "3": {
+   "page": 1,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1434,
+    0.2027,
+    0.7326,
+    0.0165
+   ]
+  },
+  "2": {
+   "page": 0,
+   "score": 82,
+   "form_score": 91,
+   "box": [
+    0.1235,
+    0.6613,
+    0.5084,
+    0.0159
+   ]
+  },
+  "1": {
+   "page": 0,
+   "score": 98,
+   "form_score": 100,
+   "box": [
+    0.1469,
+    0.6207,
+    0.7342,
+    0.0159
+   ]
+  }
+ },
+ "n_entries": 19,
+ "n_aligned": 19
+}

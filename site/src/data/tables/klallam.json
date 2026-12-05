@@ -1,0 +1,429 @@
+{
+ "schema": 1,
+ "id": "klallam",
+ "wtl": "WTL-0056b",
+ "heading": "A few of the numerals of the Macaws and Tsclallums are subjoined with a view of showing how totally distinct the languages are from each other.",
+ "headings": [],
+ "language": {
+  "name": "Klallam",
+  "glottocode": "clal1241",
+  "family": "Salishan",
+  "path": [
+   "Salishan",
+   "Coast Salish",
+   "Central Salish",
+   "Straits Salish"
+  ],
+  "labels": [
+   "Tsclallum"
+  ]
+ },
+ "region": "North America",
+ "book": {
+  "short": "Description of Vancouver Island",
+  "title": "Description of Vancouver Island.",
+  "author": "W. Colquhoun Grant",
+  "printed": 1857,
+  "imprint": "Journal of the Royal Geographical Society of London, 27, 1857, pp. 268-320",
+  "tcp": "",
+  "cover": "grant"
+ },
+ "provenance": {
+  "collector": "W. Colquhoun Grant",
+  "place": "Vancouver Island",
+  "heard": "before 1857"
+ },
+ "scan": {
+  "ia": "jstor-1798380",
+  "url": "https://archive.org/details/jstor-1798380",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Grant printed the numerals in his account of the languages of Vancouver Island to show that the western (Macaw or Nitteenat) and southern (Tsclallum) languages are distinct.",
+ "pages": [
+  {
+   "leaf": 30,
+   "w": 3249,
+   "h": 5033,
+   "sm": "/scans/grant/0030-900.webp",
+   "lg": "/scans/grant/0030-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "nitsa",
+   "gloss": "1.",
+   "section": "",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1459,
+    "y": 0.7881,
+    "w": 0.4849,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 2,
+   "form": "chissa",
+   "gloss": "2.",
+   "section": "",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3681,
+    "y": 0.7883,
+    "w": 0.2627,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 3,
+   "form": "chleuch",
+   "gloss": "3.",
+   "section": "",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3681,
+    "y": 0.7883,
+    "w": 0.2627,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 4,
+   "form": "enoss",
+   "gloss": "4.",
+   "section": "",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3681,
+    "y": 0.7883,
+    "w": 0.2627,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 5,
+   "form": "tlkatchis",
+   "gloss": "5.",
+   "section": "",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3681,
+    "y": 0.7883,
+    "w": 0.2627,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 6,
+   "form": "tchun",
+   "gloss": "6.",
+   "section": "",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3681,
+    "y": 0.7883,
+    "w": 0.2627,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 7,
+   "form": "tsokwas",
+   "gloss": "7.",
+   "section": "",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1462,
+    "y": 0.8384,
+    "w": 0.4108,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 8,
+   "form": "tats",
+   "gloss": "8.",
+   "section": "",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1462,
+    "y": 0.8384,
+    "w": 0.4108,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 9,
+   "form": "tukwh",
+   "gloss": "9.",
+   "section": "",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.4879,
+    "y": 0.8383,
+    "w": 0.1429,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 10,
+   "form": "oppen",
+   "gloss": "10.",
+   "section": "",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6162,
+    "y": 0.8419,
+    "w": 0.0146,
+    "h": 0.0168
+   }
+  },
+  {
+   "n": 11,
+   "form": "nazowitch",
+   "gloss": "100.",
+   "section": "",
+   "concepts": [
+    "HUNDRED"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.7163,
+    "y": 0.8389,
+    "w": 0.1,
+    "h": 0.0168
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Salishan"
+  ],
+  "support": [
+   1.0
+  ],
+  "concepts": 11,
+  "excluded": [],
+  "leading": {
+   "name": "Kawitshin",
+   "family": "Salishan",
+   "z": 5.88
+  },
+  "candidates": [
+   {
+    "name": "Kawitshin",
+    "db": "Lexibank",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "South Georgia Central Salish"
+    ],
+    "z": 5.88,
+    "n": 11
+   },
+   {
+    "name": "Kawitshin",
+    "db": "Lexibank",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "South Georgia Central Salish"
+    ],
+    "z": 4.72,
+    "n": 11
+   },
+   {
+    "name": "Kawitshin",
+    "db": "Lexibank",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "South Georgia Central Salish"
+    ],
+    "z": 4.64,
+    "n": 11
+   },
+   {
+    "name": "Halkomelem",
+    "db": "Lexibank",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "South Georgia Central Salish"
+    ],
+    "z": 4.05,
+    "n": 10
+   },
+   {
+    "name": "Kawitshin",
+    "db": "Lexibank",
+    "family": "Salishan",
+    "path": [
+     "Salishan",
+     "Coast Salish",
+     "Central Salish",
+     "South Georgia Central Salish"
+    ],
+    "z": 3.78,
+    "n": 11
+   },
+   {
+    "name": "Érēgba",
+    "db": "Lexibank",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Jukunoid"
+    ],
+    "z": 3.77,
+    "n": 10
+   },
+   {
+    "name": "Letemboi: Nevatanyene",
+    "db": "Lexibank",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Eastern Malayo-Polynesian",
+     "Oceanic"
+    ],
+    "z": 3.67,
+    "n": 11
+   },
+   {
+    "name": "Tsez",
+    "db": "Lexibank",
+    "family": "Nakh-Daghestanian",
+    "path": [
+     "Nakh-Daghestanian",
+     "Daghestanian",
+     "Avar-Andic-Tsezic",
+     "Tsezic"
+    ],
+    "z": 3.63,
+    "n": 11
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "one",
+    "form": "nitsa",
+    "ref": "nit-so",
+    "d": 0.0
+   },
+   {
+    "concept": "ten",
+    "form": "oppen",
+    "ref": "ā-pun",
+    "d": 0.0
+   },
+   {
+    "concept": "five",
+    "form": "tlkatchis",
+    "ref": "tl-kat-his",
+    "d": 0.14
+   },
+   {
+    "concept": "nine",
+    "form": "tukwh",
+    "ref": "tuk-oh",
+    "d": 0.25
+   },
+   {
+    "concept": "two",
+    "form": "chissa",
+    "ref": "jes-so",
+    "d": 0.25
+   },
+   {
+    "concept": "hundred",
+    "form": "nazowitch",
+    "ref": "natsh-o-with",
+    "d": 0.29
+   },
+   {
+    "concept": "six",
+    "form": "tchun",
+    "ref": "tuh-ung",
+    "d": 0.33
+   },
+   {
+    "concept": "eight",
+    "form": "tats",
+    "ref": "ta-a-sis",
+    "d": 0.4
+   },
+   {
+    "concept": "seven",
+    "form": "tsokwas",
+    "ref": "tsa-kwus",
+    "d": 0.43
+   },
+   {
+    "concept": "four",
+    "form": "enoss",
+    "ref": "n-gas",
+    "d": 0.5
+   },
+   {
+    "concept": "three",
+    "form": "chleuch",
+    "ref": "thliwh",
+    "d": 0.5
+   }
+  ]
+ },
+ "stats": {
+  "entries": 11,
+  "notes": 0,
+  "located": 11
+ },
+ "partial": null,
+ "relation": null
+}

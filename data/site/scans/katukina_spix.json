@@ -1,0 +1,145 @@
+{
+ "table": "katukina_spix",
+ "ia": "jstor-983856",
+ "scan_note": "",
+ "ia_title": "On Two Unclassified Recent Vocabularies from South America",
+ "contributor": "JSTOR",
+ "rights": null,
+ "pages": [
+  {
+   "leaf": 3,
+   "w": 1547,
+   "h": 2447,
+   "img": {
+    "900": "/scans/brinton1898/0003-900.webp",
+    "1800": "/scans/brinton1898/0003-1800.webp"
+   },
+   "score": 0
+  }
+ ],
+ "boxes": {
+  "13": {
+   "page": 0,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.4902,
+    0.6897,
+    0.2549,
+    0.0159
+   ]
+  },
+  "11": {
+   "page": 0,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.4915,
+    0.6553,
+    0.2304,
+    0.0159
+   ]
+  },
+  "10": {
+   "page": 0,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.4876,
+    0.638,
+    0.0882,
+    0.0159
+   ]
+  },
+  "9": {
+   "page": 0,
+   "score": 83,
+   "form_score": 92,
+   "box": [
+    0.4921,
+    0.6212,
+    0.2543,
+    0.0159
+   ]
+  },
+  "8": {
+   "page": 0,
+   "score": 75,
+   "form_score": 50,
+   "box": [
+    0.1308,
+    0.5687,
+    0.2472,
+    0.0159
+   ]
+  },
+  "7": {
+   "page": 0,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.4876,
+    0.5522,
+    0.3067,
+    0.0159
+   ]
+  },
+  "6": {
+   "page": 0,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.4869,
+    0.5178,
+    0.3008,
+    0.0159
+   ]
+  },
+  "5": {
+   "page": 0,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.4908,
+    0.4992,
+    0.0869,
+    0.0159
+   ]
+  },
+  "4": {
+   "page": 0,
+   "score": 82,
+   "form_score": 91,
+   "box": [
+    0.4863,
+    0.4839,
+    0.2834,
+    0.0159
+   ]
+  },
+  "3": {
+   "page": 0,
+   "score": 71,
+   "form_score": 86,
+   "box": [
+    0.3053,
+    0.4663,
+    0.2414,
+    0.0159
+   ]
+  },
+  "1": {
+   "page": 0,
+   "score": 90,
+   "form_score": 100,
+   "box": [
+    0.4831,
+    0.3989,
+    0.273,
+    0.0159
+   ]
+  }
+ },
+ "n_entries": 13,
+ "n_aligned": 11
+}

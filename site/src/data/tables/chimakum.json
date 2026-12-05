@@ -1,0 +1,4634 @@
+{
+ "schema": 1,
+ "id": "chimakum",
+ "wtl": "WTL-0055",
+ "heading": "Still, I was able to collect about 1,250 words, grammatical forms, and sentences, which were all corroborated by repeated questioning. From this material the following notes have been derived:",
+ "headings": [
+  "Phonetics.",
+  "The Article.",
+  "The plural article is the same for both genders:",
+  "In interrogative sentences other articles are used",
+  "The Noun.",
+  "A few nominal suffixes (nouns as used in compounds) form plurals:",
+  "Numerals. Counting.",
+  "Numerals. Persons.",
+  "Numerals. Canoes.",
+  "Numerals. Fathoms.",
+  "Numerals. Dogs or horses.",
+  "Numerals. Persons in canoe."
+ ],
+ "language": {
+  "name": "Chimakum",
+  "glottocode": "chim1310",
+  "family": "Chimakuan",
+  "path": [
+   "Chimakuan"
+  ],
+  "labels": []
+ },
+ "region": "North America",
+ "book": {
+  "short": "Notes on the Chemakum Language",
+  "title": "Notes on the Chemakum Language.",
+  "author": "Franz Boas",
+  "printed": 1892,
+  "imprint": "The American Anthropologist, 5, 1892, pp. 37-44",
+  "tcp": "",
+  "cover": "chimakum"
+ },
+ "provenance": {
+  "collector": "Franz Boas",
+  "place": "Port Gamble, Puget Sound, Washington",
+  "heard": "1890"
+ },
+ "scan": {
+  "ia": "jstor-658768",
+  "url": "https://archive.org/details/jstor-658768",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Boas collected the words in the summer of 1890 from \"Louise\", a washerwoman at Port Gamble, one of only three people he learned of who still spoke Chemakum.",
+ "pages": [
+  {
+   "leaf": 1,
+   "w": 1530,
+   "h": 2430,
+   "sm": "/scans/chimakum/0001-900.webp",
+   "lg": "/scans/chimakum/0001-1800.webp"
+  },
+  {
+   "leaf": 2,
+   "w": 1530,
+   "h": 2430,
+   "sm": "/scans/chimakum/0002-900.webp",
+   "lg": "/scans/chimakum/0002-1800.webp"
+  },
+  {
+   "leaf": 3,
+   "w": 1530,
+   "h": 2430,
+   "sm": "/scans/chimakum/0003-900.webp",
+   "lg": "/scans/chimakum/0003-1800.webp"
+  },
+  {
+   "leaf": 4,
+   "w": 1530,
+   "h": 2430,
+   "sm": "/scans/chimakum/0004-900.webp",
+   "lg": "/scans/chimakum/0004-1800.webp"
+  },
+  {
+   "leaf": 5,
+   "w": 1530,
+   "h": 2430,
+   "sm": "/scans/chimakum/0005-900.webp",
+   "lg": "/scans/chimakum/0005-1800.webp"
+  },
+  {
+   "leaf": 6,
+   "w": 1530,
+   "h": 2430,
+   "sm": "/scans/chimakum/0006-900.webp",
+   "lg": "/scans/chimakum/0006-1800.webp"
+  },
+  {
+   "leaf": 7,
+   "w": 1530,
+   "h": 2430,
+   "sm": "/scans/chimakum/0007-900.webp",
+   "lg": "/scans/chimakum/0007-1800.webp"
+  },
+  {
+   "leaf": 8,
+   "w": 1530,
+   "h": 2430,
+   "sm": "/scans/chimakum/0008-900.webp",
+   "lg": "/scans/chimakum/0008-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "Aqoʞúlo",
+   "gloss": "the Chemakum, who call themselves",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1222,
+    "y": 0.7203,
+    "w": 0.7614,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "name in running text, p. 37",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 2,
+   "form": "tsʞ-",
+   "gloss": "striking",
+   "section": "Phonetics.",
+   "box": {
+    "page": 1,
+    "x": 0.1196,
+    "y": 0.3,
+    "w": 0.7595,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 3,
+   "form": "sptcō′o",
+   "gloss": "berry basket",
+   "section": "Phonetics.",
+   "box": {
+    "page": 1,
+    "x": 0.1196,
+    "y": 0.3203,
+    "w": 0.2484,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 4,
+   "form": "qō hē′na",
+   "gloss": "my father",
+   "section": "The Article.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1993,
+    "y": 0.5753,
+    "w": 0.5771,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 5,
+   "form": "kō hē′na",
+   "gloss": "my mother",
+   "section": "The Article.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1993,
+    "y": 0.5753,
+    "w": 0.5771,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 6,
+   "form": "qō ō′t!tēts",
+   "gloss": "thy house",
+   "section": "The Article.",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1987,
+    "y": 0.5942,
+    "w": 0.619,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 7,
+   "form": "kō hē′elōtsēts",
+   "gloss": "thy canoe",
+   "section": "The Article.",
+   "concepts": [
+    "CANOE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1987,
+    "y": 0.5942,
+    "w": 0.619,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 8,
+   "form": "qō hā′maa",
+   "gloss": "the tree",
+   "section": "The Article.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1993,
+    "y": 0.6135,
+    "w": 0.2307,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 9,
+   "form": "hō tsitsqa′llʻē",
+   "gloss": "my cousins",
+   "section": "The plural article is the same for both genders:",
+   "concepts": [
+    "COUSIN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.3307,
+    "y": 0.6685,
+    "w": 0.3046,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 10,
+   "form": "qa",
+   "gloss": "for masculine",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.1471,
+    "y": 0.695,
+    "w": 0.7353,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 11,
+   "form": "tca",
+   "gloss": "for feminine",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.7156,
+    "w": 0.4072,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 12,
+   "form": "qā",
+   "gloss": "for plural",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.7156,
+    "w": 0.4072,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 13,
+   "form": "ʞō′oʞ qa hē′nēets ?",
+   "gloss": "Where is thy father ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.2523,
+    "y": 0.7415,
+    "w": 0.4732,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 14,
+   "form": "ʞō′oʞ tca hē′nēets ?",
+   "gloss": "Where is thy mother ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.2523,
+    "y": 0.7621,
+    "w": 0.4935,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 15,
+   "form": "ʞō′oʞ qa tĕtc’uklʻas ?",
+   "gloss": "Where is my arrow ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.2523,
+    "y": 0.7819,
+    "w": 0.4974,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 16,
+   "form": "ʞō′oʞ tca hē′elōʞulʻĕs ?",
+   "gloss": "Where is my canoe ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.2503,
+    "y": 0.8016,
+    "w": 0.5183,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 17,
+   "form": "ʞō′oʞ qa taʞō′lʞulĕs ?",
+   "gloss": "Where is my axe ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.251,
+    "y": 0.822,
+    "w": 0.4784,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 18,
+   "form": "ʞō′oʞ tca ʞuē′lĕs’ĕts ?",
+   "gloss": "Where is thy knife ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.2516,
+    "y": 0.8403,
+    "w": 0.4941,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 19,
+   "form": "ātc’ĕs qa hā′acēttēts ?",
+   "gloss": "What have you bought ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.251,
+    "y": 0.8598,
+    "w": 0.5405,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 20,
+   "form": "ʞō′oʞ qā ō′t!lʻē ?",
+   "gloss": "Where are my houses ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.2516,
+    "y": 0.8812,
+    "w": 0.4745,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 21,
+   "form": "ʞō′oʞ qā tsilō′leʞlʻĕs ?",
+   "gloss": "Where are my canoes ?",
+   "section": "In interrogative sentences other articles are used",
+   "box": {
+    "page": 1,
+    "x": 0.251,
+    "y": 0.901,
+    "w": 0.5314,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 22,
+   "form": "ē′sa-i (1) tc’ā′lʻai (2) tca′qulʻ (3)",
+   "gloss": "many (1) stones are (2) on the beach (3).",
+   "section": "The Noun.",
+   "box": {
+    "page": 2,
+    "x": 0.1431,
+    "y": 0.3304,
+    "w": 0.7373,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 23,
+   "form": "lʻē′sai tc’ā′tc’alʻa",
+   "gloss": "a heap of stones.",
+   "section": "The Noun.",
+   "box": {
+    "page": 2,
+    "x": 0.1438,
+    "y": 0.3773,
+    "w": 0.4092,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 24,
+   "form": "ha′maa",
+   "gloss": "tree.",
+   "section": "",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.4919,
+    "w": 0.2588,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 25,
+   "form": "tsa′hamaa",
+   "gloss": "tree.",
+   "section": "",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.4919,
+    "w": 0.2588,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 26,
+   "form": "tsu′qot",
+   "gloss": "lake.",
+   "section": "",
+   "concepts": [
+    "LAKE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.514,
+    "w": 0.2595,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 27,
+   "form": "tsitsu′qot",
+   "gloss": "lake.",
+   "section": "",
+   "concepts": [
+    "LAKE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.514,
+    "w": 0.2595,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 28,
+   "form": "a′māas",
+   "gloss": "grandparent.",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.3784,
+    "y": 0.5323,
+    "w": 0.3497,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 29,
+   "form": "tsaa′māas",
+   "gloss": "grandparent.",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.3784,
+    "y": 0.5323,
+    "w": 0.3497,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 30,
+   "form": "hēlō′leʞlʻ",
+   "gloss": "canoe.",
+   "section": "",
+   "concepts": [
+    "CANOE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3784,
+    "y": 0.5545,
+    "w": 0.281,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 31,
+   "form": "tsilō′leʞlʻ",
+   "gloss": "canoe.",
+   "section": "",
+   "concepts": [
+    "CANOE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3784,
+    "y": 0.5545,
+    "w": 0.281,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 32,
+   "form": "hau′atska",
+   "gloss": "deer.",
+   "section": "",
+   "concepts": [
+    "DEER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3791,
+    "y": 0.6033,
+    "w": 0.2614,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 33,
+   "form": "hahaua′tska",
+   "gloss": "deer.",
+   "section": "",
+   "concepts": [
+    "DEER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3791,
+    "y": 0.6033,
+    "w": 0.2614,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 34,
+   "form": "quĕ′ltĕm",
+   "gloss": "European (borrowed from Clallam).",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.3784,
+    "y": 0.6255,
+    "w": 0.5,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 35,
+   "form": "qaquē′ltĕm",
+   "gloss": "European (borrowed from Clallam).",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.3784,
+    "y": 0.6255,
+    "w": 0.5,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 36,
+   "form": "ʞu′ēlĕs",
+   "gloss": "knife.",
+   "section": "",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3797,
+    "y": 0.6458,
+    "w": 0.2693,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 37,
+   "form": "ʞuʞuē′lĕs",
+   "gloss": "knife.",
+   "section": "",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3797,
+    "y": 0.6458,
+    "w": 0.2693,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 38,
+   "form": "tē′elʻlāas",
+   "gloss": "husband.",
+   "section": "",
+   "concepts": [
+    "HUSBAND"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.6642,
+    "w": 0.3065,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 39,
+   "form": "tētēelʻā′as",
+   "gloss": "husband.",
+   "section": "",
+   "concepts": [
+    "HUSBAND"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.6642,
+    "w": 0.3065,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 40,
+   "form": "tcā′atcis’is",
+   "gloss": "my mother’s sister.",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.3784,
+    "y": 0.7152,
+    "w": 0.4196,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 41,
+   "form": "tcāatcā′is’is",
+   "gloss": "my mother’s sister.",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.3784,
+    "y": 0.7152,
+    "w": 0.4196,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 42,
+   "form": "koō′tlis",
+   "gloss": "my wife.",
+   "section": "",
+   "concepts": [
+    "WIFE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.7882,
+    "w": 0.3007,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 43,
+   "form": "kutsi′tlʞaas",
+   "gloss": "my wife.",
+   "section": "",
+   "concepts": [
+    "WIFE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.7882,
+    "w": 0.3007,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 44,
+   "form": "qā′aqāas",
+   "gloss": "my sister’s husband.",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.1699,
+    "y": 0.8088,
+    "w": 0.3288,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "collective: ç is printed as a small subscript to t (Boas: \"dento-alveolar t\")",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 45,
+   "form": "qatçʻĕqāas",
+   "gloss": "my sister’s husband.",
+   "section": "",
+   "box": {
+    "page": 2,
+    "x": 0.3765,
+    "y": 0.8098,
+    "w": 0.432,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "collective: ç is printed as a small subscript to t (Boas: \"dento-alveolar t\")",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 46,
+   "form": "taʞō′olʞulʻ",
+   "gloss": "axe.",
+   "section": "",
+   "concepts": [
+    "AXE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3765,
+    "y": 0.8284,
+    "w": 0.2536,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 47,
+   "form": "tatsʞō′olʞulʻ",
+   "gloss": "axe.",
+   "section": "",
+   "concepts": [
+    "AXE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3765,
+    "y": 0.8284,
+    "w": 0.2536,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 48,
+   "form": "ĕtç ’ĕ′ʞaa",
+   "gloss": "house.",
+   "section": "",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3758,
+    "y": 0.8483,
+    "w": 0.2791,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "singular: ç is printed as a small subscript to t (Boas: \"dento-alveolar t\"); a space is printed after it",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 49,
+   "form": "ōot!ʻō′qʞaa",
+   "gloss": "house.",
+   "section": "",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3758,
+    "y": 0.8483,
+    "w": 0.2791,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "singular: ç is printed as a small subscript to t (Boas: \"dento-alveolar t\"); a space is printed after it",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 50,
+   "form": "ts’ĕ′ʞatcilʻ",
+   "gloss": "dead.",
+   "section": "",
+   "concepts": [
+    "DEAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3758,
+    "y": 0.8726,
+    "w": 0.2791,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 51,
+   "form": "kō′la",
+   "gloss": "dead.",
+   "section": "",
+   "concepts": [
+    "DEAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.3778,
+    "y": 0.8969,
+    "w": 0.2693,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 52,
+   "form": "-ātcĕt",
+   "gloss": "blanket",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "concepts": [
+    "BLANKET"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1235,
+    "y": 0.1598,
+    "w": 0.6523,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 53,
+   "form": "-ts’ā′it",
+   "gloss": "blanket, plural",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "box": {
+    "page": 3,
+    "x": 0.1235,
+    "y": 0.1598,
+    "w": 0.6523,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 54,
+   "form": "pĕcā′tcĕt",
+   "gloss": "white blanket",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "box": {
+    "page": 3,
+    "x": 0.1235,
+    "y": 0.1598,
+    "w": 0.6523,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 55,
+   "form": "tlakuatsʻā′it",
+   "gloss": "two blankets",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "box": {
+    "page": 3,
+    "x": 0.1725,
+    "y": 0.1794,
+    "w": 0.298,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 56,
+   "form": "-tē′ia",
+   "gloss": "day",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "concepts": [
+    "DAY"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1222,
+    "y": 0.2004,
+    "w": 0.7314,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 57,
+   "form": "-ta",
+   "gloss": "day, plural",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "box": {
+    "page": 3,
+    "x": 0.1222,
+    "y": 0.2004,
+    "w": 0.7314,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 58,
+   "form": "kuētē′ia",
+   "gloss": "one day",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "box": {
+    "page": 3,
+    "x": 0.1222,
+    "y": 0.2004,
+    "w": 0.7314,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 59,
+   "form": "mĕ′ēsta",
+   "gloss": "four days",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "box": {
+    "page": 3,
+    "x": 0.1222,
+    "y": 0.2004,
+    "w": 0.7314,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 60,
+   "form": "-ʞtsĕl",
+   "gloss": "person in canoe",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "box": {
+    "page": 3,
+    "x": 0.1229,
+    "y": 0.2205,
+    "w": 0.4379,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 61,
+   "form": "-aʞal",
+   "gloss": "person in canoe, plural",
+   "section": "A few nominal suffixes (nouns as used in compounds) form plurals:",
+   "box": {
+    "page": 3,
+    "x": 0.1229,
+    "y": 0.2205,
+    "w": 0.4379,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 62,
+   "form": "kuē′lʻ",
+   "gloss": "1",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1229,
+    "y": 0.2671,
+    "w": 0.7248,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 63,
+   "form": "lʻa′kua",
+   "gloss": "2",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1503,
+    "y": 0.3137,
+    "w": 0.7248,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 64,
+   "form": "ʞoā′lē",
+   "gloss": "3",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.151,
+    "y": 0.3358,
+    "w": 0.7314,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 65,
+   "form": "mĕ′ēs",
+   "gloss": "4",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1503,
+    "y": 0.3543,
+    "w": 0.7085,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 66,
+   "form": "tcā′aa",
+   "gloss": "5",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.3843,
+    "y": 0.3747,
+    "w": 0.3353,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 67,
+   "form": "tsĕ′lʻas",
+   "gloss": "6",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.6268,
+    "y": 0.3942,
+    "w": 0.1196,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 68,
+   "form": "ts!ʞō′olkoant",
+   "gloss": "7",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.151,
+    "y": 0.4183,
+    "w": 0.4131,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 69,
+   "form": "ʞ!’oa′yēkoant",
+   "gloss": "8",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1497,
+    "y": 0.437,
+    "w": 0.4216,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 70,
+   "form": "kuē′lʻtsqal",
+   "gloss": "9",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1497,
+    "y": 0.4592,
+    "w": 0.366,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 71,
+   "form": "tc!’ē′taa",
+   "gloss": "10",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1497,
+    "y": 0.4786,
+    "w": 0.366,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 72,
+   "form": "tc!’ē′taa qsī kuē′lʻ",
+   "gloss": "11",
+   "section": "Numerals. Counting.",
+   "box": {
+    "page": 3,
+    "x": 0.1497,
+    "y": 0.498,
+    "w": 0.366,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 73,
+   "form": "koā′lʻatstci",
+   "gloss": "20",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "TWENTY"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1379,
+    "y": 0.5174,
+    "w": 0.168,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 74,
+   "form": "ʞoalā′koanlo",
+   "gloss": "30",
+   "section": "Numerals. Counting.",
+   "box": {
+    "page": 3,
+    "x": 0.1379,
+    "y": 0.5377,
+    "w": 0.3366,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 75,
+   "form": "mĕ′ēskoanlō",
+   "gloss": "40",
+   "section": "Numerals. Counting.",
+   "box": {
+    "page": 3,
+    "x": 0.1359,
+    "y": 0.558,
+    "w": 0.3366,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "followed in print by \", (etc., up to)\"",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 76,
+   "form": "tc!’ē′tkoanlō",
+   "gloss": "100",
+   "section": "Numerals. Counting.",
+   "concepts": [
+    "HUNDRED"
+   ]
+  },
+  {
+   "n": 77,
+   "form": "koā′lʻ",
+   "gloss": "1",
+   "section": "Numerals. Persons.",
+   "concepts": [
+    "ONE"
+   ]
+  },
+  {
+   "n": 78,
+   "form": "lʻa′wuʞas",
+   "gloss": "2",
+   "section": "Numerals. Persons.",
+   "concepts": [
+    "TWO"
+   ]
+  },
+  {
+   "n": 79,
+   "form": "ʞoa′lʻtsō",
+   "gloss": "3",
+   "section": "Numerals. Persons.",
+   "concepts": [
+    "THREE"
+   ]
+  },
+  {
+   "n": 80,
+   "form": "mĕ′ēs",
+   "gloss": "4",
+   "section": "Numerals. Persons.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1359,
+    "y": 0.558,
+    "w": 0.3366,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 81,
+   "form": "tcā′aa",
+   "gloss": "5",
+   "section": "Numerals. Persons.",
+   "concepts": [
+    "FIVE"
+   ]
+  },
+  {
+   "n": 82,
+   "form": "tsĕ′lʻas",
+   "gloss": "6",
+   "section": "Numerals. Persons.",
+   "concepts": [
+    "SIX"
+   ]
+  },
+  {
+   "n": 83,
+   "form": "kuē′ĕkō",
+   "gloss": "1",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "ONE"
+   ]
+  },
+  {
+   "n": 84,
+   "form": "lʻa′kuakŭ",
+   "gloss": "2",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "TWO"
+   ]
+  },
+  {
+   "n": 85,
+   "form": "ʞoa′lakŭ",
+   "gloss": "3",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "THREE"
+   ]
+  },
+  {
+   "n": 86,
+   "form": "mĕ′ēskō",
+   "gloss": "4",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1359,
+    "y": 0.558,
+    "w": 0.3366,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 87,
+   "form": "tcā′aakŭ",
+   "gloss": "5",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "FIVE"
+   ]
+  },
+  {
+   "n": 88,
+   "form": "tsĕ′lʻaskŭ",
+   "gloss": "6",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "SIX"
+   ]
+  },
+  {
+   "n": 89,
+   "form": "ts!ʞō′olkoantkō",
+   "gloss": "7",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "SEVEN"
+   ]
+  },
+  {
+   "n": 90,
+   "form": "ʞ!’oa′yēkoantkō",
+   "gloss": "8",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "EIGHT"
+   ]
+  },
+  {
+   "n": 91,
+   "form": "kuē′tsqalkō",
+   "gloss": "9",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "NINE"
+   ]
+  },
+  {
+   "n": 92,
+   "form": "tc!’ētā′akŭ",
+   "gloss": "10",
+   "section": "Numerals. Canoes.",
+   "concepts": [
+    "TEN"
+   ]
+  },
+  {
+   "n": 93,
+   "form": "kē′lʻōlō",
+   "gloss": "1",
+   "section": "Numerals. Fathoms.",
+   "concepts": [
+    "ONE"
+   ]
+  },
+  {
+   "n": 94,
+   "form": "lʻa′kuēlō",
+   "gloss": "2",
+   "section": "Numerals. Fathoms.",
+   "concepts": [
+    "TWO"
+   ]
+  },
+  {
+   "n": 95,
+   "form": "ʞolē′lō",
+   "gloss": "3",
+   "section": "Numerals. Fathoms.",
+   "concepts": [
+    "THREE"
+   ]
+  },
+  {
+   "n": 96,
+   "form": "mĕ′ēsa′lō",
+   "gloss": "4",
+   "section": "Numerals. Fathoms.",
+   "concepts": [
+    "FOUR"
+   ]
+  },
+  {
+   "n": 97,
+   "form": "kuē′ĕns",
+   "gloss": "1",
+   "section": "Numerals. Dogs or horses.",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2536,
+    "y": 0.7265,
+    "w": 0.4856,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 98,
+   "form": "lʻa′kuāns",
+   "gloss": "2",
+   "section": "Numerals. Dogs or horses.",
+   "concepts": [
+    "TWO"
+   ]
+  },
+  {
+   "n": 99,
+   "form": "ʞoalā′ns",
+   "gloss": "3",
+   "section": "Numerals. Dogs or horses.",
+   "concepts": [
+    "THREE"
+   ]
+  },
+  {
+   "n": 100,
+   "form": "mĕ′ēsĕns",
+   "gloss": "4",
+   "section": "Numerals. Dogs or horses.",
+   "concepts": [
+    "FOUR"
+   ]
+  },
+  {
+   "n": 101,
+   "form": "tcā′aans",
+   "gloss": "5",
+   "section": "Numerals. Dogs or horses.",
+   "concepts": [
+    "FIVE"
+   ]
+  },
+  {
+   "n": 102,
+   "form": "tsĕ′lʻāsĕns",
+   "gloss": "6",
+   "section": "Numerals. Dogs or horses.",
+   "concepts": [
+    "SIX"
+   ]
+  },
+  {
+   "n": 103,
+   "form": "ts!ʞō′olʞoantĕns",
+   "gloss": "7",
+   "section": "Numerals. Dogs or horses.",
+   "concepts": [
+    "SEVEN"
+   ]
+  },
+  {
+   "n": 104,
+   "form": "kuē′ʞtsĕl",
+   "gloss": "1",
+   "section": "Numerals. Persons in canoe.",
+   "concepts": [
+    "ONE"
+   ]
+  },
+  {
+   "n": 105,
+   "form": "lʻa′waʞaʞal",
+   "gloss": "2",
+   "section": "Numerals. Persons in canoe.",
+   "concepts": [
+    "TWO"
+   ]
+  },
+  {
+   "n": 106,
+   "form": "ʞoā′lētsaʞal",
+   "gloss": "3",
+   "section": "Numerals. Persons in canoe.",
+   "concepts": [
+    "THREE"
+   ]
+  },
+  {
+   "n": 107,
+   "form": "mĕē′saʞal",
+   "gloss": "4",
+   "section": "Numerals. Persons in canoe.",
+   "concepts": [
+    "FOUR"
+   ]
+  },
+  {
+   "n": 108,
+   "form": "kuē′ēsĕlō",
+   "gloss": "once.",
+   "section": "Numerals.",
+   "concepts": [
+    "ONCE (IN THE PAST)"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2536,
+    "y": 0.7265,
+    "w": 0.4856,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 109,
+   "form": "lʻa′kuasĕlō",
+   "gloss": "twice.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWICE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2536,
+    "y": 0.7265,
+    "w": 0.4856,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 110,
+   "form": "lā′alʻ",
+   "gloss": "I.",
+   "section": "Personal Pronouns.",
+   "concepts": [
+    "I"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2549,
+    "y": 0.7751,
+    "w": 0.3046,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 111,
+   "form": "tsē′ia",
+   "gloss": "thou.",
+   "section": "Personal Pronouns.",
+   "concepts": [
+    "THOU"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2549,
+    "y": 0.7751,
+    "w": 0.3046,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 112,
+   "form": "ō′ĕtcō",
+   "gloss": "he.",
+   "section": "Personal Pronouns.",
+   "concepts": [
+    "HE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.6013,
+    "y": 0.7749,
+    "w": 0.1235,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 113,
+   "form": "mā′alʻ",
+   "gloss": "we.",
+   "section": "Personal Pronouns.",
+   "concepts": [
+    "WE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2556,
+    "y": 0.7958,
+    "w": 0.317,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 114,
+   "form": "tsē′ialʻ",
+   "gloss": "you.",
+   "section": "Personal Pronouns.",
+   "concepts": [
+    "YOU"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.4288,
+    "y": 0.7975,
+    "w": 0.2882,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 115,
+   "form": "tā′ĕlaai",
+   "gloss": "it is mine.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 3,
+    "x": 0.1229,
+    "y": 0.8438,
+    "w": 0.2261,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 116,
+   "form": "hēĕlē′ets’ē",
+   "gloss": "it is thine.",
+   "section": "Possessive Pronouns.",
+   "concepts": [
+    "THIN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1229,
+    "y": 0.8633,
+    "w": 0.6797,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 117,
+   "form": "hēĕlē′ets’ai ō′otcō",
+   "gloss": "that is his.",
+   "section": "Possessive Pronouns.",
+   "concepts": [
+    "THAT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1229,
+    "y": 0.8845,
+    "w": 0.3706,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 118,
+   "form": "hēĕlēets’ai ō′uksō",
+   "gloss": "that is hers.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 3,
+    "x": 0.1229,
+    "y": 0.8845,
+    "w": 0.3706,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 119,
+   "form": "mā′alʻōoi",
+   "gloss": "it is ours.",
+   "section": "Possessive Pronouns.",
+   "concepts": [
+    "OUR"
+   ]
+  },
+  {
+   "n": 120,
+   "form": "hēĕlēesti′tcē",
+   "gloss": "it is yours.",
+   "section": "Possessive Pronouns.",
+   "concepts": [
+    "YOUR (PLURAL)"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.5582,
+    "y": 0.8829,
+    "w": 0.2869,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 121,
+   "form": "hēĕlēetcā′as",
+   "gloss": "it is theirs.",
+   "section": "Possessive Pronouns.",
+   "concepts": [
+    "THEIR"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.5575,
+    "y": 0.9028,
+    "w": 0.2837,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 122,
+   "form": "-ĕs",
+   "gloss": "my.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 4,
+    "x": 0.2431,
+    "y": 0.1102,
+    "w": 0.4961,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 123,
+   "form": "-ĕts",
+   "gloss": "thy.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 4,
+    "x": 0.2431,
+    "y": 0.1102,
+    "w": 0.4961,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 124,
+   "form": "-qĕs",
+   "gloss": "his.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 4,
+    "x": 0.2431,
+    "y": 0.1102,
+    "w": 0.4961,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 125,
+   "form": "-tcuks",
+   "gloss": "her.",
+   "section": "Possessive Pronouns.",
+   "concepts": [
+    "HER (GENITIVE OF SHE)"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2431,
+    "y": 0.1102,
+    "w": 0.4961,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 126,
+   "form": "-tçuʞ",
+   "gloss": "our.",
+   "section": "Possessive Pronouns.",
+   "concepts": [
+    "OUR"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2451,
+    "y": 0.131,
+    "w": 0.4458,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "ç is printed as a small subscript to t (Boas: \"dento-alveolar t\")",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 127,
+   "form": "-stĕtc",
+   "gloss": "your.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 4,
+    "x": 0.2451,
+    "y": 0.131,
+    "w": 0.4458,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 128,
+   "form": "-tcāas",
+   "gloss": "their.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 4,
+    "x": 0.2451,
+    "y": 0.131,
+    "w": 0.4458,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 129,
+   "form": "taʞō′lʞulʻĕs",
+   "gloss": "my axe.",
+   "section": "Possessive Pronouns.",
+   "concepts": [
+    "AXE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1386,
+    "y": 0.158,
+    "w": 0.7359,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 130,
+   "form": "hē′nēĕtcuks",
+   "gloss": "her father.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 4,
+    "x": 0.1386,
+    "y": 0.158,
+    "w": 0.7359,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 131,
+   "form": "hē′nētçuʞ",
+   "gloss": "our father.",
+   "section": "Possessive Pronouns.",
+   "box": {
+    "page": 4,
+    "x": 0.3229,
+    "y": 0.1786,
+    "w": 0.2549,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "ç is printed as a small subscript to t (Boas: \"dento-alveolar t\")",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 132,
+   "form": "-la, -lē",
+   "gloss": "1st person,",
+   "section": "Intransitive Verb. Singular.",
+   "box": {
+    "page": 4,
+    "x": 0.2216,
+    "y": 0.2516,
+    "w": 0.3039,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 133,
+   "form": "-ĕts",
+   "gloss": "2d person,",
+   "section": "Intransitive Verb. Singular.",
+   "box": {
+    "page": 4,
+    "x": 0.2216,
+    "y": 0.2516,
+    "w": 0.3039,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 134,
+   "form": "-tĕq, -ē",
+   "gloss": "3d person, masc.,",
+   "section": "Intransitive Verb. Singular.",
+   "box": {
+    "page": 4,
+    "x": 0.3529,
+    "y": 0.2897,
+    "w": 0.1817,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 135,
+   "form": "-uks",
+   "gloss": "3d person, fem.,",
+   "section": "Intransitive Verb. Singular."
+  },
+  {
+   "n": 136,
+   "form": "-ma",
+   "gloss": "1st person,",
+   "section": "Intransitive Verb. Plural.",
+   "box": {
+    "page": 4,
+    "x": 0.3529,
+    "y": 0.2897,
+    "w": 0.1817,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 137,
+   "form": "-ĕtsālʻ",
+   "gloss": "2d person,",
+   "section": "Intransitive Verb. Plural."
+  },
+  {
+   "n": 138,
+   "form": "-aē",
+   "gloss": "3d person,",
+   "section": "Intransitive Verb. Plural.",
+   "box": {
+    "page": 4,
+    "x": 0.2196,
+    "y": 0.3602,
+    "w": 0.5935,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "bracketed in print against both 3d person rows",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 139,
+   "form": "kuētsā′at",
+   "gloss": "sick",
+   "section": "Intransitive Verb.",
+   "concepts": [
+    "SICK"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2196,
+    "y": 0.3602,
+    "w": 0.5935,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 140,
+   "form": "kuētsā′atĕla",
+   "gloss": "I am sick.",
+   "section": "Intransitive Verb.",
+   "box": {
+    "page": 4,
+    "x": 0.2196,
+    "y": 0.3602,
+    "w": 0.5935,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 141,
+   "form": "kuētsā′ataē",
+   "gloss": "they are sick.",
+   "section": "Intransitive Verb.",
+   "box": {
+    "page": 4,
+    "x": 0.2196,
+    "y": 0.3602,
+    "w": 0.5935,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 142,
+   "form": "-kuē",
+   "gloss": "future",
+   "section": "Intransitive Verb.",
+   "box": {
+    "page": 4,
+    "x": 0.1163,
+    "y": 0.4514,
+    "w": 0.7627,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 143,
+   "form": "-tsī",
+   "gloss": "perfect",
+   "section": "Intransitive Verb.",
+   "box": {
+    "page": 4,
+    "x": 0.1163,
+    "y": 0.4514,
+    "w": 0.7627,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 144,
+   "form": "-lĕm",
+   "gloss": "imperfect",
+   "section": "Intransitive Verb.",
+   "box": {
+    "page": 4,
+    "x": 0.1163,
+    "y": 0.4514,
+    "w": 0.7627,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 145,
+   "form": "ʞōtcilekuē′la",
+   "gloss": "I shall drink.",
+   "section": "Intransitive Verb.",
+   "box": {
+    "page": 4,
+    "x": 0.1425,
+    "y": 0.4979,
+    "w": 0.3229,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 146,
+   "form": "takuilʻtsē′la (1) kuē′tsaatāis (2)",
+   "gloss": "yesterday I have been (1) sick (2).",
+   "section": "Intransitive Verb.",
+   "box": {
+    "page": 4,
+    "x": 0.1431,
+    "y": 0.5179,
+    "w": 0.7346,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 147,
+   "form": "kuētsā′atalʻē",
+   "gloss": "am I sick ?",
+   "section": "Interrogative:",
+   "box": {
+    "page": 4,
+    "x": 0.1438,
+    "y": 0.5728,
+    "w": 0.2915,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 148,
+   "form": "kuētsā′atatts",
+   "gloss": "art thou sick ?",
+   "section": "Interrogative:",
+   "box": {
+    "page": 4,
+    "x": 0.1438,
+    "y": 0.5932,
+    "w": 0.7379,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 149,
+   "form": "kuētsā′at’ē",
+   "gloss": "is he sick ?",
+   "section": "Interrogative:",
+   "box": {
+    "page": 4,
+    "x": 0.1438,
+    "y": 0.5932,
+    "w": 0.7379,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 150,
+   "form": "kuētsā′atātĕtslʻ",
+   "gloss": "are you sick ?",
+   "section": "Interrogative:",
+   "box": {
+    "page": 4,
+    "x": 0.1438,
+    "y": 0.5932,
+    "w": 0.7379,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 151,
+   "form": "kuētsā′at’aē",
+   "gloss": "are they sick ?",
+   "section": "Interrogative:",
+   "box": {
+    "page": 4,
+    "x": 0.1431,
+    "y": 0.6135,
+    "w": 0.7105,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 152,
+   "form": "kuā′alqa kuētsā′alʻlʻē",
+   "gloss": "1st person,",
+   "section": "Negative: Singular.",
+   "box": {
+    "page": 4,
+    "x": 0.2399,
+    "y": 0.6819,
+    "w": 0.4503,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no gloss printed; negative of kuētsā′at, sick",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 153,
+   "form": "kuā′alqa kuētsā′alʻtēts!",
+   "gloss": "2d person,",
+   "section": "Negative: Singular.",
+   "box": {
+    "page": 4,
+    "x": 0.2399,
+    "y": 0.6819,
+    "w": 0.4503,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no gloss printed; negative of kuētsā′at, sick",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 154,
+   "form": "kuā′alqa kuētsā′alʻtētca′as",
+   "gloss": "3d person, masc.,",
+   "section": "Negative: Singular.",
+   "box": {
+    "page": 4,
+    "x": 0.2386,
+    "y": 0.7193,
+    "w": 0.5065,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no gloss printed; negative of kuētsā′at, sick",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 155,
+   "form": "kuā′alqa kuētsā′alʻtē′etcuks",
+   "gloss": "3d person, fem.,",
+   "section": "Negative: Singular.",
+   "box": {
+    "page": 4,
+    "x": 0.2386,
+    "y": 0.7393,
+    "w": 0.5203,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no gloss printed; negative of kuētsā′at, sick",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 156,
+   "form": "kuā′alqa kuētsā′alʻtē′tçuʞ",
+   "gloss": "1st person,",
+   "section": "Negative: Plural.",
+   "box": {
+    "page": 4,
+    "x": 0.2412,
+    "y": 0.7868,
+    "w": 0.4974,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no gloss printed; negative of kuētsā′at, sick; ç is printed as a small subscript to t (Boas: \"dento-alveolar t\")",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 157,
+   "form": "kuā′alqa kuētsā′alʻtē′stĕtc",
+   "gloss": "2d person,",
+   "section": "Negative: Plural.",
+   "box": {
+    "page": 4,
+    "x": 0.4464,
+    "y": 0.8043,
+    "w": 0.285,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no gloss printed; negative of kuētsā′at, sick; the accent mark after tē is faint and uncertain",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 158,
+   "form": "kuā′alqa kuētsā′alʻtētca′as",
+   "gloss": "3d person,",
+   "section": "Negative: Plural.",
+   "box": {
+    "page": 4,
+    "x": 0.4451,
+    "y": 0.8249,
+    "w": 0.298,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no gloss printed; negative of kuētsā′at, sick",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 159,
+   "form": "=q—la",
+   "gloss": "I — thee.",
+   "section": "Transitive Verb.",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 160,
+   "form": "=—laē",
+   "gloss": "I — him.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1139,
+    "y": 0.1673,
+    "w": 0.7637,
+    "h": 0.016,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 161,
+   "form": "=—layuks",
+   "gloss": "I — her.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.7303,
+    "y": 0.283,
+    "w": 0.1401,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 162,
+   "form": "=l—tsa",
+   "gloss": "thou — me.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1178,
+    "y": 0.3025,
+    "w": 0.1532,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 163,
+   "form": "=—tsaaē",
+   "gloss": "thou — him.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.5231,
+    "y": 0.3025,
+    "w": 0.3558,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 164,
+   "form": "=—tsayuks",
+   "gloss": "thou — her.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.5231,
+    "y": 0.3025,
+    "w": 0.3558,
+    "h": 0.016,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 165,
+   "form": "=ē—la",
+   "gloss": "he — me.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1172,
+    "y": 0.3233,
+    "w": 0.3238,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 166,
+   "form": "=ē—tsa",
+   "gloss": "he — thee.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.3303,
+    "y": 0.3239,
+    "w": 0.1107,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 167,
+   "form": "=q—ma",
+   "gloss": "we — thee.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1172,
+    "y": 0.3437,
+    "w": 0.3231,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 168,
+   "form": "=—maē",
+   "gloss": "we — him.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1172,
+    "y": 0.3437,
+    "w": 0.3231,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 169,
+   "form": "=—mayuks",
+   "gloss": "we — her.",
+   "section": "Transitive Verb.",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 170,
+   "form": "=q—lā′alʻōlʻ",
+   "gloss": "I — you.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.3878,
+    "y": 0.397,
+    "w": 0.4702,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 171,
+   "form": "=—layaē",
+   "gloss": "I — them.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.7309,
+    "y": 0.3951,
+    "w": 0.1271,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 172,
+   "form": "=lao—tsa",
+   "gloss": "thou — us.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1192,
+    "y": 0.4145,
+    "w": 0.1761,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 173,
+   "form": "=—tsāēyaē",
+   "gloss": "thou — them.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.7316,
+    "y": 0.4155,
+    "w": 0.1493,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 174,
+   "form": "=ē—ma",
+   "gloss": "he — us.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1165,
+    "y": 0.4354,
+    "w": 0.448,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 175,
+   "form": "=ē—tsāʻal’ōlʻ",
+   "gloss": "he — you.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1165,
+    "y": 0.4354,
+    "w": 0.448,
+    "h": 0.016,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 176,
+   "form": "=q—mā′alʻōlʻ",
+   "gloss": "we — you.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.3871,
+    "y": 0.4575,
+    "w": 0.4878,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 177,
+   "form": "=—ma′yaē",
+   "gloss": "we — them.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.7296,
+    "y": 0.4556,
+    "w": 0.1454,
+    "h": 0.016
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cell of the printed table (subject rows, object columns); = stands for the verb stem, — for the temporal character",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 178,
+   "form": "aĕltsē′squkuē′la",
+   "gloss": "I feed thee.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1453,
+    "y": 0.4916,
+    "w": 0.7329,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 179,
+   "form": "tĕpātĕlaolĕ′mtsa",
+   "gloss": "thou hast vanquished us.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1453,
+    "y": 0.4916,
+    "w": 0.7329,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 180,
+   "form": "āĕltsēsqukuē′ma",
+   "gloss": "we feed thee.",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1185,
+    "y": 0.5132,
+    "w": 0.6427,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 181,
+   "form": "-t!’atl",
+   "gloss": "which forms the desiderative",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1192,
+    "y": 0.5733,
+    "w": 0.7624,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 182,
+   "form": "taʞuksĕlot!a′tlĕma",
+   "gloss": "he wants to strike us",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1198,
+    "y": 0.5939,
+    "w": 0.5584,
+    "h": 0.016,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "divided t!a′t-lĕma at a line end",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 183,
+   "form": "tāʞ-",
+   "gloss": "to strike",
+   "section": "Transitive Verb.",
+   "concepts": [
+    "STRIKE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1198,
+    "y": 0.5939,
+    "w": 0.5584,
+    "h": 0.016,
+    "approx": true
+   }
+  },
+  {
+   "n": 184,
+   "form": "-itqa",
+   "gloss": "reflexive",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1453,
+    "y": 0.613,
+    "w": 0.7362,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 185,
+   "form": "qoatst!atcitqala",
+   "gloss": "I wash my hands",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1453,
+    "y": 0.613,
+    "w": 0.7362,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 186,
+   "form": "qoats-",
+   "gloss": "washing",
+   "section": "Transitive Verb.",
+   "box": {
+    "page": 5,
+    "x": 0.1198,
+    "y": 0.6348,
+    "w": 0.7578,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 187,
+   "form": "-t!atc",
+   "gloss": "hand",
+   "section": "Transitive Verb.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1198,
+    "y": 0.6348,
+    "w": 0.7578,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 188,
+   "form": "-la",
+   "gloss": "I",
+   "section": "Transitive Verb.",
+   "concepts": [
+    "I"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1198,
+    "y": 0.758,
+    "w": 0.7604,
+    "h": 0.016,
+    "approx": true
+   }
+  },
+  {
+   "n": 189,
+   "form": "-spa",
+   "gloss": "fire",
+   "section": "Formation of Words.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1211,
+    "y": 0.8811,
+    "w": 0.7604,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 190,
+   "form": "kuē′espa",
+   "gloss": "one fire",
+   "section": "Formation of Words.",
+   "box": {
+    "page": 5,
+    "x": 0.1211,
+    "y": 0.8811,
+    "w": 0.7604,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 191,
+   "form": "mā′ttcaspa",
+   "gloss": "a great fire",
+   "section": "Formation of Words.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1211,
+    "y": 0.8811,
+    "w": 0.7604,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 192,
+   "form": "la′uspēela",
+   "gloss": "to pour water into fire.",
+   "section": "Formation of Words.",
+   "box": {
+    "page": 5,
+    "x": 0.1211,
+    "y": 0.8811,
+    "w": 0.7604,
+    "h": 0.016
+   }
+  },
+  {
+   "n": 193,
+   "form": "ʞ!’ē′enōkoat",
+   "gloss": "back",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "BACK"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.1785,
+    "w": 0.7703,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 194,
+   "form": "-ʞ!ĕnuk",
+   "gloss": "back",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "BACK"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.1785,
+    "w": 0.7703,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 195,
+   "form": "tʻcā′apʞ!ĕnukoatqala",
+   "gloss": "I warm my back.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.1785,
+    "w": 0.7703,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 196,
+   "form": "ʞa′mātcit",
+   "gloss": "belly",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "BELLY"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.5318,
+    "y": 0.2202,
+    "w": 0.2827,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 197,
+   "form": "-ē′tcē",
+   "gloss": "belly",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "BELLY"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.5318,
+    "y": 0.2202,
+    "w": 0.2827,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 198,
+   "form": "kuaʞē′tcē",
+   "gloss": "scar on belly.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5318,
+    "y": 0.2202,
+    "w": 0.2827,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 199,
+   "form": "tamĕtsa′mlʻit",
+   "gloss": "breast",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "BREAST"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.239,
+    "w": 0.7664,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 200,
+   "form": "-tsamlʻō",
+   "gloss": "breast",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "BREAST"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.239,
+    "w": 0.7664,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 201,
+   "form": "t!ʻĕtstsa′mlʻōt",
+   "gloss": "half fathom, viz., middle of breast.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.239,
+    "w": 0.7664,
+    "h": 0.0171,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 202,
+   "form": "pē′ests’atc",
+   "gloss": "blanket",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "BLANKET"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1129,
+    "y": 0.2795,
+    "w": 0.3638,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 203,
+   "form": "-atcĕt",
+   "gloss": "blanket",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "BLANKET"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1129,
+    "y": 0.2795,
+    "w": 0.3638,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 204,
+   "form": "tcenā′nōʞatcĕt",
+   "gloss": "dog-hair blanket.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.1129,
+    "y": 0.2795,
+    "w": 0.3638,
+    "h": 0.0171,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 205,
+   "form": "hē′lōlaʞlʻ",
+   "gloss": "canoe",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "CANOE"
+   ]
+  },
+  {
+   "n": 206,
+   "form": "-kō",
+   "gloss": "canoe",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "CANOE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4031,
+    "y": 0.3198,
+    "w": 0.3762,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 207,
+   "form": "mē′ĕskō",
+   "gloss": "four canoes.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4031,
+    "y": 0.3198,
+    "w": 0.3762,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 208,
+   "form": "-tē′ia",
+   "gloss": "day, sing.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.3416,
+    "w": 0.3599,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 209,
+   "form": "-ta",
+   "gloss": "day, plur.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5318,
+    "y": 0.3412,
+    "w": 0.2246,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 210,
+   "form": "lʻákuata",
+   "gloss": "two days.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5318,
+    "y": 0.3412,
+    "w": 0.2246,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 211,
+   "form": "-tcĕ′sīt",
+   "gloss": "dollar",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5325,
+    "y": 0.3813,
+    "w": 0.2899,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 212,
+   "form": "lʻakuatcĕ′sīt",
+   "gloss": "two dollars.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5325,
+    "y": 0.3813,
+    "w": 0.2899,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 213,
+   "form": "-ans",
+   "gloss": "domestic animal (dog and horse)",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.1129,
+    "y": 0.4007,
+    "w": 0.3494,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 214,
+   "form": "kutsā′patans",
+   "gloss": "bitch, mare.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.407,
+    "y": 0.403,
+    "w": 0.4193,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 215,
+   "form": "sislʻált",
+   "gloss": "ear",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.4431,
+    "w": 0.2226,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 216,
+   "form": "t!ʻa",
+   "gloss": "ear",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.4431,
+    "w": 0.2226,
+    "h": 0.0171,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed without a hyphen",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 217,
+   "form": "ʞuʞuyēt!’ā′a",
+   "gloss": "deaf.",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "DEAF"
+   ],
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   },
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.4524,
+    "w": 0.254,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 218,
+   "form": "kulʻō′ʞulʻ",
+   "gloss": "face",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "FACE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.4616,
+    "w": 0.254,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 219,
+   "form": "-lʻō, -l",
+   "gloss": "face",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "FACE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.5331,
+    "y": 0.4639,
+    "w": 0.3494,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 220,
+   "form": "kuáʞlʻō",
+   "gloss": "scar on face",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5331,
+    "y": 0.4639,
+    "w": 0.3494,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 221,
+   "form": "qoatslitqala",
+   "gloss": "I wash my face.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5632,
+    "y": 0.4822,
+    "w": 0.2723,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 222,
+   "form": "-koanu",
+   "gloss": "finger",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "FINGER"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.5325,
+    "y": 0.5044,
+    "w": 0.2945,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 223,
+   "form": "ʞ!’au′ikoanut",
+   "gloss": "finger-ring.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5325,
+    "y": 0.5044,
+    "w": 0.2945,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 224,
+   "form": "nē′ia",
+   "gloss": "fire",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1129,
+    "y": 0.5221,
+    "w": 0.2043,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 225,
+   "form": "-spa",
+   "gloss": "fire",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4109,
+    "y": 0.5264,
+    "w": 0.3932,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 226,
+   "form": "mā′ttcaspa",
+   "gloss": "a great fire.",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4109,
+    "y": 0.5264,
+    "w": 0.3932,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 227,
+   "form": "láakut",
+   "gloss": "foot",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.5425,
+    "w": 0.2148,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 228,
+   "form": "-anqō",
+   "gloss": "foot",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4103,
+    "y": 0.5458,
+    "w": 0.3128,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 229,
+   "form": "kōolánqō",
+   "gloss": "lame.",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "LAME"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4103,
+    "y": 0.5458,
+    "w": 0.3128,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 230,
+   "form": "t’atct",
+   "gloss": "hand",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1148,
+    "y": 0.5626,
+    "w": 0.2135,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 231,
+   "form": "-t’atc",
+   "gloss": "hand",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1148,
+    "y": 0.5626,
+    "w": 0.2135,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 232,
+   "form": "ʞ!’aut’átct",
+   "gloss": "bracelet.",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "BRACELET"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.5344,
+    "y": 0.5649,
+    "w": 0.2396,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 233,
+   "form": "qa′nĕt",
+   "gloss": "head",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.5828,
+    "w": 0.2193,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 234,
+   "form": "-t’ēʞ!",
+   "gloss": "head",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.5828,
+    "w": 0.2193,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 235,
+   "form": "-t!’ĕt",
+   "gloss": "head",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.5828,
+    "w": 0.2193,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 236,
+   "form": "cā′act’ēʞ!",
+   "gloss": "bald.",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "BALD"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.5344,
+    "y": 0.5853,
+    "w": 0.1893,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 237,
+   "form": "tō′pt!’ĕt",
+   "gloss": "head-ring ; = “tied around head.”",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5344,
+    "y": 0.6058,
+    "w": 0.3448,
+    "h": 0.0171,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 238,
+   "form": "ot!lʻē",
+   "gloss": "house",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1155,
+    "y": 0.6435,
+    "w": 0.2089,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 239,
+   "form": "-tĕ′tcō",
+   "gloss": "house",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4057,
+    "y": 0.6441,
+    "w": 0.4729,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 240,
+   "form": "alĕutĕtcō′ola",
+   "gloss": "I build a house.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4057,
+    "y": 0.6441,
+    "w": 0.4729,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 241,
+   "form": "-tʞulō",
+   "gloss": "language",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "LANGUAGE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.6657,
+    "w": 0.3716,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 242,
+   "form": "Bostontʞu′lō",
+   "gloss": "English.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5351,
+    "y": 0.6667,
+    "w": 0.2605,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 243,
+   "form": "-ēqatc",
+   "gloss": "mind",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "MIND"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4103,
+    "y": 0.6873,
+    "w": 0.4684,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 244,
+   "form": "lʻ!ōomē′qatc",
+   "gloss": "courageous = strong-minded.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4103,
+    "y": 0.6873,
+    "w": 0.4684,
+    "h": 0.0171,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 245,
+   "form": "ts!ĕtsu′ʞlʻa",
+   "gloss": "moon",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.7264,
+    "w": 0.7161,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 246,
+   "form": "-t!’elʻō′a",
+   "gloss": "moon",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.7264,
+    "w": 0.7161,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 247,
+   "form": "kuā′ʞt!’ĕlʻō′a",
+   "gloss": "half moon.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.7264,
+    "w": 0.7161,
+    "h": 0.0171,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 248,
+   "form": "ʞō′otō",
+   "gloss": "mouth",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1148,
+    "y": 0.7447,
+    "w": 0.2233,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 249,
+   "form": "-ʞ!ō",
+   "gloss": "mouth",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1148,
+    "y": 0.7447,
+    "w": 0.2233,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 250,
+   "form": "tsāuqoā′ʞ!ō",
+   "gloss": "mouth bleeds.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5358,
+    "y": 0.746,
+    "w": 0.3089,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 251,
+   "form": "ʞ!’amō′ʞs",
+   "gloss": "neck",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "NECK"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.7651,
+    "w": 0.2605,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 252,
+   "form": "-ʞōs",
+   "gloss": "neck",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "NECK"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.7651,
+    "w": 0.2605,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 253,
+   "form": "pā′atĕʞōs",
+   "gloss": "collar bone.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.5344,
+    "y": 0.7661,
+    "w": 0.2651,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 254,
+   "form": "sĕmō′sĕt",
+   "gloss": "nose",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4135,
+    "y": 0.7871,
+    "w": 0.4664,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 255,
+   "form": "-ōs",
+   "gloss": "nose",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4135,
+    "y": 0.7871,
+    "w": 0.4664,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 256,
+   "form": "lʻōʞ!’ōsĕt",
+   "gloss": "perforation of nose.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4135,
+    "y": 0.7871,
+    "w": 0.4664,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 257,
+   "form": "-t!ʻēʞoa",
+   "gloss": "point",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "POINT (WITH FINGER)"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4142,
+    "y": 0.8079,
+    "w": 0.4684,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 258,
+   "form": "luʞ!’ut!’ē′ʞoala",
+   "gloss": "I cut off point.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4142,
+    "y": 0.8079,
+    "w": 0.4684,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 259,
+   "form": "ʞu′māa",
+   "gloss": "river",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "RIVER"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1135,
+    "y": 0.8264,
+    "w": 0.2311,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 260,
+   "form": "-atsit",
+   "gloss": "river",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "RIVER"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4116,
+    "y": 0.8266,
+    "w": 0.3873,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 261,
+   "form": "mā′ttcatsit",
+   "gloss": "large river.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4116,
+    "y": 0.8266,
+    "w": 0.3873,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 262,
+   "form": "mō′ʞlunt",
+   "gloss": "trail",
+   "section": "Formation of Words. Independent.",
+   "box": {
+    "page": 6,
+    "x": 0.1116,
+    "y": 0.8458,
+    "w": 0.2514,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 263,
+   "form": "-lʻĕmĕt",
+   "gloss": "trail",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4109,
+    "y": 0.8474,
+    "w": 0.3801,
+    "h": 0.0171,
+    "approx": true
+   }
+  },
+  {
+   "n": 264,
+   "form": "kuēĕlʻĕ′mĕt",
+   "gloss": "one trail.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4109,
+    "y": 0.8474,
+    "w": 0.3801,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 265,
+   "form": "hámaa",
+   "gloss": "tree",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1142,
+    "y": 0.8665,
+    "w": 0.2259,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 266,
+   "form": "-tcat",
+   "gloss": "tree",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4161,
+    "y": 0.8672,
+    "w": 0.3429,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 267,
+   "form": "-pat",
+   "gloss": "tree",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.4161,
+    "y": 0.8672,
+    "w": 0.3429,
+    "h": 0.0171
+   }
+  },
+  {
+   "n": 268,
+   "form": "kuē′etcat",
+   "gloss": "one tree.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4161,
+    "y": 0.8672,
+    "w": 0.3429,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 269,
+   "form": "ʞā′ĕltcitpat",
+   "gloss": "maple ;=“paddle tree.”",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 6,
+    "x": 0.4148,
+    "y": 0.889,
+    "w": 0.4677,
+    "h": 0.0171
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 270,
+   "form": "ts!’ō′ua",
+   "gloss": "water",
+   "section": "Formation of Words. Independent.",
+   "concepts": [
+    "WATER"
+   ]
+  },
+  {
+   "n": 271,
+   "form": "-sĕna",
+   "gloss": "water",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.5366,
+    "y": 0.1131,
+    "w": 0.3464,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 272,
+   "form": "tcitc’ē′sĕnāala",
+   "gloss": "I jump into water.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 7,
+    "x": 0.5366,
+    "y": 0.1131,
+    "w": 0.3464,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 273,
+   "form": "-alʻsē",
+   "gloss": "to look",
+   "section": "Formation of Words. In compounds.",
+   "concepts": [
+    "LOOK"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.117,
+    "y": 0.1539,
+    "w": 0.3693,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 274,
+   "form": "ts’ĕlĕkoā′lʻsē",
+   "gloss": "looking up.",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 7,
+    "x": 0.417,
+    "y": 0.1526,
+    "w": 0.4144,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 275,
+   "form": "-tcilʻ",
+   "gloss": "made with",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 7,
+    "x": 0.4163,
+    "y": 0.173,
+    "w": 0.4667,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 276,
+   "form": "ta′ʞstatcilʻ",
+   "gloss": "chips, “made with axe.”",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 7,
+    "x": 0.4163,
+    "y": 0.173,
+    "w": 0.4667,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 277,
+   "form": "-ʞulʻ",
+   "gloss": "instrument",
+   "section": "Formation of Words. In compounds.",
+   "box": {
+    "page": 7,
+    "x": 0.117,
+    "y": 0.2142,
+    "w": 0.3634,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 278,
+   "form": "koā′atʞulʻ",
+   "gloss": "whetstone ;=“instrument for sharpening.”",
+   "section": "Formation of Words. In compounds.",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "example printed beside the compound form",
+    "compare": null,
+    "checked": false
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Chimakuan"
+  ],
+  "support": [
+   1.0
+  ],
+  "concepts": 66,
+  "excluded": [],
+  "leading": {
+   "name": "CHEMAKUM",
+   "family": "Chimakuan",
+   "z": 7.18
+  },
+  "candidates": [
+   {
+    "name": "CHEMAKUM",
+    "db": "ASJP",
+    "family": "Chimakuan",
+    "path": [
+     "Chimakuan",
+     "Chimakum"
+    ],
+    "z": 7.18,
+    "n": 12
+   },
+   {
+    "name": "BAVARIAN_GERMAN_2",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Germanic",
+     "Northwest Germanic"
+    ],
+    "z": 4.0,
+    "n": 12
+   },
+   {
+    "name": "HUNSRIK",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Germanic",
+     "Northwest Germanic"
+    ],
+    "z": 4.0,
+    "n": 10
+   },
+   {
+    "name": "YIDDISH_EASTERN",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Germanic",
+     "Northwest Germanic"
+    ],
+    "z": 3.93,
+    "n": 12
+   },
+   {
+    "name": "SAXON_UPPER",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Germanic",
+     "Northwest Germanic"
+    ],
+    "z": 3.72,
+    "n": 11
+   },
+   {
+    "name": "CHUMASH_BARBARENO",
+    "db": "ASJP",
+    "family": "Chumashan",
+    "path": [
+     "Chumashan",
+     "Southern Chumashan",
+     "Central Chumashan",
+     "Barbareño"
+    ],
+    "z": 3.7,
+    "n": 9
+   },
+   {
+    "name": "BAVARIAN_GERMAN",
+    "db": "ASJP",
+    "family": "Indo-European",
+    "path": [
+     "Indo-European",
+     "Classical Indo-European",
+     "Germanic",
+     "Northwest Germanic"
+    ],
+    "z": 3.61,
+    "n": 9
+   },
+   {
+    "name": "LOKELE_YAWEMBE",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 3.57,
+    "n": 8
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "ear",
+    "form": "sislʻált",
+    "ref": "sisLalt",
+    "d": 0.0
+   },
+   {
+    "concept": "i",
+    "form": "lā′alʻ",
+    "ref": "la7aL",
+    "d": 0.0
+   },
+   {
+    "concept": "nose",
+    "form": "sĕmō′sĕt",
+    "ref": "simusit",
+    "d": 0.0
+   },
+   {
+    "concept": "tree",
+    "form": "qō hā′maa",
+    "ref": "cahama7a",
+    "d": 0.0
+   },
+   {
+    "concept": "we",
+    "form": "mā′alʻ",
+    "ref": "ma7aL",
+    "d": 0.0
+   },
+   {
+    "concept": "hand",
+    "form": "t’atct",
+    "ref": "t\"act",
+    "d": 0.2
+   },
+   {
+    "concept": "two",
+    "form": "lʻa′kua",
+    "ref": "Lakw~a",
+    "d": 0.2
+   },
+   {
+    "concept": "one",
+    "form": "koā′lʻ",
+    "ref": "kw~al",
+    "d": 0.25
+   },
+   {
+    "concept": "water",
+    "form": "ts!’ō′ua",
+    "ref": "c\"uwa",
+    "d": 0.4
+   },
+   {
+    "concept": "fire",
+    "form": "nē′ia",
+    "ref": "niya7",
+    "d": 0.5
+   },
+   {
+    "concept": "breast",
+    "form": "tamĕtsa′mlʻit",
+    "ref": "maq\"as",
+    "d": 0.73
+   },
+   {
+    "concept": "thou",
+    "form": "tsē′ia",
+    "ref": "ciya",
+    "d": 0.75
+   }
+  ]
+ },
+ "stats": {
+  "entries": 278,
+  "notes": 70,
+  "located": 241
+ },
+ "partial": null,
+ "relation": null
+}

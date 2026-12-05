@@ -9,7 +9,7 @@ The title comes from Stephen Burrough's 1557 account of the Kola coast, printed 
 
 ## What is here now
 
-64 tables in 62 languages (8,709 entries), dated 1580–1895.
+89 tables in 86 languages (12,699 entries), dated 1580–1900.
 
 | ID | Language | Source | Date |
 |---|---|---|---|
@@ -40,18 +40,28 @@ The title comes from Stephen Burrough's 1557 account of the Kola coast, printed 
 | WTL-0020 | Meriam Mir | a Naval Officer, *Some Account of the Natives of Murray's Island* | 1834 |
 | WTL-0029 | Beothuk | H. Robinson (journal); vocabulary by Rev. J. Leigh, *Vocabulary of the Language of the Natives of Newfoundland* | 1834 |
 | WTL-0034 | Soqotri | J. R. Wellsted, *Memoir on the Island of Socotra* | 1835 |
+| WTL-0050a | Kamoro (Utanata) | J. Modera; communicated by G. Windsor Earl, *Vocabulary of Utanata and Lobo, New Guinea* | 1837 |
+| WTL-0050b | Kowiai (Lobo) | J. Modera; communicated by G. Windsor Earl, *Vocabulary of Utanata and Lobo, New Guinea* | 1837 |
+| WTL-0050c | Onin | J. Modera; communicated by G. Windsor Earl, *Vocabulary of Utanata and Lobo, New Guinea* | 1837 |
 | WTL-0026 | Ngarigu | John Lhotsky, *A Short Vocabulary of the Natives of Van Diemen Land* | 1839 |
 | WTL-0027 | Tasmanian | John Lhotsky, *A Short Vocabulary of the Natives of Van Diemen Land* | 1839 |
+| WTL-0049 | Kordofan Nubian (Jebel Nubah) | Arthur T. Holroyd, *Notes on a Journey to Kordofán* | 1839 |
 | WTL-0025 | Tobian | John Pickering, *Remarks on the Language and Inhabitants of Lord North's Island* | 1846 |
 | WTL-0038 | Swahili | Samuel K. Masury, *A Vocabulary of the Soahili Language* | 1846 |
+| WTL-0059a | Tasawaq (Emghedesíe) | Heinrich Barth (ed. A. Petermann), *Progress of the African Mission to Central Africa* | 1851 |
+| WTL-0059b | Buduma | Heinrich Barth (ed. A. Petermann), *Progress of the African Mission to Central Africa* | 1851 |
+| WTL-0056a | Ditidaht (Nitinaht) | W. Colquhoun Grant, *Description of Vancouver Island* | 1857 |
+| WTL-0056b | Klallam | W. Colquhoun Grant, *Description of Vancouver Island* | 1857 |
 | WTL-0035a | Kafir (Nuristani) | Ernest Trumpp, *On the Language of the So-called Kafirs of the Indian Caucasus* | 1862 |
 | WTL-0035b | Burnes's “Kafir” (Nuristani Kalasha) | Ernest Trumpp, *On the Language of the So-called Kafirs of the Indian Caucasus* | 1862 |
 | WTL-0035c | Kūhistānī (Kooner) | Ernest Trumpp, *On the Language of the So-called Kafirs of the Indian Caucasus* | 1862 |
 | WTL-0036a | Hausa | J. P. Lesley (vocabularies obtained by Rev. Alexander Crummell), *Words from recaptured Africans landed at Sino, Liberia* | 1862 |
 | WTL-0036b | “Awŭsa People” (Ga-Dangme?) | J. P. Lesley (vocabularies obtained by Rev. Alexander Crummell), *Words from recaptured Africans landed at Sino, Liberia* | 1862 |
 | WTL-0036c | Fon | J. P. Lesley (vocabularies obtained by Rev. Alexander Crummell), *Words from recaptured Africans landed at Sino, Liberia* | 1862 |
+| WTL-0045 | Kafir (Nuristani) | Ernest Trumpp (Appendix III by E. Norris), *Some additional words, communicated by E. Norris* | 1862 |
 | WTL-0024 | Kavalan | Cuthbert Collingwood, *Visit to the Kibalan Village of Sano Bay* | 1868 |
 | WTL-0039 | Limbu | A. Campbell, *On the Tribes around Darjeeling* | 1869 |
+| WTL-0051 | Natchez | D. G. Brinton, M. D., *On the Language of the Natchez* | 1873 |
 | WTL-0044a | Thao (Tsui-whan) | J. B. Steere, *Formosa* | 1874 |
 | WTL-0044b | Pazeh (Lek-whan) | J. B. Steere, *Formosa* | 1874 |
 | WTL-0044c | Seediq (Che-whan) | J. B. Steere, *Formosa* | 1874 |
@@ -61,6 +71,13 @@ The title comes from Stephen Burrough's 1557 account of the Kola coast, printed 
 | WTL-0044g | Saisiyat (Onlau) | J. B. Steere, *Formosa* | 1874 |
 | WTL-0044h | Puyuma (Pilam) | J. B. Steere, *Formosa* | 1874 |
 | WTL-0031 | Caddo | Otis T. Mason (section editor); vocabulary by Dr. John Sibley, *Dr. Sibley's Caddo vocabulary* | 1879 |
+| WTL-0052 | Tutelo | Horatio Hale, *The Tutelo Tribe and Language* | 1883 |
+| WTL-0047a | Xinca (Sinacantan) | Daniel G. Brinton, *On the Language and Ethnologic Position of the Xinca Indians* | 1885 |
+| WTL-0047b | Xinca (Jupiltepeque) | Daniel G. Brinton, *On the Language and Ethnologic Position of the Xinca Indians* | 1885 |
+| WTL-0047c | Xinca (Jutiapa) | Daniel G. Brinton, *On the Language and Ethnologic Position of the Xinca Indians* | 1885 |
+| WTL-0053a | Mangue | Daniel G. Brinton, *Notes on the Mangue* | 1886 |
+| WTL-0053b | Chiapanec | Daniel G. Brinton, *Notes on the Mangue* | 1886 |
+| WTL-0048a | Alaguilac (Nahuatl) | D. G. Brinton, *On the So-Called Alaguilac Language of Guatemala* | 1887 |
 | WTL-0040a | Rama | Daniel G. Brinton, *Vocabularies from the Musquito Coast* | 1891 |
 | WTL-0040b | San Blas Kuna | Daniel G. Brinton, *Vocabularies from the Musquito Coast* | 1891 |
 | WTL-0040c | Tawahka (Twaka) | Daniel G. Brinton, *Vocabularies from the Musquito Coast* | 1891 |
@@ -72,11 +89,19 @@ The title comes from Stephen Burrough's 1557 account of the Kola coast, printed 
 | WTL-0041c | Manao | Daniel G. Brinton, *Studies in South American Native Languages* | 1892 |
 | WTL-0041d | Bonari | Daniel G. Brinton, *Studies in South American Native Languages* | 1892 |
 | WTL-0041e | “Hongote” | Daniel G. Brinton, *Studies in South American Native Languages* | 1892 |
+| WTL-0055 | Chimakum | Franz Boas, *Notes on the Chemakum Language* | 1892 |
+| WTL-0057 | Nanticoke | Daniel G. Brinton, *A Vocabulary of the Nanticoke Dialect* | 1893 |
 | WTL-0042a | Yavitero | A. Ernst, *Upper Orinoco Vocabularies* | 1895 |
 | WTL-0042b | Puinave | A. Ernst, *Upper Orinoco Vocabularies* | 1895 |
 | WTL-0042c | Piaroa | A. Ernst, *Upper Orinoco Vocabularies* | 1895 |
 | WTL-0043a | Cacaopera | D. G. Brinton, *The Matagalpan Linguistic Stock of Central America* | 1895 |
 | WTL-0043b | Matagalpa | D. G. Brinton, *The Matagalpan Linguistic Stock of Central America* | 1895 |
+| WTL-0054a | Huetar (Guetar) | Daniel G. Brinton, *The Ethnic Affinities of the Guetares of Costa Rica* | 1897 |
+| WTL-0054b | Suerre | Daniel G. Brinton, *The Ethnic Affinities of the Guetares of Costa Rica* | 1897 |
+| WTL-0046a | Andoa (“Gay”) | Daniel G. Brinton, *On Two Unclassified Recent Vocabularies from South America* | 1898 |
+| WTL-0046b | Catuquinaru | Daniel G. Brinton, *On Two Unclassified Recent Vocabularies from South America* | 1898 |
+| WTL-0046c | Katukina (Spix) | Daniel G. Brinton, *On Two Unclassified Recent Vocabularies from South America* | 1898 |
+| WTL-0058 | Munsee | J. Dyneley Prince, *Notes on the Modern Minsi-Delaware Dialect* | 1900 |
 
 Each table has a page with the scanned pages, the transcription, and a panel for the selected
 entry. Entries have permanent links for citation, and every table can be downloaded as CSV or JSON.

@@ -1,0 +1,2168 @@
+{
+ "schema": 1,
+ "id": "utanata",
+ "wtl": "WTL-0050a",
+ "heading": "The following Vocabulary of the language of the people of Utanata and of Lobo, the district in which the settlement was made, was collected during the voyage.",
+ "headings": [],
+ "language": {
+  "name": "Kamoro (Utanata)",
+  "glottocode": "kamo1255",
+  "family": "Nuclear Trans New Guinea",
+  "path": [
+   "Nuclear Trans New Guinea",
+   "Asmat-Awyu-Ok",
+   "Asmat-Kamrau Bay",
+   "Asmat-Kamoro"
+  ],
+  "labels": [
+   "Utanata"
+  ]
+ },
+ "region": "Australia & Pacific",
+ "book": {
+  "short": "Vocabulary of Utanata and Lobo, New Guinea",
+  "title": "Narrative of a Voyage along the S. W. Coast of New Guinea, in 1828, and communicated by G. Windsor Earl, Esq., M.R.A.S.",
+  "author": "J. Modera; communicated by G. Windsor Earl",
+  "printed": 1837,
+  "imprint": "Journal of the Royal Geographical Society of London, 7, 1837, pp. 383-395 (vocabulary and numerals on pp. 393-395)",
+  "tcp": "",
+  "cover": "newguinea"
+ },
+ "provenance": {
+  "collector": "Dutch expedition of 1828 in the corvette Triton and schooner Iris (narrative by Lieutenant J. Modera)",
+  "place": "Utanata river, south-west New Guinea",
+  "heard": "1828"
+ },
+ "scan": {
+  "ia": "jstor-1797534",
+  "url": "https://archive.org/details/jstor-1797534",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Words of the people of Utanata and of Lobo, the district where the Dutch settlement was made, collected during the 1828 voyage to the south-west coast of New Guinea, followed by the numerals of Lobo and Onin.",
+ "pages": [
+  {
+   "leaf": 11,
+   "w": 1623,
+   "h": 2538,
+   "sm": "/scans/newguinea/0011-900.webp",
+   "lg": "/scans/newguinea/0011-1800.webp"
+  },
+  {
+   "leaf": 12,
+   "w": 1623,
+   "h": 2538,
+   "sm": "/scans/newguinea/0012-900.webp",
+   "lg": "/scans/newguinea/0012-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "Eté pokari",
+   "gloss": "Arise (To)",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1484,
+    "y": 0.6102,
+    "w": 0.1561,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 2,
+   "form": "Tutura",
+   "gloss": "Armlet",
+   "section": "",
+   "concepts": [
+    "ARMLET"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1484,
+    "y": 0.6102,
+    "w": 0.1561,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 3,
+   "form": "Tiäré",
+   "gloss": "Arrow",
+   "section": "",
+   "concepts": [
+    "ARROW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.2661,
+    "y": 0.6289,
+    "w": 0.0384,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 4,
+   "form": "Too",
+   "gloss": "Arms",
+   "section": "",
+   "concepts": [
+    "ARM"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1484,
+    "y": 0.6382,
+    "w": 0.153,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 5,
+   "form": "Urimi",
+   "gloss": "Back",
+   "section": "",
+   "concepts": [
+    "BACK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1502,
+    "y": 0.6482,
+    "w": 0.1542,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 6,
+   "form": "Buïti",
+   "gloss": "Bamboos",
+   "section": "",
+   "concepts": [
+    "BAMBOO"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1496,
+    "y": 0.6581,
+    "w": 0.1548,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 7,
+   "form": "Pigani",
+   "gloss": "Basin",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1496,
+    "y": 0.6679,
+    "w": 0.1548,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 8,
+   "form": "Kattarie",
+   "gloss": "Beat (To)",
+   "section": "",
+   "concepts": [
+    "BEAT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.149,
+    "y": 0.6784,
+    "w": 0.1555,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 9,
+   "form": "Ikoko",
+   "gloss": "Black",
+   "section": "",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.149,
+    "y": 0.6876,
+    "w": 0.1555,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 10,
+   "form": "Payrie",
+   "gloss": "Buy (To)",
+   "section": "",
+   "concepts": [
+    "BUY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.149,
+    "y": 0.7085,
+    "w": 0.1555,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 11,
+   "form": "Amuré",
+   "gloss": "Bow",
+   "section": "",
+   "concepts": [
+    "BOW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.149,
+    "y": 0.7172,
+    "w": 0.1555,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 12,
+   "form": "Imauw",
+   "gloss": "Belly",
+   "section": "",
+   "concepts": [
+    "BELLY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1484,
+    "y": 0.7477,
+    "w": 0.1561,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 13,
+   "form": "Auw",
+   "gloss": "Breast of a woman",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.149,
+    "y": 0.7582,
+    "w": 0.1555,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 14,
+   "form": "Paiëty",
+   "gloss": "Ditto of a man",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.149,
+    "y": 0.7773,
+    "w": 0.1555,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 15,
+   "form": "Tapaka",
+   "gloss": "Copper",
+   "section": "",
+   "concepts": [
+    "COPPER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1478,
+    "y": 0.7867,
+    "w": 0.1567,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 16,
+   "form": "Uteri",
+   "gloss": "Cocoanut",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.1471,
+    "y": 0.7952,
+    "w": 0.1573,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 17,
+   "form": "Peä",
+   "gloss": "Crab",
+   "section": "",
+   "concepts": [
+    "CRAB"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1484,
+    "y": 0.8047,
+    "w": 0.153,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 18,
+   "form": "Otay",
+   "gloss": "Cough (To)",
+   "section": "",
+   "concepts": [
+    "COUGH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1478,
+    "y": 0.8155,
+    "w": 0.1567,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 19,
+   "form": "Katumini",
+   "gloss": "Cucumbers",
+   "section": "",
+   "concepts": [
+    "CUCUMBER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1496,
+    "y": 0.8242,
+    "w": 0.1548,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 20,
+   "form": "Mutuki",
+   "gloss": "Child",
+   "section": "",
+   "concepts": [
+    "CHILD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1484,
+    "y": 0.8819,
+    "w": 0.1561,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 21,
+   "form": "Awamu",
+   "gloss": "Cheeks",
+   "section": "",
+   "concepts": [
+    "CHEEK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1478,
+    "y": 0.8935,
+    "w": 0.1567,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 22,
+   "form": "Marok mameo pokana",
+   "gloss": "Darkness",
+   "section": "",
+   "concepts": [
+    "DARKNESS"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.502,
+    "y": 0.6151,
+    "w": 0.3089,
+    "h": 0.0127,
+    "approx": true
+   }
+  },
+  {
+   "n": 23,
+   "form": "Namata",
+   "gloss": "Death",
+   "section": "",
+   "concepts": [
+    "DEATH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5026,
+    "y": 0.6291,
+    "w": 0.1839,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 24,
+   "form": "Nemuka",
+   "gloss": "Drink (To)",
+   "section": "",
+   "concepts": [
+    "DRINK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5026,
+    "y": 0.6406,
+    "w": 0.2997,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 25,
+   "form": "Die",
+   "gloss": "Dance (To)",
+   "section": "",
+   "concepts": [
+    "DANCE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3535,
+    "y": 0.6498,
+    "w": 0.4433,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 26,
+   "form": "Wuri",
+   "gloss": "Dog",
+   "section": "",
+   "concepts": [
+    "DOG"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5033,
+    "y": 0.6599,
+    "w": 0.1617,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 27,
+   "form": "Iänie",
+   "gloss": "Ears",
+   "section": "",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5026,
+    "y": 0.6798,
+    "w": 0.1635,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 28,
+   "form": "Tiri",
+   "gloss": "Earth",
+   "section": "",
+   "concepts": [
+    "EARTH (SOIL)"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3831,
+    "y": 0.7089,
+    "w": 0.2738,
+    "h": 0.0127,
+    "approx": true
+   }
+  },
+  {
+   "n": 29,
+   "form": "Jauw Aroä",
+   "gloss": "Evening",
+   "section": "",
+   "concepts": [
+    "EVENING"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6216,
+    "y": 0.7178,
+    "w": 0.1857,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 30,
+   "form": "Nemuka",
+   "gloss": "Eat (To)",
+   "section": "",
+   "concepts": [
+    "EAT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5026,
+    "y": 0.7286,
+    "w": 0.2855,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 31,
+   "form": "Mamé",
+   "gloss": "Eyes",
+   "section": "",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5026,
+    "y": 0.7387,
+    "w": 0.3231,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 32,
+   "form": "Oeta",
+   "gloss": "Fire",
+   "section": "",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6216,
+    "y": 0.7473,
+    "w": 0.1691,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 33,
+   "form": "Wiegu",
+   "gloss": "Feathers of a bird",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.5033,
+    "y": 0.7633,
+    "w": 0.3527,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 34,
+   "form": "Eriki",
+   "gloss": "Fish",
+   "section": "",
+   "concepts": [
+    "FISH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5033,
+    "y": 0.7863,
+    "w": 0.1648,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 35,
+   "form": "Mouw",
+   "gloss": "Foot",
+   "section": "",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5039,
+    "y": 0.8054,
+    "w": 0.296,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 36,
+   "form": "Napitteki",
+   "gloss": "Great",
+   "section": "",
+   "box": {
+    "page": 0,
+    "x": 0.5033,
+    "y": 0.8151,
+    "w": 0.3145,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 37,
+   "form": "Jaga",
+   "gloss": "Go (To)",
+   "section": "",
+   "concepts": [
+    "GO"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5039,
+    "y": 0.8255,
+    "w": 0.1592,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 38,
+   "form": "Motere",
+   "gloss": "Grass",
+   "section": "",
+   "concepts": [
+    "GRASS"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5045,
+    "y": 0.8344,
+    "w": 0.1752,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 39,
+   "form": "Temoni",
+   "gloss": "Good",
+   "section": "",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5045,
+    "y": 0.8439,
+    "w": 0.1795,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 40,
+   "form": "Toe Mare",
+   "gloss": "Hands",
+   "section": "",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5051,
+    "y": 0.8636,
+    "w": 0.3416,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 41,
+   "form": "Oeirie",
+   "gloss": "Hair",
+   "section": "",
+   "concepts": [
+    "HAIR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5051,
+    "y": 0.8732,
+    "w": 0.1685,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 42,
+   "form": "Pamogo",
+   "gloss": "Hill",
+   "section": "",
+   "concepts": [
+    "HILL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.3856,
+    "y": 0.8827,
+    "w": 0.3009,
+    "h": 0.0127
+   }
+  },
+  {
+   "n": 43,
+   "form": "Kamy",
+   "gloss": "House",
+   "section": "",
+   "concepts": [
+    "HOUSE"
+   ]
+  },
+  {
+   "n": 44,
+   "form": "Oe",
+   "gloss": "Hog",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.1392,
+    "y": 0.1556,
+    "w": 0.1386,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 45,
+   "form": "Nata",
+   "gloss": "Handsome",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.1386,
+    "y": 0.166,
+    "w": 0.1553,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 46,
+   "form": "Maké",
+   "gloss": "Howl (To)",
+   "section": "",
+   "concepts": [
+    "HOWL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1386,
+    "y": 0.1761,
+    "w": 0.159,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 47,
+   "form": "Aré",
+   "gloss": "Here",
+   "section": "",
+   "concepts": [
+    "HERE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1386,
+    "y": 0.1851,
+    "w": 0.0431,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 48,
+   "form": "Oepauw",
+   "gloss": "Head",
+   "section": "",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.138,
+    "y": 0.2206,
+    "w": 0.1657,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 49,
+   "form": "Puruti",
+   "gloss": "Iron",
+   "section": "",
+   "concepts": [
+    "IRON"
+   ]
+  },
+  {
+   "n": 50,
+   "form": "Areä",
+   "gloss": "I",
+   "section": "",
+   "concepts": [
+    "I"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2526,
+    "y": 0.2677,
+    "w": 0.0394,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 51,
+   "form": "Iripu",
+   "gloss": "Knee",
+   "section": "",
+   "concepts": [
+    "KNEE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.223,
+    "y": 0.2787,
+    "w": 0.0733,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 52,
+   "form": "Pagati",
+   "gloss": "Knife",
+   "section": "",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2532,
+    "y": 0.2882,
+    "w": 0.0505,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 53,
+   "form": "Tai",
+   "gloss": "— chopping, or parang",
+   "section": ""
+  },
+  {
+   "n": 54,
+   "form": "Imiri",
+   "gloss": "Leg",
+   "section": "",
+   "concepts": [
+    "LEG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1386,
+    "y": 0.326,
+    "w": 0.1596,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 55,
+   "form": "Munda",
+   "gloss": "Lemons",
+   "section": "",
+   "concepts": [
+    "LEMON"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.138,
+    "y": 0.337,
+    "w": 0.1657,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 56,
+   "form": "Pigi",
+   "gloss": "Linen",
+   "section": "",
+   "concepts": [
+    "LINEN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.138,
+    "y": 0.3449,
+    "w": 0.0493,
+    "h": 0.0101,
+    "approx": true
+   }
+  },
+  {
+   "n": 57,
+   "form": "Mimiti",
+   "gloss": "Little",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.138,
+    "y": 0.3548,
+    "w": 0.1657,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 58,
+   "form": "Marawas",
+   "gloss": "Long",
+   "section": "",
+   "concepts": [
+    "LONG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.138,
+    "y": 0.3658,
+    "w": 0.1657,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 59,
+   "form": "Oku",
+   "gloss": "Laugh (To)",
+   "section": "",
+   "concepts": [
+    "LAUGH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.138,
+    "y": 0.3764,
+    "w": 0.1522,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 60,
+   "form": "Aïkai",
+   "gloss": "Lay (To)",
+   "section": "",
+   "concepts": [
+    "LAY (VERB)"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1374,
+    "y": 0.3871,
+    "w": 0.162,
+    "h": 0.0101,
+    "approx": true
+   }
+  },
+  {
+   "n": 61,
+   "form": "Kameti",
+   "gloss": "Morning",
+   "section": "",
+   "concepts": [
+    "MORNING"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1386,
+    "y": 0.4172,
+    "w": 0.1651,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 62,
+   "form": "Marowana",
+   "gloss": "Man",
+   "section": "",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2249,
+    "y": 0.4481,
+    "w": 0.0788,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 63,
+   "form": "Irie",
+   "gloss": "Mouth",
+   "section": "",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1392,
+    "y": 0.4556,
+    "w": 0.1473,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 64,
+   "form": "Uteké",
+   "gloss": "Nutmegs",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.1405,
+    "y": 0.4674,
+    "w": 0.1632,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 65,
+   "form": "Kameti aroä",
+   "gloss": "Noon",
+   "section": "",
+   "concepts": [
+    "NOON"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2261,
+    "y": 0.4783,
+    "w": 0.0776,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 66,
+   "form": "Pokana",
+   "gloss": "No",
+   "section": "",
+   "concepts": [
+    "NO"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1411,
+    "y": 0.4854,
+    "w": 0.1626,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 67,
+   "form": "Tappo",
+   "gloss": "Night",
+   "section": "",
+   "concepts": [
+    "NIGHT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2582,
+    "y": 0.4992,
+    "w": 0.0455,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 68,
+   "form": "Birimboe",
+   "gloss": "Nose",
+   "section": "",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2298,
+    "y": 0.5088,
+    "w": 0.0739,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 69,
+   "form": "Ema",
+   "gloss": "Neck",
+   "section": "",
+   "concepts": [
+    "NECK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1417,
+    "y": 0.5155,
+    "w": 0.1565,
+    "h": 0.0101,
+    "approx": true
+   }
+  },
+  {
+   "n": 70,
+   "form": "Oma poä",
+   "gloss": "Oyster",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.1417,
+    "y": 0.5264,
+    "w": 0.162,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 71,
+   "form": "Kauw",
+   "gloss": "Plantains",
+   "section": "",
+   "concepts": [
+    "PLANTAIN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1417,
+    "y": 0.5374,
+    "w": 0.162,
+    "h": 0.0101,
+    "approx": true
+   }
+  },
+  {
+   "n": 72,
+   "form": "Pigani",
+   "gloss": "Plate",
+   "section": "",
+   "concepts": [
+    "PLATE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1417,
+    "y": 0.5453,
+    "w": 0.162,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 73,
+   "form": "Kol",
+   "gloss": "Prahu, or canoe",
+   "section": "",
+   "concepts": [
+    "CANOE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1417,
+    "y": 0.5567,
+    "w": 0.1479,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 74,
+   "form": "Tomo",
+   "gloss": "Put (To)",
+   "section": "",
+   "concepts": [
+    "PUT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1405,
+    "y": 0.5673,
+    "w": 0.1632,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 75,
+   "form": "Ampuni",
+   "gloss": "Pumpkins",
+   "section": "",
+   "concepts": [
+    "PUMPKIN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1405,
+    "y": 0.5868,
+    "w": 0.1632,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 76,
+   "form": "Poo",
+   "gloss": "Paddle, or oar",
+   "section": "",
+   "concepts": [
+    "OAR",
+    "PADDLE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1405,
+    "y": 0.5868,
+    "w": 0.1632,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 77,
+   "form": "Maresen",
+   "gloss": "Red pepper, (Chili)",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.2175,
+    "y": 0.6128,
+    "w": 0.0862,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 78,
+   "form": "Komak",
+   "gloss": "Rain",
+   "section": "",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2575,
+    "y": 0.6264,
+    "w": 0.0461,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 79,
+   "form": "Warari napeteki",
+   "gloss": "River",
+   "section": "",
+   "concepts": [
+    "RIVER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.2625,
+    "y": 0.6367,
+    "w": 0.0412,
+    "h": 0.0101,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the source, joined here (na-/peteki)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 80,
+   "form": "Warauw",
+   "gloss": "Rope",
+   "section": "",
+   "concepts": [
+    "ROPE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4923,
+    "y": 0.157,
+    "w": 0.1805,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 81,
+   "form": "Napetiäro",
+   "gloss": "Red",
+   "section": "",
+   "concepts": [
+    "RED"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4929,
+    "y": 0.1662,
+    "w": 0.191,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 82,
+   "form": "Ikomorie",
+   "gloss": "Run (To)",
+   "section": "",
+   "concepts": [
+    "RUN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4923,
+    "y": 0.1773,
+    "w": 0.1867,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 83,
+   "form": "Wata",
+   "gloss": "Rice",
+   "section": "",
+   "concepts": [
+    "RICE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4929,
+    "y": 0.1861,
+    "w": 0.1614,
+    "h": 0.0101
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "third letter damaged, read as t",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 84,
+   "form": "Kama",
+   "gloss": "Rattan",
+   "section": "",
+   "concepts": [
+    "RATTAN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4929,
+    "y": 0.1968,
+    "w": 0.1664,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 85,
+   "form": "Mau-mau-mau",
+   "gloss": "Run away (To)",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.3685,
+    "y": 0.2074,
+    "w": 0.3309,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 86,
+   "form": "Mone",
+   "gloss": "Sugar-cane",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.3715,
+    "y": 0.2182,
+    "w": 0.4054,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 87,
+   "form": "Kinani",
+   "gloss": "Sago",
+   "section": "",
+   "concepts": [
+    "SAGO"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4923,
+    "y": 0.2281,
+    "w": 0.1731,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 88,
+   "form": "Jauw",
+   "gloss": "Sun",
+   "section": "",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.3678,
+    "y": 0.2389,
+    "w": 0.2847,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 89,
+   "form": "Manoki",
+   "gloss": "Slave",
+   "section": "",
+   "concepts": [
+    "SLAVE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.3857,
+    "y": 0.2488,
+    "w": 0.284,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 90,
+   "form": "Mimiti",
+   "gloss": "Short",
+   "section": "",
+   "concepts": [
+    "SHORT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4929,
+    "y": 0.2572,
+    "w": 0.1707,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 91,
+   "form": "Matigati",
+   "gloss": "Sick",
+   "section": "",
+   "concepts": [
+    "SICK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4929,
+    "y": 0.2675,
+    "w": 0.1836,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 92,
+   "form": "Iege",
+   "gloss": "Shoot (To)",
+   "section": "",
+   "concepts": [
+    "SHOOT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.3697,
+    "y": 0.2779,
+    "w": 0.2773,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 93,
+   "form": "Aipa",
+   "gloss": "Sit (To)",
+   "section": "",
+   "concepts": [
+    "SIT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.3697,
+    "y": 0.2876,
+    "w": 0.2816,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 94,
+   "form": "Iwari",
+   "gloss": "Speak (To)",
+   "section": "",
+   "concepts": [
+    "SPEAK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4935,
+    "y": 0.298,
+    "w": 0.2766,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 95,
+   "form": "Ikonogo",
+   "gloss": "Stand (To)",
+   "section": "",
+   "concepts": [
+    "STAND"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4929,
+    "y": 0.3077,
+    "w": 0.3062,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 96,
+   "form": "Iwani",
+   "gloss": "Sing (To)",
+   "section": "",
+   "concepts": [
+    "SING"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4935,
+    "y": 0.3181,
+    "w": 0.1651,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 97,
+   "form": "Eté",
+   "gloss": "Sleep (To)",
+   "section": "",
+   "concepts": [
+    "SLEEP"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.3703,
+    "y": 0.3284,
+    "w": 0.2717,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 98,
+   "form": "Kapoty",
+   "gloss": "Sail (To)",
+   "section": "",
+   "concepts": [
+    "SAIL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4941,
+    "y": 0.3378,
+    "w": 0.1762,
+    "h": 0.0101,
+    "approx": true
+   }
+  },
+  {
+   "n": 99,
+   "form": "Ooh",
+   "gloss": "So",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.3691,
+    "y": 0.3475,
+    "w": 0.1497,
+    "h": 0.0101,
+    "approx": true
+   }
+  },
+  {
+   "n": 100,
+   "form": "Amati",
+   "gloss": "Sago tree",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4941,
+    "y": 0.3581,
+    "w": 0.1688,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 101,
+   "form": "Maré",
+   "gloss": "Tongue",
+   "section": "",
+   "concepts": [
+    "TONGUE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.3697,
+    "y": 0.418,
+    "w": 0.1861,
+    "h": 0.0101,
+    "approx": true
+   }
+  },
+  {
+   "n": 102,
+   "form": "Ai",
+   "gloss": "Thigh",
+   "section": "",
+   "concepts": [
+    "THIGH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6161,
+    "y": 0.4377,
+    "w": 0.1898,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 103,
+   "form": "Pah",
+   "gloss": "Tree",
+   "section": "",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.3709,
+    "y": 0.4383,
+    "w": 0.1633,
+    "h": 0.0101,
+    "approx": true
+   }
+  },
+  {
+   "n": 104,
+   "form": "Kapaki",
+   "gloss": "Tobacco",
+   "section": "",
+   "concepts": [
+    "TOBACCO"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.496,
+    "y": 0.4477,
+    "w": 0.3105,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 105,
+   "form": "Namatorani",
+   "gloss": "Take away (To)",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.496,
+    "y": 0.4574,
+    "w": 0.2939,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 106,
+   "form": "Aroä Pokana",
+   "gloss": "There",
+   "section": "",
+   "concepts": [
+    "THERE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4966,
+    "y": 0.4676,
+    "w": 0.3075,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 107,
+   "form": "Piäko",
+   "gloss": "Turtle",
+   "section": "",
+   "concepts": [
+    "TURTLE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4985,
+    "y": 0.4775,
+    "w": 0.1627,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 108,
+   "form": "Awarie",
+   "gloss": "Take up (To)",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.4985,
+    "y": 0.4982,
+    "w": 0.3038,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 109,
+   "form": "Titi",
+   "gloss": "Teeth",
+   "section": "",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4978,
+    "y": 0.5267,
+    "w": 0.151,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 110,
+   "form": "Kurani",
+   "gloss": "Woman",
+   "section": "",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4972,
+    "y": 0.5569,
+    "w": 0.2994,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 111,
+   "form": "Kai",
+   "gloss": "Wood",
+   "section": "",
+   "concepts": [
+    "WOOD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4991,
+    "y": 0.5667,
+    "w": 0.1497,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 112,
+   "form": "Warari",
+   "gloss": "Water",
+   "section": "",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4991,
+    "y": 0.5815,
+    "w": 0.3352,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 113,
+   "form": "Lowry",
+   "gloss": "Wind",
+   "section": "",
+   "concepts": [
+    "WIND"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4985,
+    "y": 0.5967,
+    "w": 0.2785,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 114,
+   "form": "Topoka",
+   "gloss": "White",
+   "section": "",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5003,
+    "y": 0.6067,
+    "w": 0.1774,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 115,
+   "form": "Waré",
+   "gloss": "Whistle (To)",
+   "section": "",
+   "concepts": [
+    "WHISTLE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.5003,
+    "y": 0.6168,
+    "w": 0.2939,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 116,
+   "form": "Aroä",
+   "gloss": "Yes",
+   "section": "",
+   "concepts": [
+    "YES"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4997,
+    "y": 0.6268,
+    "w": 0.1596,
+    "h": 0.0101
+   }
+  },
+  {
+   "n": 117,
+   "form": "Timoni tomaka pokana",
+   "gloss": "A bad person",
+   "section": ""
+  },
+  {
+   "n": 118,
+   "form": "Napopari",
+   "gloss": "To be afraid",
+   "section": ""
+  },
+  {
+   "n": 119,
+   "form": "Napopari pokana",
+   "gloss": "Not to be afraid",
+   "section": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the source, joined here (po-/kana)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 120,
+   "form": "Aroä aga",
+   "gloss": "What is that",
+   "section": ""
+  },
+  {
+   "n": 121,
+   "form": "Arook",
+   "gloss": "Almost",
+   "section": ""
+  },
+  {
+   "n": 122,
+   "form": "Pay roea",
+   "gloss": "Is bought",
+   "section": ""
+  },
+  {
+   "n": 123,
+   "form": "Aroä pokari",
+   "gloss": "Not so",
+   "section": ""
+  },
+  {
+   "n": 124,
+   "form": "O! O! O! akami",
+   "gloss": "Far away",
+   "section": ""
+  },
+  {
+   "n": 125,
+   "form": "Iwar roea",
+   "gloss": "To have gotten",
+   "section": ""
+  },
+  {
+   "n": 126,
+   "form": "Naro natamoera",
+   "gloss": "I do not know it",
+   "section": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the source, joined here (nata-/moera)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 127,
+   "form": "Payrua pokana",
+   "gloss": "Cannot buy",
+   "section": "",
+   "box": {
+    "page": 1,
+    "x": 0.504,
+    "y": 0.7017,
+    "w": 0.215,
+    "h": 0.0101
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the source, joined here (po-/kana)",
+    "compare": null,
+    "checked": false
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Nuclear Trans New Guinea",
+   "Asmat-Awyu-Ok",
+   "Asmat-Kamrau Bay",
+   "Asmat-Kamoro",
+   "Kamoro"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.85
+  ],
+  "concepts": 97,
+  "excluded": [],
+  "leading": {
+   "name": "KAMORO_2",
+   "family": "Nuclear Trans New Guinea",
+   "z": 8.59
+  },
+  "candidates": [
+   {
+    "name": "KAMORO_2",
+    "db": "ASJP",
+    "family": "Nuclear Trans New Guinea",
+    "path": [
+     "Nuclear Trans New Guinea",
+     "Asmat-Awyu-Ok",
+     "Asmat-Kamrau Bay",
+     "Asmat-Kamoro"
+    ],
+    "z": 8.59,
+    "n": 34
+   },
+   {
+    "name": "KAMORO",
+    "db": "ASJP",
+    "family": "Nuclear Trans New Guinea",
+    "path": [
+     "Nuclear Trans New Guinea",
+     "Asmat-Awyu-Ok",
+     "Asmat-Kamrau Bay",
+     "Asmat-Kamoro"
+    ],
+    "z": 7.09,
+    "n": 18
+   },
+   {
+    "name": "Asmat, Central (Mecamup, Yow Dialect)",
+    "db": "Lexibank",
+    "family": "Nuclear Trans New Guinea",
+    "path": [
+     "Nuclear Trans New Guinea",
+     "Asmat-Awyu-Ok",
+     "Asmat-Kamrau Bay",
+     "Asmat-Kamoro"
+    ],
+    "z": 5.05,
+    "n": 25
+   },
+   {
+    "name": "Asmat, Casuarina Coast (Tareo Dialect)",
+    "db": "Lexibank",
+    "family": "Nuclear Trans New Guinea",
+    "path": [
+     "Nuclear Trans New Guinea",
+     "Asmat-Awyu-Ok",
+     "Asmat-Kamrau Bay",
+     "Asmat-Kamoro"
+    ],
+    "z": 4.84,
+    "n": 24
+   },
+   {
+    "name": "MAIPURE_2",
+    "db": "ASJP",
+    "family": "Arawakan",
+    "path": [
+     "Arawakan",
+     "Alto Orinoco",
+     "Maipure-Avane",
+     "Avane"
+    ],
+    "z": 4.36,
+    "n": 33
+   },
+   {
+    "name": "TURKMEN_2",
+    "db": "ASJP",
+    "family": "Turkic",
+    "path": [
+     "Turkic",
+     "Common Turkic",
+     "Oghuz",
+     "Nuclear Oghuz"
+    ],
+    "z": 4.27,
+    "n": 12
+   },
+   {
+    "name": "MAIWA_GALEVA",
+    "db": "ASJP",
+    "family": "Dagan",
+    "path": [
+     "Dagan",
+     "Central Dagan",
+     "Maiwa (Papua New Guinea)"
+    ],
+    "z": 4.12,
+    "n": 13
+   },
+   {
+    "name": "VITOU",
+    "db": "ASJP",
+    "family": "Tor-Orya",
+    "path": [
+     "Tor-Orya",
+     "Tor",
+     "Coastal Tor",
+     "Betaf-Vitou"
+    ],
+    "z": 3.97,
+    "n": 15
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "ear",
+    "form": "Iänie",
+    "ref": "ini",
+    "d": 0.0
+   },
+   {
+    "concept": "eye",
+    "form": "Mamé",
+    "ref": "mame",
+    "d": 0.0
+   },
+   {
+    "concept": "fire",
+    "form": "Oeta",
+    "ref": "uta",
+    "d": 0.0
+   },
+   {
+    "concept": "fish",
+    "form": "Eriki",
+    "ref": "ereka",
+    "d": 0.0
+   },
+   {
+    "concept": "foot",
+    "form": "Mouw",
+    "ref": "maw",
+    "d": 0.0
+   },
+   {
+    "concept": "hair",
+    "form": "Oeirie",
+    "ref": "iri",
+    "d": 0.0
+   },
+   {
+    "concept": "knee",
+    "form": "Iripu",
+    "ref": "iripo",
+    "d": 0.0
+   },
+   {
+    "concept": "sit",
+    "form": "Aipa",
+    "ref": "epe",
+    "d": 0.0
+   },
+   {
+    "concept": "tongue",
+    "form": "Maré",
+    "ref": "mare",
+    "d": 0.0
+   },
+   {
+    "concept": "tooth",
+    "form": "Titi",
+    "ref": "titi",
+    "d": 0.0
+   },
+   {
+    "concept": "dog",
+    "form": "Wuri",
+    "ref": "uri",
+    "d": 0.25
+   },
+   {
+    "concept": "head",
+    "form": "Oepauw",
+    "ref": "upao",
+    "d": 0.25
+   }
+  ]
+ },
+ "stats": {
+  "entries": 127,
+  "notes": 5,
+  "located": 114
+ },
+ "partial": null,
+ "relation": null
+}

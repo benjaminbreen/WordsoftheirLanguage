@@ -1,0 +1,1699 @@
+{
+ "schema": 1,
+ "id": "budduma",
+ "wtl": "WTL-0059b",
+ "heading": "Vocabulary of the Emghedesíe Language. / Vocabulary of the Language of Agádéz, which is the same as that spoken at Timbuktú and the Eastern part of Bambarrah. Aïr, Tín Tégganah, November, 1850. / Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+ "headings": [
+  "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad."
+ ],
+ "language": {
+  "name": "Buduma",
+  "glottocode": "budu1265",
+  "family": "Afro-Asiatic",
+  "path": [
+   "Afro-Asiatic",
+   "Chadic",
+   "Biu-Mandara",
+   "North Biu-Mandara",
+   "Kotoko-Buduma"
+  ],
+  "labels": [
+   "Budduma"
+  ]
+ },
+ "region": "Africa & Indian Ocean",
+ "book": {
+  "short": "Progress of the African Mission to Central Africa",
+  "title": "Progress of the African Mission, consisting of Messrs. Richardson, Barth, and Overweg, to Central Africa.",
+  "author": "Heinrich Barth (ed. A. Petermann)",
+  "printed": 1851,
+  "imprint": "Journal of the Royal Geographical Society of London, 21, 1851, pp. 130-221",
+  "tcp": "",
+  "cover": "barth"
+ },
+ "provenance": {
+  "collector": "Heinrich Barth",
+  "place": "Lake Chad",
+  "heard": "1851"
+ },
+ "scan": {
+  "ia": "jstor-1798187",
+  "url": "https://archive.org/details/jstor-1798187",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Vocabulary of Budduma, ‘spoken by the Inhabitants of the Islands in Lake Chad’, sent home with the papers of the Central African mission.",
+ "pages": [
+  {
+   "leaf": 87,
+   "w": 3220,
+   "h": 5050,
+   "sm": "/scans/barth/0087-900.webp",
+   "lg": "/scans/barth/0087-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "áji",
+   "gloss": "sun",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.14,
+    "y": 0.1639,
+    "w": 0.1893,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 2,
+   "form": "kiá",
+   "gloss": "moon",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1397,
+    "y": 0.1769,
+    "w": 0.1897,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 3,
+   "form": "shelágo",
+   "gloss": "star",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.14,
+    "y": 0.1889,
+    "w": 0.1893,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 4,
+   "form": "kárbai",
+   "gloss": "dry season",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.14,
+    "y": 0.2023,
+    "w": 0.1893,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 5,
+   "form": "hómar",
+   "gloss": "rainy season",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.1394,
+    "y": 0.2152,
+    "w": 0.19,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 6,
+   "form": "ámai",
+   "gloss": "water",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1394,
+    "y": 0.227,
+    "w": 0.19,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 7,
+   "form": "imán",
+   "gloss": "rain",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1388,
+    "y": 0.2389,
+    "w": 0.1906,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 8,
+   "form": "aw",
+   "gloss": "fire",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1397,
+    "y": 0.2517,
+    "w": 0.1897,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 9,
+   "form": "birsá",
+   "gloss": "cloud",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "CLOUD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1394,
+    "y": 0.2647,
+    "w": 0.19,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 10,
+   "form": "delámdelám",
+   "gloss": "fog",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "FOG"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1394,
+    "y": 0.2787,
+    "w": 0.19,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 11,
+   "form": "ashí",
+   "gloss": "wind",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "WIND"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1397,
+    "y": 0.2898,
+    "w": 0.1897,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 12,
+   "form": "kúádu",
+   "gloss": "dawn",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "DAWN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1388,
+    "y": 0.3026,
+    "w": 0.1906,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 13,
+   "form": "hawnagiú",
+   "gloss": "morning",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "MORNING"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1394,
+    "y": 0.3173,
+    "w": 0.19,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 14,
+   "form": "saúaí",
+   "gloss": "man",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1391,
+    "y": 0.3552,
+    "w": 0.1903,
+    "h": 0.0125,
+    "approx": true
+   }
+  },
+  {
+   "n": 15,
+   "form": "migó",
+   "gloss": "people",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "PEOPLE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1388,
+    "y": 0.368,
+    "w": 0.1906,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 16,
+   "form": "ingerím",
+   "gloss": "woman",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1388,
+    "y": 0.3806,
+    "w": 0.1906,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 17,
+   "form": "ba",
+   "gloss": "father",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1391,
+    "y": 0.3918,
+    "w": 0.1903,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 18,
+   "form": "yai",
+   "gloss": "mother",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1382,
+    "y": 0.4047,
+    "w": 0.1912,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 19,
+   "form": "ígenai",
+   "gloss": "son",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "SON"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1388,
+    "y": 0.4186,
+    "w": 0.1906,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 20,
+   "form": "díggeram",
+   "gloss": "daughter",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "DAUGHTER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1382,
+    "y": 0.4317,
+    "w": 0.1912,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 21,
+   "form": "ku ?",
+   "gloss": "girl",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "GIRL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1391,
+    "y": 0.4444,
+    "w": 0.1903,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 22,
+   "form": "amít",
+   "gloss": "son-in-law",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "SON-IN-LAW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1382,
+    "y": 0.4942,
+    "w": 0.1912,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 23,
+   "form": "amiró",
+   "gloss": "daughter-in-law",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "DAUGHTER-IN-LAW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1375,
+    "y": 0.5084,
+    "w": 0.1918,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 24,
+   "form": "kágai",
+   "gloss": "grandfather",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "GRANDFATHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1385,
+    "y": 0.5213,
+    "w": 0.1909,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 25,
+   "form": "bíru",
+   "gloss": "grandmother",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "GRANDMOTHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1375,
+    "y": 0.5339,
+    "w": 0.1918,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 26,
+   "form": "kú",
+   "gloss": "head",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1369,
+    "y": 0.5454,
+    "w": 0.1925,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 27,
+   "form": "yíl",
+   "gloss": "eye",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1375,
+    "y": 0.5608,
+    "w": 0.1918,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 28,
+   "form": "summón",
+   "gloss": "ear",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1375,
+    "y": 0.5721,
+    "w": 0.1918,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 29,
+   "form": "gai",
+   "gloss": "mouth",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1375,
+    "y": 0.5855,
+    "w": 0.1928,
+    "h": 0.0125,
+    "approx": true
+   }
+  },
+  {
+   "n": 30,
+   "form": "gai ngedai",
+   "gloss": "lip, upper",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.1366,
+    "y": 0.5988,
+    "w": 0.1928,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 31,
+   "form": "gai nge fari",
+   "gloss": "lip, lower",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.1369,
+    "y": 0.6102,
+    "w": 0.1925,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 32,
+   "form": "sannai",
+   "gloss": "tooth",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1372,
+    "y": 0.6216,
+    "w": 0.1921,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 33,
+   "form": "télam (Born.)",
+   "gloss": "tongue",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "TONGUE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1369,
+    "y": 0.6367,
+    "w": 0.1925,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 34,
+   "form": "bahán",
+   "gloss": "front",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "FRONT (PART)"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1372,
+    "y": 0.647,
+    "w": 0.1921,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 35,
+   "form": "njíggo",
+   "gloss": "hair",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "HAIR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1372,
+    "y": 0.6595,
+    "w": 0.1921,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 36,
+   "form": "billá",
+   "gloss": "tattooing",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.1366,
+    "y": 0.6737,
+    "w": 0.1928,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 37,
+   "form": "kómmodu",
+   "gloss": "chin",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "CHIN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1369,
+    "y": 0.685,
+    "w": 0.1925,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 38,
+   "form": "wui",
+   "gloss": "neck",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "NECK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.136,
+    "y": 0.6978,
+    "w": 0.1934,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 39,
+   "form": "gurgutó",
+   "gloss": "throat",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "THROAT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1366,
+    "y": 0.7102,
+    "w": 0.1928,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 40,
+   "form": "tshanai",
+   "gloss": "nose",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1369,
+    "y": 0.7239,
+    "w": 0.1925,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 41,
+   "form": "bahán",
+   "gloss": "face",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "FACE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1369,
+    "y": 0.735,
+    "w": 0.1925,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 42,
+   "form": "engánji",
+   "gloss": "breast",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "BREAST"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1366,
+    "y": 0.7475,
+    "w": 0.1928,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 43,
+   "form": "kí",
+   "gloss": "blood",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "BLOOD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1366,
+    "y": 0.7597,
+    "w": 0.1928,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 44,
+   "form": "andé",
+   "gloss": "intestines",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "INTESTINES"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1372,
+    "y": 0.772,
+    "w": 0.1921,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 45,
+   "form": "gaigo",
+   "gloss": "heart",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "HEART"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1366,
+    "y": 0.7846,
+    "w": 0.1928,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 46,
+   "form": "hai",
+   "gloss": "bones",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "BONE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1375,
+    "y": 0.7973,
+    "w": 0.1918,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 47,
+   "form": "tshébió",
+   "gloss": "marrow",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "MARROW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1372,
+    "y": 0.8109,
+    "w": 0.1921,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 48,
+   "form": "úngurú",
+   "gloss": "shoulder",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "SHOULDER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1366,
+    "y": 0.8218,
+    "w": 0.1928,
+    "h": 0.0125,
+    "approx": true
+   }
+  },
+  {
+   "n": 49,
+   "form": "kaia",
+   "gloss": "back",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "BACK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1369,
+    "y": 0.8344,
+    "w": 0.1925,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 50,
+   "form": "bibikó",
+   "gloss": "upper arm",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.1372,
+    "y": 0.8496,
+    "w": 0.1921,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 51,
+   "form": "ushimé",
+   "gloss": "under arm",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.1379,
+    "y": 0.8606,
+    "w": 0.1915,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 52,
+   "form": "injirmé",
+   "gloss": "elbow",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "ELBOW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5121,
+    "y": 0.1637,
+    "w": 0.2417,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 53,
+   "form": "tshú",
+   "gloss": "leg",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "LEG"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5108,
+    "y": 0.2159,
+    "w": 0.2159,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 54,
+   "form": "kairetshú",
+   "gloss": "foot",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5111,
+    "y": 0.2271,
+    "w": 0.2591,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 55,
+   "form": "ilitshu",
+   "gloss": "ankle bone",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5121,
+    "y": 0.2403,
+    "w": 0.2333,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 56,
+   "form": "lullé",
+   "gloss": "toe",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "TOE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5118,
+    "y": 0.2535,
+    "w": 0.2178,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 57,
+   "form": "tshírregu",
+   "gloss": "skin",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "SKIN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5121,
+    "y": 0.2656,
+    "w": 0.2575,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 58,
+   "form": "mánna",
+   "gloss": "word, language",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5127,
+    "y": 0.2787,
+    "w": 0.2348,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 59,
+   "form": "ánkel (Born.)",
+   "gloss": "intellect",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5121,
+    "y": 0.2913,
+    "w": 0.2942,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 60,
+   "form": "lógomí",
+   "gloss": "camel",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "CAMEL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5121,
+    "y": 0.3044,
+    "w": 0.2376,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 61,
+   "form": "sa",
+   "gloss": "ox",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "OX"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5124,
+    "y": 0.3182,
+    "w": 0.196,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 62,
+   "form": "túmmu",
+   "gloss": "ox of burden",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5118,
+    "y": 0.3424,
+    "w": 0.2411,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 63,
+   "form": "bokór",
+   "gloss": "horse",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "HORSE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5121,
+    "y": 0.3551,
+    "w": 0.2286,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 64,
+   "form": "kúlú",
+   "gloss": "sea",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "SEA"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5121,
+    "y": 0.4202,
+    "w": 0.2168,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 65,
+   "form": "tshúllego",
+   "gloss": "river",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "RIVER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5115,
+    "y": 0.4315,
+    "w": 0.2575,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 66,
+   "form": "ini",
+   "gloss": "milk",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "MILK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5115,
+    "y": 0.4696,
+    "w": 0.2019,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 67,
+   "form": "denám",
+   "gloss": "sour milk",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5115,
+    "y": 0.4838,
+    "w": 0.2355,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 68,
+   "form": "fío",
+   "gloss": "millet",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "MILLET"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5108,
+    "y": 0.4956,
+    "w": 0.2016,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 69,
+   "form": "miaw",
+   "gloss": "corn",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5111,
+    "y": 0.5097,
+    "w": 0.2261,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 70,
+   "form": "púm",
+   "gloss": "boat",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "BOAT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5096,
+    "y": 0.5592,
+    "w": 0.219,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 71,
+   "form": "tuán",
+   "gloss": "oar",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "OAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5096,
+    "y": 0.5733,
+    "w": 0.2175,
+    "h": 0.0125,
+    "approx": true
+   }
+  },
+  {
+   "n": 72,
+   "form": "lai",
+   "gloss": "spear",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "SPEAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5099,
+    "y": 0.5875,
+    "w": 0.2013,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 73,
+   "form": "karnígi",
+   "gloss": "arrow",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "ARROW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5096,
+    "y": 0.5987,
+    "w": 0.2435,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 74,
+   "form": "ngilla (Born. ?)",
+   "gloss": "good",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5099,
+    "y": 0.6114,
+    "w": 0.3137,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 75,
+   "form": "abi",
+   "gloss": "bad",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "BAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5093,
+    "y": 0.6228,
+    "w": 0.206,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 76,
+   "form": "jerau",
+   "gloss": "warm",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "WARM"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5102,
+    "y": 0.6372,
+    "w": 0.2212,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 77,
+   "form": "sómar",
+   "gloss": "cold",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "COLD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5093,
+    "y": 0.6482,
+    "w": 0.2305,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 78,
+   "form": "tinánim",
+   "gloss": "to-day",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5096,
+    "y": 0.6624,
+    "w": 0.2457,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 79,
+   "form": "tshoro",
+   "gloss": "yesterday",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "YESTERDAY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.509,
+    "y": 0.6752,
+    "w": 0.2324,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 80,
+   "form": "báli (Born. ?)",
+   "gloss": "to-morrow",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "TOMORROW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5093,
+    "y": 0.6872,
+    "w": 0.2935,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 81,
+   "form": "júmeni",
+   "gloss": "where",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "WHERE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.509,
+    "y": 0.6992,
+    "w": 0.2392,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 82,
+   "form": "ungojó",
+   "gloss": "here",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "HERE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5087,
+    "y": 0.7115,
+    "w": 0.2383,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 83,
+   "form": "jai",
+   "gloss": "yes",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "YES"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5084,
+    "y": 0.7266,
+    "w": 0.2025,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 84,
+   "form": "aio",
+   "gloss": "no",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "NO"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.5087,
+    "y": 0.7375,
+    "w": 0.2063,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 85,
+   "form": "wammenún",
+   "gloss": "I see",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5093,
+    "y": 0.7499,
+    "w": 0.2761,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 86,
+   "form": "wuhúmmai",
+   "gloss": "I hear",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.509,
+    "y": 0.7611,
+    "w": 0.2765,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 87,
+   "form": "wuhúm",
+   "gloss": "I eat",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5087,
+    "y": 0.7741,
+    "w": 0.2445,
+    "h": 0.0125,
+    "approx": true
+   }
+  },
+  {
+   "n": 88,
+   "form": "wushín",
+   "gloss": "I drink",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5093,
+    "y": 0.7859,
+    "w": 0.2407,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 89,
+   "form": "wuál",
+   "gloss": "I go",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.509,
+    "y": 0.8013,
+    "w": 0.2209,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 90,
+   "form": "bél",
+   "gloss": "go, imp.",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.5084,
+    "y": 0.8119,
+    "w": 0.2053,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 91,
+   "form": "béllam",
+   "gloss": "they go",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.508,
+    "y": 0.8262,
+    "w": 0.2395,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 92,
+   "form": "wuaw",
+   "gloss": "I come",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "box": {
+    "page": 0,
+    "x": 0.509,
+    "y": 0.8369,
+    "w": 0.2289,
+    "h": 0.0125
+   }
+  },
+  {
+   "n": 93,
+   "form": "aw",
+   "gloss": "come",
+   "section": "Vocabulary of Budduma, spoken by the Inhabitants of the Islands in Lake Chad.",
+   "concepts": [
+    "COME"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.508,
+    "y": 0.8494,
+    "w": 0.2053,
+    "h": 0.0125
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Afro-Asiatic",
+   "Chadic",
+   "Biu-Mandara",
+   "North Biu-Mandara",
+   "Kotoko-Buduma",
+   "Buduma"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   0.98,
+   0.98,
+   0.98,
+   0.59
+  ],
+  "concepts": 71,
+  "excluded": [],
+  "leading": {
+   "name": "Buduma",
+   "family": "Afro-Asiatic",
+   "z": 10.22
+  },
+  "candidates": [
+   {
+    "name": "Buduma",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "Biu-Mandara",
+     "North Biu-Mandara"
+    ],
+    "z": 10.22,
+    "n": 38
+   },
+   {
+    "name": "Búdūma",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "Biu-Mandara",
+     "North Biu-Mandara"
+    ],
+    "z": 9.55,
+    "n": 37
+   },
+   {
+    "name": "Mpade",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "Biu-Mandara",
+     "North Biu-Mandara"
+    ],
+    "z": 8.77,
+    "n": 56
+   },
+   {
+    "name": "Mser",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "Biu-Mandara",
+     "North Biu-Mandara"
+    ],
+    "z": 7.19,
+    "n": 54
+   },
+   {
+    "name": "Afade",
+    "db": "Lexibank",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "Biu-Mandara",
+     "North Biu-Mandara"
+    ],
+    "z": 6.62,
+    "n": 44
+   },
+   {
+    "name": "BUDUMA",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "Biu-Mandara",
+     "North Biu-Mandara"
+    ],
+    "z": 6.28,
+    "n": 14
+   },
+   {
+    "name": "BUDUMA_2",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "Biu-Mandara",
+     "North Biu-Mandara"
+    ],
+    "z": 6.01,
+    "n": 18
+   },
+   {
+    "name": "SARWA",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "East Chadic",
+     "East Chadic A"
+    ],
+    "z": 4.8,
+    "n": 13
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "blood",
+    "form": "kí",
+    "ref": "kì",
+    "d": 0.0
+   },
+   {
+    "concept": "camel",
+    "form": "lógomí",
+    "ref": "loguəme",
+    "d": 0.0
+   },
+   {
+    "concept": "daughter",
+    "form": "díggeram",
+    "ref": "dəgəram",
+    "d": 0.0
+   },
+   {
+    "concept": "eye",
+    "form": "yíl",
+    "ref": "yəl",
+    "d": 0.0
+   },
+   {
+    "concept": "fire",
+    "form": "aw",
+    "ref": "aəw",
+    "d": 0.0
+   },
+   {
+    "concept": "head",
+    "form": "kú",
+    "ref": "kuə",
+    "d": 0.0
+   },
+   {
+    "concept": "horse",
+    "form": "bokór",
+    "ref": "bukor",
+    "d": 0.0
+   },
+   {
+    "concept": "mother",
+    "form": "yai",
+    "ref": "yi",
+    "d": 0.0
+   },
+   {
+    "concept": "no",
+    "form": "aio",
+    "ref": "a",
+    "d": 0.0
+   },
+   {
+    "concept": "woman",
+    "form": "ingerím",
+    "ref": "ngərəm",
+    "d": 0.14
+   },
+   {
+    "concept": "intestines",
+    "form": "andé",
+    "ref": "anday",
+    "d": 0.2
+   },
+   {
+    "concept": "heart",
+    "form": "gaigo",
+    "ref": "gabuə",
+    "d": 0.25
+   }
+  ]
+ },
+ "stats": {
+  "entries": 93,
+  "notes": 0,
+  "located": 93
+ },
+ "partial": null,
+ "relation": null
+}

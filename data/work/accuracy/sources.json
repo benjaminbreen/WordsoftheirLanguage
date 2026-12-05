@@ -307,5 +307,235 @@
   "n": 194,
   "sample": 19,
   "source_url": ""
+ },
+ {
+  "key": "alaguilac_brinton1887",
+  "ia": "jstor-983080",
+  "leaves": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "n": 266,
+  "sample": 15,
+  "source_url": "https://archive.org/details/jstor-983080"
+ },
+ {
+  "key": "barth_agadez1851",
+  "ia": "jstor-1798187",
+  "leaves": [
+   27,
+   28,
+   29,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   87
+  ],
+  "n": 1210,
+  "sample": 40,
+  "source_url": ""
+ },
+ {
+  "key": "brinton1898_two",
+  "ia": "jstor-983856",
+  "leaves": [
+   1,
+   3
+  ],
+  "n": 36,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "chimakum_boas1892",
+  "ia": "jstor-658768",
+  "leaves": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "n": 278,
+  "sample": 27,
+  "source_url": ""
+ },
+ {
+  "key": "grant_vancouver1857",
+  "ia": "jstor-1798380",
+  "leaves": [
+   30
+  ],
+  "n": 24,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "huetar_brinton1897",
+  "ia": "jstor-983406",
+  "leaves": [
+   2,
+   3
+  ],
+  "n": 23,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "kafir_norris1862",
+  "ia": "jstor-25228711",
+  "leaves": [
+   27,
+   28,
+   29
+  ],
+  "n": 92,
+  "sample": 15,
+  "source_url": ""
+ },
+ {
+  "key": "mangue_brinton1886",
+  "ia": "jstor-983235",
+  "leaves": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "n": 527,
+  "sample": 40,
+  "source_url": ""
+ },
+ {
+  "key": "munsee_prince1900",
+  "ia": "jstor-287720",
+  "leaves": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "n": 32,
+  "sample": 15,
+  "source_url": "https://archive.org/details/jstor-287720"
+ },
+ {
+  "key": "nanticoke_murray1792",
+  "ia": "jstor-982971",
+  "leaves": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "n": 337,
+  "sample": 33,
+  "source_url": "https://archive.org/details/jstor-982971"
+ },
+ {
+  "key": "natchez_brinton1873",
+  "ia": "jstor-981647",
+  "leaves": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "n": 421,
+  "sample": 40,
+  "source_url": ""
+ },
+ {
+  "key": "newguinea_modera1828",
+  "ia": "jstor-1797534",
+  "leaves": [
+   11,
+   12,
+   13
+  ],
+  "n": 301,
+  "sample": 30,
+  "source_url": "https://archive.org/details/jstor-1797534"
+ },
+ {
+  "key": "nuba_holroyd1839",
+  "ia": "jstor-1797720",
+  "leaves": [
+   30
+  ],
+  "n": 57,
+  "sample": 15,
+  "source_url": "https://archive.org/details/jstor-1797720"
+ },
+ {
+  "key": "tutelo_hale1883",
+  "ia": "jstor-982359",
+  "leaves": [
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "n": 279,
+  "sample": 27,
+  "source_url": "https://archive.org/details/jstor-982359"
+ },
+ {
+  "key": "xinca_brinton1885",
+  "ia": "jstor-982669",
+  "leaves": [
+   3,
+   4,
+   5
+  ],
+  "n": 231,
+  "sample": 23,
+  "source_url": "https://archive.org/details/jstor-982669"
  }
 ]

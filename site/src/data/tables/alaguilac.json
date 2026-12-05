@@ -1,0 +1,2443 @@
+{
+ "schema": 1,
+ "id": "alaguilac",
+ "wtl": "WTL-0048a",
+ "heading": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+ "headings": [
+  "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+  "Phrases in Alaguilac.",
+  "Numerals."
+ ],
+ "language": {
+  "name": "Alaguilac (Nahuatl)",
+  "glottocode": "",
+  "family": null,
+  "path": [],
+  "labels": [
+   "Alaguilac of San Augustin Acasaguastlan."
+  ]
+ },
+ "region": "North America",
+ "book": {
+  "short": "On the So-Called Alaguilac Language of Guatemala",
+  "title": "On the so-called Alaguilac Language of Guatemala.",
+  "author": "D. G. Brinton",
+  "printed": 1887,
+  "imprint": "Proceedings of the American Philosophical Society, 24, 1887, pp. 372-376 (vocabulary, phrases and numerals); article 366-377",
+  "tcp": "",
+  "cover": "alaguilac_src"
+ },
+ "provenance": {
+  "collector": "Francisco Bromowicz, from Dolores Corral",
+  "place": "San Augustin Acasaguastlan, Guatemala",
+  "heard": "1878"
+ },
+ "scan": {
+  "ia": "jstor-983080",
+  "url": "https://archive.org/details/jstor-983080",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Francisco Bromowicz obtained the words and phrases in 1878 from Dolores Corral, an Indian woman at the village of San Augustin Acasaguastlan then supposed to be one hundred years old or over, and Brinton printed them beside Nahuatl words taken from the Dictionary of Alonso de Molina (1571).",
+ "pages": [
+  {
+   "leaf": 7,
+   "w": 1531,
+   "h": 2411,
+   "sm": "/scans/alaguilac_src/0007-900.webp",
+   "lg": "/scans/alaguilac_src/0007-1800.webp"
+  },
+  {
+   "leaf": 8,
+   "w": 1531,
+   "h": 2411,
+   "sm": "/scans/alaguilac_src/0008-900.webp",
+   "lg": "/scans/alaguilac_src/0008-1800.webp"
+  },
+  {
+   "leaf": 9,
+   "w": 1531,
+   "h": 2411,
+   "sm": "/scans/alaguilac_src/0009-900.webp",
+   "lg": "/scans/alaguilac_src/0009-1800.webp"
+  },
+  {
+   "leaf": 10,
+   "w": 1531,
+   "h": 2411,
+   "sm": "/scans/alaguilac_src/0010-900.webp",
+   "lg": "/scans/alaguilac_src/0010-1800.webp"
+  },
+  {
+   "leaf": 11,
+   "w": 1531,
+   "h": 2411,
+   "sm": "/scans/alaguilac_src/0011-900.webp",
+   "lg": "/scans/alaguilac_src/0011-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "Achko",
+   "gloss": "above",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "ABOVE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1208,
+    "y": 0.4375,
+    "w": 0.1783,
+    "h": 0.0167
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "capital A as printed (first entry of the list)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 2,
+   "form": "achpoco",
+   "gloss": "much",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "MUCH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1208,
+    "y": 0.4581,
+    "w": 0.1901,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 3,
+   "form": "achtko",
+   "gloss": "monkey",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "MONKEY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1208,
+    "y": 0.4786,
+    "w": 0.2018,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 4,
+   "form": "aktakaki",
+   "gloss": "deaf",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "DEAF"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1215,
+    "y": 0.4991,
+    "w": 0.1803,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 5,
+   "form": "aschka",
+   "gloss": "day",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "DAY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1215,
+    "y": 0.5192,
+    "w": 0.1535,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 6,
+   "form": "at",
+   "gloss": "water",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1215,
+    "y": 0.5398,
+    "w": 0.1215,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 7,
+   "form": "atemet",
+   "gloss": "a louse",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "LOUSE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1221,
+    "y": 0.5599,
+    "w": 0.1927,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 8,
+   "form": "atenko",
+   "gloss": "spring, well",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 0,
+    "x": 0.1221,
+    "y": 0.5798,
+    "w": 0.7178,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 9,
+   "form": "atschi",
+   "gloss": "man (vir.)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 0,
+    "x": 0.1215,
+    "y": 0.5999,
+    "w": 0.2182,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 10,
+   "form": "checheltek",
+   "gloss": "red",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "RED"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1228,
+    "y": 0.6202,
+    "w": 0.1992,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 11,
+   "form": "cholo",
+   "gloss": "toad",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "TOAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1234,
+    "y": 0.6406,
+    "w": 0.1483,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 12,
+   "form": "chuvechka",
+   "gloss": "far",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1234,
+    "y": 0.6611,
+    "w": 0.1875,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 13,
+   "form": "culut",
+   "gloss": "a scorpion",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SCORPION"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1241,
+    "y": 0.6812,
+    "w": 0.2129,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 14,
+   "form": "echegat",
+   "gloss": "wind",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "WIND"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1248,
+    "y": 0.7019,
+    "w": 0.177,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 15,
+   "form": "este",
+   "gloss": "blood",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BLOOD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1248,
+    "y": 0.7223,
+    "w": 0.143,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 16,
+   "form": "iagak",
+   "gloss": "nose",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1241,
+    "y": 0.7438,
+    "w": 0.145,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 17,
+   "form": "ictle",
+   "gloss": "good",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1248,
+    "y": 0.7625,
+    "w": 0.1404,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 18,
+   "form": "ikschi",
+   "gloss": "foot",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1241,
+    "y": 0.7828,
+    "w": 0.1483,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 19,
+   "form": "ima",
+   "gloss": "hand",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1248,
+    "y": 0.8032,
+    "w": 0.1326,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 20,
+   "form": "imits",
+   "gloss": "leg",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "LEG"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1254,
+    "y": 0.8233,
+    "w": 0.1267,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 21,
+   "form": "imperao",
+   "gloss": "bad (Span. imperito)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 0,
+    "x": 0.1248,
+    "y": 0.8436,
+    "w": 0.3677,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 22,
+   "form": "inachtaval",
+   "gloss": "wing",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "WING"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1261,
+    "y": 0.8641,
+    "w": 0.2097,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 23,
+   "form": "inagas",
+   "gloss": "ear",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1267,
+    "y": 0.8863,
+    "w": 0.1437,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 24,
+   "form": "inenguajo",
+   "gloss": "root",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "ROOT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1274,
+    "y": 0.9054,
+    "w": 0.1953,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 25,
+   "form": "ischko",
+   "gloss": "eye",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.1147,
+    "w": 0.1513,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 26,
+   "form": "ischte",
+   "gloss": "thread (Span. pita, the thread obtained from the Manguey)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.119,
+    "y": 0.1328,
+    "w": 0.4406,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 27,
+   "form": "isoko",
+   "gloss": "nest (of a bird)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.1197,
+    "y": 0.1732,
+    "w": 0.5151,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 28,
+   "form": "istak",
+   "gloss": "white",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1203,
+    "y": 0.1937,
+    "w": 0.1585,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 29,
+   "form": "istat",
+   "gloss": "salt",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SALT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1203,
+    "y": 0.2141,
+    "w": 0.1317,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 30,
+   "form": "istet",
+   "gloss": "nail (of fingers or toes)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FINGER",
+    "NAIL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1203,
+    "y": 0.2342,
+    "w": 0.5229,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 31,
+   "form": "isutschio",
+   "gloss": "flower",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FLOWER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1203,
+    "y": 0.2547,
+    "w": 0.2101,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 32,
+   "form": "itckses",
+   "gloss": "egg",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "EGG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1197,
+    "y": 0.2767,
+    "w": 0.1572,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 33,
+   "form": "iti",
+   "gloss": "mouth",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1203,
+    "y": 0.3153,
+    "w": 0.1369,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 34,
+   "form": "itscha",
+   "gloss": "house",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.3557,
+    "w": 0.1715,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 35,
+   "form": "itschkat",
+   "gloss": "cotton",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "COTTON"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.3764,
+    "w": 0.2042,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 36,
+   "form": "itsulteko-kali",
+   "gloss": "roof",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "ROOF"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.3961,
+    "w": 0.2355,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 37,
+   "form": "kaits",
+   "gloss": "shoes",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.437,
+    "w": 0.1565,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 38,
+   "form": "kiskuetspal",
+   "gloss": "iguana",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "IGUANA"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.4571,
+    "w": 0.246,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 39,
+   "form": "koehko",
+   "gloss": "horn",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "HORN (ANATOMY)"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.4772,
+    "w": 0.1741,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 40,
+   "form": "koets",
+   "gloss": "naguas (skirt)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.4978,
+    "w": 0.5282,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 41,
+   "form": "kot",
+   "gloss": "tree",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1223,
+    "y": 0.5179,
+    "w": 0.1199,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 42,
+   "form": "kotoschte",
+   "gloss": "skin, leather",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.5384,
+    "w": 0.5732,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 43,
+   "form": "kott",
+   "gloss": "firewood",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FIREWOOD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.5587,
+    "w": 0.1846,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 44,
+   "form": "kuat",
+   "gloss": "snake",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SNAKE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1223,
+    "y": 0.579,
+    "w": 0.1532,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 45,
+   "form": "kujol",
+   "gloss": "jakal, coyote",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.5992,
+    "w": 0.2421,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 46,
+   "form": "kumit",
+   "gloss": "pot, jar (olla)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.6195,
+    "w": 0.5366,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 47,
+   "form": "kusti",
+   "gloss": "yellow",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "YELLOW"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1223,
+    "y": 0.64,
+    "w": 0.1676,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 48,
+   "form": "meste",
+   "gloss": "moon",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1223,
+    "y": 0.6618,
+    "w": 0.165,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 49,
+   "form": "metat",
+   "gloss": "metate",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.1223,
+    "y": 0.6809,
+    "w": 0.1787,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 50,
+   "form": "mischte",
+   "gloss": "clouds",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "CLOUD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.7008,
+    "w": 0.1983,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 51,
+   "form": "misto",
+   "gloss": "cat",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "CAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.7217,
+    "w": 0.1349,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 52,
+   "form": "munantse",
+   "gloss": "mother",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.742,
+    "w": 0.227,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 53,
+   "form": "muss",
+   "gloss": "fire",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.7638,
+    "w": 0.131,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 54,
+   "form": "musta",
+   "gloss": "to-morrow",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "TOMORROW"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1216,
+    "y": 0.7827,
+    "w": 0.2244,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 55,
+   "form": "mutuchtsé",
+   "gloss": "squirrel",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SQUIRREL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.8024,
+    "w": 0.2447,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 56,
+   "form": "mutsungal",
+   "gloss": "hair",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "HAIR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.121,
+    "y": 0.8225,
+    "w": 0.2035,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 57,
+   "form": "nagat",
+   "gloss": "flesh, meat",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 1,
+    "x": 0.1197,
+    "y": 0.8433,
+    "w": 0.2244,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 58,
+   "form": "nekte",
+   "gloss": "sweet",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SWEET"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1197,
+    "y": 0.864,
+    "w": 0.165,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 59,
+   "form": "neschta",
+   "gloss": "ashes",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "ASH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1203,
+    "y": 0.8839,
+    "w": 0.1839,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 60,
+   "form": "niamigi",
+   "gloss": "thirsty",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "THIRSTY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1203,
+    "y": 0.9046,
+    "w": 0.2029,
+    "h": 0.02
+   }
+  },
+  {
+   "n": 61,
+   "form": "nimikukua",
+   "gloss": "sick",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SICK"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1155,
+    "y": 0.1196,
+    "w": 0.2046,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 62,
+   "form": "notapetschko",
+   "gloss": "bed",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BED"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1162,
+    "y": 0.1397,
+    "w": 0.23,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 63,
+   "form": "numitschi",
+   "gloss": "fish",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FISH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1162,
+    "y": 0.16,
+    "w": 0.1889,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 64,
+   "form": "numpa",
+   "gloss": "near",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "NEAR"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1175,
+    "y": 0.182,
+    "w": 0.1641,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 65,
+   "form": "nupiltsi",
+   "gloss": "son",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SON"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1182,
+    "y": 0.2026,
+    "w": 0.166,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 66,
+   "form": "nusiguapiltsi",
+   "gloss": "daughter",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "DAUGHTER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1175,
+    "y": 0.221,
+    "w": 0.7656,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 67,
+   "form": "pallo",
+   "gloss": "dog (Spanish, perro)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1182,
+    "y": 0.2617,
+    "w": 0.3359,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 68,
+   "form": "piltzinte",
+   "gloss": "child",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "CHILD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.2818,
+    "w": 0.1922,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 69,
+   "form": "pisti",
+   "gloss": "hungry",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.3025,
+    "w": 0.1758,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 70,
+   "form": "pittatsi",
+   "gloss": "father",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.3224,
+    "w": 0.1889,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 71,
+   "form": "pokte",
+   "gloss": "smoke",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SMOKE (INHALE)"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.3427,
+    "w": 0.1719,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 72,
+   "form": "puran",
+   "gloss": "plantain (Spanish, platano)",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.3629,
+    "w": 0.4201,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 73,
+   "form": "sachti",
+   "gloss": "wax",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1201,
+    "y": 0.3853,
+    "w": 0.1543,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 74,
+   "form": "sagat",
+   "gloss": "leaf of a tree",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.4039,
+    "w": 0.6794,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 75,
+   "form": "sajuli",
+   "gloss": "a mosquito",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "MOSQUITO"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1201,
+    "y": 0.4238,
+    "w": 0.2281,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 76,
+   "form": "schali",
+   "gloss": "sand",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SAND"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1201,
+    "y": 0.4442,
+    "w": 0.1556,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 77,
+   "form": "schigal",
+   "gloss": "jicaro",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1208,
+    "y": 0.4647,
+    "w": 0.1804,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 78,
+   "form": "schinamit",
+   "gloss": "town",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "TOWN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1201,
+    "y": 0.4854,
+    "w": 0.2033,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 79,
+   "form": "schuguscho",
+   "gloss": "sour",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SOUR"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.5068,
+    "w": 0.2183,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 80,
+   "form": "schupanta",
+   "gloss": "rain",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.5257,
+    "w": 0.1967,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 81,
+   "form": "schuschuk",
+   "gloss": "green",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "GREEN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.5478,
+    "w": 0.2183,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 82,
+   "form": "sesek",
+   "gloss": "cool",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1201,
+    "y": 0.5661,
+    "w": 0.1438,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 83,
+   "form": "sigwat",
+   "gloss": "woman",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.5881,
+    "w": 0.1935,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 84,
+   "form": "sinti",
+   "gloss": "maize",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "MAIZE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.6063,
+    "w": 0.1549,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 85,
+   "form": "soguitz",
+   "gloss": "mud",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "MUD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.6269,
+    "w": 0.17,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 86,
+   "form": "tali",
+   "gloss": "earth, ground",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.647,
+    "w": 0.234,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 87,
+   "form": "taloa",
+   "gloss": "yesterday",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "YESTERDAY"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.6675,
+    "w": 0.2072,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 88,
+   "form": "taschi",
+   "gloss": "tortilla",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.6878,
+    "w": 0.185,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 89,
+   "form": "tecumat",
+   "gloss": "calabash",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "CALABASH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.7084,
+    "w": 0.2261,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 90,
+   "form": "tekpe",
+   "gloss": "flea",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "FLEA"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.7287,
+    "w": 0.1373,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 91,
+   "form": "temesch",
+   "gloss": "lime",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "LIME (FRUIT)"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.7484,
+    "w": 0.1784,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 92,
+   "form": "teng-uej",
+   "gloss": "very big",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BIG"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.7691,
+    "w": 0.2222,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 93,
+   "form": "tepitschi",
+   "gloss": "little",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.7892,
+    "w": 0.1928,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 94,
+   "form": "tepitschil",
+   "gloss": "grown-up child",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1188,
+    "y": 0.8094,
+    "w": 0.5605,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 95,
+   "form": "teschuste",
+   "gloss": "coal of fire",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 2,
+    "x": 0.1195,
+    "y": 0.8291,
+    "w": 0.6749,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 96,
+   "form": "tet",
+   "gloss": "stone",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1201,
+    "y": 0.8508,
+    "w": 0.1295,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 97,
+   "form": "tiltek",
+   "gloss": "black",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1201,
+    "y": 0.8707,
+    "w": 0.1615,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 98,
+   "form": "timaga",
+   "gloss": "bat",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BAT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1201,
+    "y": 0.8915,
+    "w": 0.1523,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 99,
+   "form": "temutalpa",
+   "gloss": "a bee",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BEE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1214,
+    "y": 0.911,
+    "w": 0.2105,
+    "h": 0.0204
+   }
+  },
+  {
+   "n": 100,
+   "form": "teng-totonki",
+   "gloss": "very warm",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "WARM"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.1229,
+    "w": 0.612,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 101,
+   "form": "tepitschi",
+   "gloss": "small",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.1412,
+    "w": 0.1979,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 102,
+   "form": "totonki",
+   "gloss": "warm",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "WARM"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.1634,
+    "w": 0.1829,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 103,
+   "form": "tschikaguaste",
+   "gloss": "comb",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "COMB"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1176,
+    "y": 0.182,
+    "w": 0.5963,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 104,
+   "form": "tschitschik",
+   "gloss": "bitter",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BITTER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.2024,
+    "w": 0.2266,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 105,
+   "form": "tsigat",
+   "gloss": "an ant",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "ANT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.2223,
+    "w": 0.1737,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 106,
+   "form": "tuschte",
+   "gloss": "rabbit",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "RABBIT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.2426,
+    "w": 0.1881,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 107,
+   "form": "tutuli",
+   "gloss": "a chicken",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "CHICKEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.2629,
+    "w": 0.2077,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 108,
+   "form": "tutumuschti",
+   "gloss": "ear of corn",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 3,
+    "x": 0.1176,
+    "y": 0.2835,
+    "w": 0.7622,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 109,
+   "form": "uchte",
+   "gloss": "path, road",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.3241,
+    "w": 0.2149,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 110,
+   "form": "uej",
+   "gloss": "big",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BIG"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.3446,
+    "w": 0.1045,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 111,
+   "form": "uiste",
+   "gloss": "thorn",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "THORN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1195,
+    "y": 0.365,
+    "w": 0.1522,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 112,
+   "form": "umasat",
+   "gloss": "deer",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "DEER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.3857,
+    "w": 0.1646,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 113,
+   "form": "umit",
+   "gloss": "bone",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BONE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.4056,
+    "w": 0.1417,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 114,
+   "form": "unka",
+   "gloss": "to-day",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 3,
+    "x": 0.1195,
+    "y": 0.4259,
+    "w": 0.162,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 115,
+   "form": "tsotsogal",
+   "gloss": "water pitcher",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.4458,
+    "w": 0.582,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 116,
+   "form": "tsunteko",
+   "gloss": "head",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.4664,
+    "w": 0.1881,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 117,
+   "form": "tuak",
+   "gloss": "night",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "NIGHT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.4869,
+    "w": 0.147,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 118,
+   "form": "tucha",
+   "gloss": "leaf of maize",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.5066,
+    "w": 0.5676,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 119,
+   "form": "tutot",
+   "gloss": "bird",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "BIRD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1189,
+    "y": 0.528,
+    "w": 0.1404,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 120,
+   "form": "tugat",
+   "gloss": "a spider",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SPIDER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.5479,
+    "w": 0.1875,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 121,
+   "form": "tun",
+   "gloss": "sun",
+   "section": "Comparative Vocabulary of the Alaguilac and Nahuatl.",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1182,
+    "y": 0.5698,
+    "w": 0.1143,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 122,
+   "form": "Unka at",
+   "gloss": "there is water",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2547,
+    "y": 0.6986,
+    "w": 0.2913,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 123,
+   "form": "Akten at",
+   "gloss": "there is no water",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2502,
+    "y": 0.719,
+    "w": 0.3396,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 124,
+   "form": "Schiwaka",
+   "gloss": "come here",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2515,
+    "y": 0.7403,
+    "w": 0.2619,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 125,
+   "form": "Kapatia",
+   "gloss": "Where goest thou?",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2502,
+    "y": 0.759,
+    "w": 0.3488,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 126,
+   "form": "Schuiesmaga muss",
+   "gloss": "Give me some fire",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2502,
+    "y": 0.7808,
+    "w": 0.4605,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 127,
+   "form": "Qualiga taschi",
+   "gloss": "Bring tortillas",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2528,
+    "y": 0.8013,
+    "w": 0.3697,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 128,
+   "form": "Qualiga se plato",
+   "gloss": "Take the plate",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2528,
+    "y": 0.8214,
+    "w": 0.3906,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 129,
+   "form": "Queschki que tscho",
+   "gloss": "How much is it?",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2528,
+    "y": 0.8401,
+    "w": 0.4422,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 130,
+   "form": "Kalen-it agua",
+   "gloss": "I want to eat",
+   "section": "Phrases in Alaguilac.",
+   "box": {
+    "page": 3,
+    "x": 0.2502,
+    "y": 0.861,
+    "w": 0.3488,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 131,
+   "form": "Schitagua",
+   "gloss": "Eat",
+   "section": "Phrases in Alaguilac.",
+   "concepts": [
+    "EAT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.2508,
+    "y": 0.8828,
+    "w": 0.192,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 132,
+   "form": "se",
+   "gloss": "1.",
+   "section": "Numerals.",
+   "concepts": [
+    "ONE"
+   ]
+  },
+  {
+   "n": 133,
+   "form": "umi",
+   "gloss": "2.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWO"
+   ]
+  },
+  {
+   "n": 134,
+   "form": "jei",
+   "gloss": "3.",
+   "section": "Numerals.",
+   "concepts": [
+    "THREE"
+   ]
+  },
+  {
+   "n": 135,
+   "form": "nagui",
+   "gloss": "4.",
+   "section": "Numerals.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2491,
+    "y": 0.2439,
+    "w": 0.1067,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 136,
+   "form": "makuil",
+   "gloss": "5.",
+   "section": "Numerals.",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2484,
+    "y": 0.2626,
+    "w": 0.1218,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 137,
+   "form": "tschikuasi",
+   "gloss": "6.",
+   "section": "Numerals.",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2491,
+    "y": 0.2827,
+    "w": 0.1596,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 138,
+   "form": "tschikume",
+   "gloss": "7.",
+   "section": "Numerals.",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2491,
+    "y": 0.303,
+    "w": 0.4732,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 139,
+   "form": "tschikwei",
+   "gloss": "8.",
+   "section": "Numerals.",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2491,
+    "y": 0.3234,
+    "w": 0.1524,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 140,
+   "form": "matakticumi",
+   "gloss": "9.",
+   "section": "Numerals.",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2497,
+    "y": 0.3439,
+    "w": 0.4908,
+    "h": 0.0161
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "Brinton comments that this is probably the word for twelve given in place of nine",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 141,
+   "form": "matakti",
+   "gloss": "10.",
+   "section": "Numerals.",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2373,
+    "y": 0.3638,
+    "w": 0.1446,
+    "h": 0.0161
+   }
+  },
+  {
+   "n": 142,
+   "form": "sempual",
+   "gloss": "20.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWENTY"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2366,
+    "y": 0.3856,
+    "w": 0.1492,
+    "h": 0.0161
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Uto-Aztecan",
+   "Southern Uto-Aztecan",
+   "Corachol-Aztecan",
+   "Aztec",
+   "Eastern Nahuatl"
+  ],
+  "support": [
+   0.93,
+   0.93,
+   0.93,
+   0.92,
+   0.51
+  ],
+  "concepts": 102,
+  "excluded": [],
+  "leading": {
+   "name": "Nahuatl (Sierra de Zacapoaxtla variety)",
+   "family": "Uto-Aztecan",
+   "z": 18.79
+  },
+  "candidates": [
+   {
+    "name": "Nahuatl (Sierra de Zacapoaxtla variety)",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 18.79,
+    "n": 83
+   },
+   {
+    "name": "Pipil",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 13.5,
+    "n": 43
+   },
+   {
+    "name": "Zacapoaxtla Nahuatl",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 13.2,
+    "n": 43
+   },
+   {
+    "name": "Tetelcingo Nahuatl",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 12.92,
+    "n": 42
+   },
+   {
+    "name": "Classical Nahuatl",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 12.49,
+    "n": 43
+   },
+   {
+    "name": "Pipil",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 11.56,
+    "n": 37
+   },
+   {
+    "name": "Tetelcingo Mexicano",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 11.3,
+    "n": 37
+   },
+   {
+    "name": "Tetelcingo Nahuatl",
+    "db": "Lexibank",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 11.11,
+    "n": 36
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "black",
+    "form": "tiltek",
+    "ref": "til-ti-k",
+    "d": 0.0
+   },
+   {
+    "concept": "blood",
+    "form": "este",
+    "ref": "es-ti",
+    "d": 0.0
+   },
+   {
+    "concept": "bone",
+    "form": "umit",
+    "ref": "omi-t",
+    "d": 0.0
+   },
+   {
+    "concept": "cloud",
+    "form": "mischte",
+    "ref": "miš-ti",
+    "d": 0.0
+   },
+   {
+    "concept": "ear",
+    "form": "inagas",
+    "ref": "i-nakas",
+    "d": 0.0
+   },
+   {
+    "concept": "five",
+    "form": "makuil",
+    "ref": "ma-kʷi-l",
+    "d": 0.0
+   },
+   {
+    "concept": "one",
+    "form": "se",
+    "ref": "se",
+    "d": 0.0
+   },
+   {
+    "concept": "salt",
+    "form": "istat",
+    "ref": "ista-t",
+    "d": 0.0
+   },
+   {
+    "concept": "spider",
+    "form": "tugat",
+    "ref": "toka-t",
+    "d": 0.0
+   },
+   {
+    "concept": "ten",
+    "form": "matakti",
+    "ref": "mah-takti",
+    "d": 0.0
+   },
+   {
+    "concept": "tomorrow",
+    "form": "musta",
+    "ref": "mosta",
+    "d": 0.0
+   },
+   {
+    "concept": "two",
+    "form": "umi",
+    "ref": "ome",
+    "d": 0.0
+   }
+  ]
+ },
+ "stats": {
+  "entries": 142,
+  "notes": 2,
+  "located": 139
+ },
+ "partial": null,
+ "relation": null
+}

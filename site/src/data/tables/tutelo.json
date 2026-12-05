@@ -1,0 +1,4854 @@
+{
+ "schema": 1,
+ "id": "tutelo",
+ "wtl": "WTL-0052",
+ "heading": "VOCABULARY.",
+ "headings": [
+  "VOCABULARY."
+ ],
+ "language": {
+  "name": "Tutelo",
+  "glottocode": "tute1247",
+  "family": "Siouan",
+  "path": [
+   "Siouan",
+   "Ohio Valley Siouan"
+  ],
+  "labels": [
+   "Tutelo."
+  ]
+ },
+ "region": "North America",
+ "book": {
+  "short": "The Tutelo Tribe and Language",
+  "title": "The Tutelo Tribe and Language",
+  "author": "Horatio Hale",
+  "printed": 1883,
+  "imprint": "Proceedings of the American Philosophical Society, 21, 1883, pp. 36-45 (vocabulary); article 1-47",
+  "tcp": "",
+  "cover": "tutelo"
+ },
+ "provenance": {
+  "collector": "Horatio Hale",
+  "place": "Six Nations Reserve on the Grand River, near Brantford, Ontario",
+  "heard": "1870–83"
+ },
+ "scan": {
+  "ia": "jstor-982359",
+  "url": "https://archive.org/details/jstor-982359",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Hale took down the words on the Six Nations Reserve on the Grand River, first from Nikonha in 1870 and later from a Tutelo chief of mixed descent and his aunt, and printed them beside Dakota and Hidatsa words taken from the dictionaries of Riggs and Matthews.",
+ "pages": [
+  {
+   "leaf": 37,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0037-900.webp",
+   "lg": "/scans/tutelo/0037-1800.webp"
+  },
+  {
+   "leaf": 38,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0038-900.webp",
+   "lg": "/scans/tutelo/0038-1800.webp"
+  },
+  {
+   "leaf": 39,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0039-900.webp",
+   "lg": "/scans/tutelo/0039-1800.webp"
+  },
+  {
+   "leaf": 40,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0040-900.webp",
+   "lg": "/scans/tutelo/0040-1800.webp"
+  },
+  {
+   "leaf": 41,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0041-900.webp",
+   "lg": "/scans/tutelo/0041-1800.webp"
+  },
+  {
+   "leaf": 42,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0042-900.webp",
+   "lg": "/scans/tutelo/0042-1800.webp"
+  },
+  {
+   "leaf": 43,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0043-900.webp",
+   "lg": "/scans/tutelo/0043-1800.webp"
+  },
+  {
+   "leaf": 44,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0044-900.webp",
+   "lg": "/scans/tutelo/0044-1800.webp"
+  },
+  {
+   "leaf": 45,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0045-900.webp",
+   "lg": "/scans/tutelo/0045-1800.webp"
+  },
+  {
+   "leaf": 46,
+   "w": 3133,
+   "h": 4874,
+   "sm": "/scans/tutelo/0046-900.webp",
+   "lg": "/scans/tutelo/0046-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "inī, enī, inīna",
+   "gloss": "Alive",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 0,
+    "x": 0.127,
+    "y": 0.5659,
+    "w": 0.2968,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 2,
+   "form": "hūk, hōk, okahōk",
+   "gloss": "All",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ALL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.127,
+    "y": 0.5826,
+    "w": 0.4306,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 3,
+   "form": "nigás",
+   "gloss": "And",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 0,
+    "x": 0.1283,
+    "y": 0.6001,
+    "w": 0.21,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 4,
+   "form": "hiçto (N) histo",
+   "gloss": "Arm",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ARM"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1277,
+    "y": 0.634,
+    "w": 0.301,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 5,
+   "form": "mañksīi; māñkōi (N)",
+   "gloss": "Arrow",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ARROW"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1274,
+    "y": 0.6515,
+    "w": 0.4737,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 6,
+   "form": "alapōk",
+   "gloss": "Ashes",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ASH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1283,
+    "y": 0.6686,
+    "w": 0.2257,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 7,
+   "form": "watemai; tomīn",
+   "gloss": "Aunt",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "AUNT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1277,
+    "y": 0.6857,
+    "w": 0.4379,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 8,
+   "form": "tāñyi, tä'i",
+   "gloss": "Autumn",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "AUTUMN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1286,
+    "y": 0.7033,
+    "w": 0.2569,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 9,
+   "form": "kiklēse",
+   "gloss": "Awake",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "AWAKE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1289,
+    "y": 0.7208,
+    "w": 0.2269,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 10,
+   "form": "nisēp (N), hisēpi, hisép",
+   "gloss": "Axe",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "AXE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1289,
+    "y": 0.7378,
+    "w": 0.3275,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 11,
+   "form": "okāyek (N) okāyik, ukāyik",
+   "gloss": "Bad",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1283,
+    "y": 0.7723,
+    "w": 0.3514,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 12,
+   "form": "mañksūi",
+   "gloss": "Bag",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BAG"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1286,
+    "y": 0.808,
+    "w": 0.2429,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 13,
+   "form": "tapi",
+   "gloss": "Ball",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BALL"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1289,
+    "y": 0.8239,
+    "w": 0.1957,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 14,
+   "form": "qāpi; yohiñk",
+   "gloss": "Berk (n)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 0,
+    "x": 0.1302,
+    "y": 0.8423,
+    "w": 0.2866,
+    "h": 0.0137
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss printed \"Berk\", for Bark (alphabetical position; Dakota column has the word for bark)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 15,
+   "form": "mūnti (N) mōnti, moñdi",
+   "gloss": "Bear",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BEAR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1296,
+    "y": 0.8584,
+    "w": 0.3268,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 16,
+   "form": "watai",
+   "gloss": "Beads",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BEAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1296,
+    "y": 0.8928,
+    "w": 0.2135,
+    "h": 0.0137
+   }
+  },
+  {
+   "n": 17,
+   "form": "yāop (N) munaqka",
+   "gloss": "Beaver",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BEAVER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1224,
+    "y": 0.1454,
+    "w": 0.4172,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 18,
+   "form": "yēhī; istihiōi",
+   "gloss": "Beard",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BEARD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1221,
+    "y": 0.1625,
+    "w": 0.2915,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 19,
+   "form": "sāsi",
+   "gloss": "Bed",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BED"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1246,
+    "y": 0.1968,
+    "w": 0.1935,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 20,
+   "form": "oyándise",
+   "gloss": "Beg",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BEG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1243,
+    "y": 0.2155,
+    "w": 0.2439,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 21,
+   "form": "māyīñk",
+   "gloss": "Bird",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BIRD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1237,
+    "y": 0.2311,
+    "w": 0.2363,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 22,
+   "form": "mayeñgiéqta",
+   "gloss": "Bird's nest",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.124,
+    "y": 0.2493,
+    "w": 0.4214,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "a comma is printed after the form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 23,
+   "form": "latkūsisel",
+   "gloss": "Bite off (to)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.1233,
+    "y": 0.2673,
+    "w": 0.4243,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "a comma is printed after the form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 24,
+   "form": "asépi, asùp (N)",
+   "gloss": "Black",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1233,
+    "y": 0.2828,
+    "w": 0.3042,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 25,
+   "form": "wāyī (N)",
+   "gloss": "Blood",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BLOOD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1237,
+    "y": 0.3,
+    "w": 0.2468,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 26,
+   "form": "asōti",
+   "gloss": "Blue",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BLUE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1246,
+    "y": 0.317,
+    "w": 0.2047,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 27,
+   "form": "tēsi; yūqtéki",
+   "gloss": "Body",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BODY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1243,
+    "y": 0.3356,
+    "w": 0.2848,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 28,
+   "form": "hīehā",
+   "gloss": "Boil (to)",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BOIL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1246,
+    "y": 0.37,
+    "w": 0.2123,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 29,
+   "form": "wahōi, wahūi",
+   "gloss": "Bone",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BONE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1246,
+    "y": 0.3858,
+    "w": 0.2934,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 30,
+   "form": "minagi",
+   "gloss": "Book",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BOOK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1246,
+    "y": 0.4028,
+    "w": 0.2257,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 31,
+   "form": "wakasīk (N); gutskai; waitiwa",
+   "gloss": "Boy",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BOY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1249,
+    "y": 0.4215,
+    "w": 0.3544,
+    "h": 0.0143,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: guts-kai",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 32,
+   "form": "inōsīk, inōsek (N)",
+   "gloss": "Bow (n)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.1256,
+    "y": 0.4556,
+    "w": 0.7371,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 33,
+   "form": "wasōti, wasūt",
+   "gloss": "Brain",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BRAIN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1268,
+    "y": 0.4715,
+    "w": 0.2934,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 34,
+   "form": "wagesākwāi, wāksākpāi",
+   "gloss": "Bread",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BREAD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1265,
+    "y": 0.4885,
+    "w": 0.3528,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: wāk-sākpāi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 35,
+   "form": "lakatkūsisel",
+   "gloss": "Break (to) with foot",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.2743,
+    "y": 0.5405,
+    "w": 0.2736,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 36,
+   "form": "niwāgenúmpai (N) iñginumbai",
+   "gloss": "Brother",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BROTHER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1278,
+    "y": 0.5574,
+    "w": 0.3547,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 37,
+   "form": "witañsk; wital; wahīik",
+   "gloss": "Brother, elder (my)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.2759,
+    "y": 0.6105,
+    "w": 0.2034,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: wa-hīik",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 38,
+   "form": "wisuñtk, minōn",
+   "gloss": "Brother, younger (my)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.1351,
+    "y": 0.659,
+    "w": 0.437,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 39,
+   "form": "iap; mampañdahkai",
+   "gloss": "Buffalo",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BUFFALO"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1272,
+    "y": 0.6758,
+    "w": 0.4843,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 40,
+   "form": "inausíngā",
+   "gloss": "Burn (v. a.)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.1268,
+    "y": 0.6928,
+    "w": 0.4744,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 41,
+   "form": "sùntése",
+   "gloss": "Bury",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BURY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1272,
+    "y": 0.7102,
+    "w": 0.2292,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 42,
+   "form": "mi",
+   "gloss": "But",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BUT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1278,
+    "y": 0.7448,
+    "w": 0.3515,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 43,
+   "form": "kilomīha; wāglumihínta",
+   "gloss": "Buy",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "BUY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1278,
+    "y": 0.7448,
+    "w": 0.3515,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: wāglu-mihínta",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 44,
+   "form": "kikōha; gelāki",
+   "gloss": "Call (v. a.)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.1323,
+    "y": 0.7965,
+    "w": 0.3042,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 45,
+   "form": "miñkolhāpi, meñkolahāpi",
+   "gloss": "Canoe",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CANOE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.131,
+    "y": 0.8125,
+    "w": 0.3467,
+    "h": 0.0143,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: meñ-kolahāpi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 46,
+   "form": "pūs (N) (i. e. puss)",
+   "gloss": "Cat",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1307,
+    "y": 0.8602,
+    "w": 0.5337,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 47,
+   "form": "konta",
+   "gloss": "Cause (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 1,
+    "x": 0.1307,
+    "y": 0.8957,
+    "w": 0.2117,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 48,
+   "form": "ùkstéh",
+   "gloss": "Cheek",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CHEEK"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1328,
+    "y": 0.1365,
+    "w": 0.2231,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 49,
+   "form": "yosañkrota",
+   "gloss": "Cherry",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CHERRY"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.2786,
+    "y": 0.1546,
+    "w": 0.4826,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 50,
+   "form": "wakasīk; wāgotskāi (see small)",
+   "gloss": "Child",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CHILD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1328,
+    "y": 0.1707,
+    "w": 0.3304,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: wāgots-kāi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 51,
+   "form": "lakasāse",
+   "gloss": "Chop (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.1331,
+    "y": 0.2068,
+    "w": 0.2391,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 52,
+   "form": "mampamasawohōka",
+   "gloss": "Churn (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.1325,
+    "y": 0.2243,
+    "w": 0.4175,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 53,
+   "form": "oluskēse",
+   "gloss": "Claw",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CLAW"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1328,
+    "y": 0.24,
+    "w": 0.2394,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 54,
+   "form": "maqōsi (N)",
+   "gloss": "Cloud",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CLOUD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1325,
+    "y": 0.257,
+    "w": 0.2636,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 55,
+   "form": "yehēti",
+   "gloss": "Club",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CLUB"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1325,
+    "y": 0.2743,
+    "w": 0.2174,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 56,
+   "form": "sanī",
+   "gloss": "Cold",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "COLD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1331,
+    "y": 0.2916,
+    "w": 0.1969,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 57,
+   "form": "yahūa, howa, hī",
+   "gloss": "Come",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "COME"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1318,
+    "y": 0.3094,
+    "w": 0.4044,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 58,
+   "form": "penihēi",
+   "gloss": "Copper",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "COPPER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1321,
+    "y": 0.3273,
+    "w": 0.2292,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 59,
+   "form": "yilanāha",
+   "gloss": "Count (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.1328,
+    "y": 0.3447,
+    "w": 0.2419,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 60,
+   "form": "hohnùñk",
+   "gloss": "Cranberry",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.1328,
+    "y": 0.3618,
+    "w": 0.2458,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 61,
+   "form": "kainstākai",
+   "gloss": "Crane",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "CRANE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1331,
+    "y": 0.3775,
+    "w": 0.2579,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 62,
+   "form": "kāhi",
+   "gloss": "Crow (n)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.1334,
+    "y": 0.3962,
+    "w": 0.2008,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 63,
+   "form": "qāqise",
+   "gloss": "Cry (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.1321,
+    "y": 0.4132,
+    "w": 0.2193,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 64,
+   "form": "lakatkōsa",
+   "gloss": "Cut (v) with knife",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.278,
+    "y": 0.4467,
+    "w": 0.2726,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 65,
+   "form": "wagitçi (N), ketçi",
+   "gloss": "Dance (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.1302,
+    "y": 0.479,
+    "w": 0.4194,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 66,
+   "form": "usīhaa, ohsīha",
+   "gloss": "Darkness",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "DARKNESS"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1305,
+    "y": 0.4948,
+    "w": 0.3023,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 67,
+   "form": "witēka (N), wiohañke, miohañk",
+   "gloss": "Daughter (my)",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "DAUGHTER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1305,
+    "y": 0.5133,
+    "w": 0.3371,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: wi-ohañke",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 68,
+   "form": "nahambe, nahamp, nahañpe",
+   "gloss": "Day",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "DAY"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1312,
+    "y": 0.5476,
+    "w": 0.3485,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 69,
+   "form": "tē, tēka",
+   "gloss": "Dead",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "DEAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1312,
+    "y": 0.5807,
+    "w": 0.2368,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 70,
+   "form": "witāi",
+   "gloss": "Deer",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "DEER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1309,
+    "y": 0.598,
+    "w": 0.2113,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 71,
+   "form": "māmpā isī",
+   "gloss": "Devil (evil spirit)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.2799,
+    "y": 0.6349,
+    "w": 0.3278,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 72,
+   "form": "tē (N), tēolāha",
+   "gloss": "Die",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "DIE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1305,
+    "y": 0.6495,
+    "w": 0.3064,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 73,
+   "form": "tçoñg (N) tçoñgo tçoñki, tçoñk",
+   "gloss": "Dog",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "DOG"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1309,
+    "y": 0.6681,
+    "w": 0.3508,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "no comma printed between tçoñgo and tçoñki (line break)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 74,
+   "form": "lākpē, lapēta",
+   "gloss": "Drink (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 2,
+    "x": 0.1312,
+    "y": 0.7026,
+    "w": 0.2895,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 75,
+   "form": "īçtai (N), heistañ, manēasēi (see Goose)",
+   "gloss": "Duck",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "DUCK"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1321,
+    "y": 0.7187,
+    "w": 0.3495,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 76,
+   "form": "naqōq (N), nahūh",
+   "gloss": "Ear",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1321,
+    "y": 0.7866,
+    "w": 0.511,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 77,
+   "form": "amāni, amāi",
+   "gloss": "Earth",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "EARTH (SOIL)"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1318,
+    "y": 0.8033,
+    "w": 0.2834,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 78,
+   "form": "lūti",
+   "gloss": "Eat",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "EAT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1328,
+    "y": 0.8204,
+    "w": 0.1953,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 79,
+   "form": "mayiñk pōs (see Bird)",
+   "gloss": "Egg",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "EGG"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1331,
+    "y": 0.8389,
+    "w": 0.323,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 80,
+   "form": "pālán (N) palāni, palāli",
+   "gloss": "Eight",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1334,
+    "y": 0.8727,
+    "w": 0.3501,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 81,
+   "form": "agepalāli, akipalāni",
+   "gloss": "Eighteen",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "EIGHTEEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.131,
+    "y": 0.137,
+    "w": 0.4992,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 82,
+   "form": "agenosai, akinosai",
+   "gloss": "Eleven",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ELEVEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1304,
+    "y": 0.1526,
+    "w": 0.4992,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 83,
+   "form": "osihitewa (see Darkness, Night)",
+   "gloss": "Evening",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "EVENING"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1297,
+    "y": 0.171,
+    "w": 0.3578,
+    "h": 0.0151,
+    "approx": true
+   }
+  },
+  {
+   "n": 84,
+   "form": "tasūi, tasūye (N) (mentasūi, my e.)",
+   "gloss": "Eye",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1301,
+    "y": 0.2055,
+    "w": 0.3339,
+    "h": 0.0151,
+    "approx": true
+   }
+  },
+  {
+   "n": 85,
+   "form": "talūkna; tarūbna (mentalōken, my f.)",
+   "gloss": "Face",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FACE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1294,
+    "y": 0.2523,
+    "w": 0.3329,
+    "h": 0.0151,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "the letters \"ta\" in mentalōken are damaged in the print",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 86,
+   "form": "eāti; tāt (N); yāt (N)",
+   "gloss": "Father",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1266,
+    "y": 0.2865,
+    "w": 0.3971,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 87,
+   "form": "agegīsai, akekisāi",
+   "gloss": "Fifteen",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FIFTEEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1269,
+    "y": 0.3046,
+    "w": 0.4823,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 88,
+   "form": "hāk (see Hand)",
+   "gloss": "Finger",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FINGER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1269,
+    "y": 0.3219,
+    "w": 0.3134,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 89,
+   "form": "tsutsāki, tçutçāg",
+   "gloss": "Finger-nails",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 3,
+    "x": 0.1282,
+    "y": 0.3402,
+    "w": 0.6556,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 90,
+   "form": "pītç (N) pēti, pētç",
+   "gloss": "Fire",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1275,
+    "y": 0.3552,
+    "w": 0.4095,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 91,
+   "form": "wihoi (N)",
+   "gloss": "Fish",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FISH"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1269,
+    "y": 0.3722,
+    "w": 0.255,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 92,
+   "form": "kasā (N) kisē, kisañ, kisāhi, kisāháñi",
+   "gloss": "Five",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1278,
+    "y": 0.3895,
+    "w": 0.3565,
+    "h": 0.0151,
+    "approx": true
+   }
+  },
+  {
+   "n": 93,
+   "form": "wāyuqtéki, wayūqtik",
+   "gloss": "Flesh",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MEAT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1266,
+    "y": 0.4241,
+    "w": 0.3546,
+    "h": 0.0151
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: wayūq-tik",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 94,
+   "form": "manotihūa",
+   "gloss": "Fog",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FOG"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1269,
+    "y": 0.4599,
+    "w": 0.2633,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 95,
+   "form": "walūti",
+   "gloss": "Food",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FOOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1266,
+    "y": 0.4756,
+    "w": 0.2202,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 96,
+   "form": "içi (N) isī",
+   "gloss": "Foot",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1272,
+    "y": 0.4927,
+    "w": 0.2528,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 97,
+   "form": "tikōi; pania minte",
+   "gloss": "Forehead",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FOREHEAD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1266,
+    "y": 0.5098,
+    "w": 0.3894,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 98,
+   "form": "tāhkāi",
+   "gloss": "Forest",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FOREST"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1266,
+    "y": 0.5271,
+    "w": 0.2228,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 99,
+   "form": "tōp (N), tōpa, topai, toba",
+   "gloss": "Four",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1272,
+    "y": 0.5442,
+    "w": 0.3537,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 100,
+   "form": "agetoba, akitopa",
+   "gloss": "Fourteen",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FOURTEEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1278,
+    "y": 0.5786,
+    "w": 0.4485,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 101,
+   "form": "tohkai",
+   "gloss": "Fox",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FOX"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1278,
+    "y": 0.5957,
+    "w": 0.2212,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 102,
+   "form": "witāhe, witaqā",
+   "gloss": "Friend",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "FRIEND"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1266,
+    "y": 0.6129,
+    "w": 0.308,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 103,
+   "form": "wanùntçī",
+   "gloss": "Ghost",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GHOST"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.131,
+    "y": 0.6472,
+    "w": 0.2506,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 104,
+   "form": "wāgatç (N) wakasīk; kōmqāñ (N)",
+   "gloss": "Girl",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GIRL"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1307,
+    "y": 0.6643,
+    "w": 0.3553,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 105,
+   "form": "opewa; qala; la",
+   "gloss": "Go",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GO"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1269,
+    "y": 0.7159,
+    "w": 0.4427,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 106,
+   "form": "ēiñgyeñ, eīñgă",
+   "gloss": "God",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1282,
+    "y": 0.733,
+    "w": 0.3055,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 107,
+   "form": "ebī (N), bi, pī, ipī, bīwa",
+   "gloss": "Good",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1297,
+    "y": 0.7499,
+    "w": 0.3511,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 108,
+   "form": "manēasān",
+   "gloss": "Goose",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GOOSE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1285,
+    "y": 0.7843,
+    "w": 0.255,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 109,
+   "form": "ekuñi, higūñ",
+   "gloss": "Grandfather",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GRANDFATHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1288,
+    "y": 0.8021,
+    "w": 0.4868,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 110,
+   "form": "higūñ",
+   "gloss": "Grandmother",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GRANDMOTHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1285,
+    "y": 0.8189,
+    "w": 0.5206,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 111,
+   "form": "sùnktāki (N), muktāgi; otōi",
+   "gloss": "Grass",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GRASS"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1275,
+    "y": 0.8346,
+    "w": 0.3533,
+    "h": 0.0151,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: muk-tāgi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 112,
+   "form": "itáñi (N), itāñ",
+   "gloss": "Great",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 3,
+    "x": 0.1285,
+    "y": 0.8688,
+    "w": 0.2943,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 113,
+   "form": "otō (N), otolakōi",
+   "gloss": "Green",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GREEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1307,
+    "y": 0.8858,
+    "w": 0.3798,
+    "h": 0.0151
+   }
+  },
+  {
+   "n": 114,
+   "form": "mīnktē (N)",
+   "gloss": "Gun",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "GUN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1345,
+    "y": 0.1375,
+    "w": 0.2672,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 115,
+   "form": "nōq",
+   "gloss": "Hail",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HAIL"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1307,
+    "y": 0.1717,
+    "w": 0.1983,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 116,
+   "form": "natónwe (N), nañtói, natói",
+   "gloss": "Hair",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HAIR"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.131,
+    "y": 0.1889,
+    "w": 0.3512,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 117,
+   "form": "hāg (N), hāki, āk",
+   "gloss": "Hand",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1313,
+    "y": 0.2231,
+    "w": 0.5574,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 118,
+   "form": "pirē (N), ipī, ipīkam (see good)",
+   "gloss": "Handsome",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 4,
+    "x": 0.1304,
+    "y": 0.258,
+    "w": 0.3505,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 119,
+   "form": "tahoñtanēki",
+   "gloss": "Have",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HAVE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1304,
+    "y": 0.292,
+    "w": 0.2765,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 120,
+   "form": "lubūs; kotubós (N)",
+   "gloss": "Hat",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HAT"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1304,
+    "y": 0.309,
+    "w": 0.4425,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 121,
+   "form": "(see axe)",
+   "gloss": "Hatchet",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "AXE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.13,
+    "y": 0.3261,
+    "w": 0.2449,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cross-reference only; no Tutelo form printed",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 122,
+   "form": "im, i",
+   "gloss": "He",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1307,
+    "y": 0.3432,
+    "w": 0.2053,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 123,
+   "form": "pasūye (N), pasūi",
+   "gloss": "Head",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1291,
+    "y": 0.3603,
+    "w": 0.3933,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 124,
+   "form": "yāñti (N), yanti; tāpī",
+   "gloss": "Heart",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HEART"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1294,
+    "y": 0.3772,
+    "w": 0.7463,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 125,
+   "form": "nei",
+   "gloss": "Here",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HERE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.13,
+    "y": 0.3945,
+    "w": 0.1887,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 126,
+   "form": "e, ei, i",
+   "gloss": "Him",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 4,
+    "x": 0.1297,
+    "y": 0.4117,
+    "w": 0.2203,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 127,
+   "form": "esái, isáñi",
+   "gloss": "Himself",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 4,
+    "x": 0.1304,
+    "y": 0.4302,
+    "w": 0.2548,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 128,
+   "form": "atī (N)",
+   "gloss": "House",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1294,
+    "y": 0.4457,
+    "w": 0.226,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 129,
+   "form": "tokēnuñ",
+   "gloss": "How many",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 4,
+    "x": 0.1294,
+    "y": 0.4659,
+    "w": 0.2407,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 130,
+   "form": "ukenī, okeni",
+   "gloss": "Hundred",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HUNDRED"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1291,
+    "y": 0.4801,
+    "w": 0.2835,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 131,
+   "form": "kihnindewa",
+   "gloss": "Hunger (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 4,
+    "x": 0.1278,
+    "y": 0.4986,
+    "w": 0.5424,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 132,
+   "form": "māñki",
+   "gloss": "Husband",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "HUSBAND"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1291,
+    "y": 0.5319,
+    "w": 0.2216,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 133,
+   "form": "ma, mi, mīm",
+   "gloss": "I",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "I"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.2804,
+    "y": 0.5684,
+    "w": 0.3145,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 134,
+   "form": "misáñi, misāi",
+   "gloss": "I alone or I myself",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 4,
+    "x": 0.1294,
+    "y": 0.5845,
+    "w": 0.1523,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 135,
+   "form": "noñhi; mīñgiratçah",
+   "gloss": "Ice",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ICE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1294,
+    "y": 0.6101,
+    "w": 0.1731,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 136,
+   "form": "li",
+   "gloss": "If",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "IF"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1288,
+    "y": 0.6358,
+    "w": 0.1731,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 137,
+   "form": "wahtākai (man)",
+   "gloss": "Indian",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 4,
+    "x": 0.1284,
+    "y": 0.6517,
+    "w": 0.3157,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 138,
+   "form": "mañs, mās, masīqorāk",
+   "gloss": "Iron",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "IRON"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1288,
+    "y": 0.6688,
+    "w": 0.3157,
+    "h": 0.0143,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: ma-sīqorāk",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 139,
+   "form": "histēk, stēk, stestēki",
+   "gloss": "Island",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ISLAND"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1294,
+    "y": 0.703,
+    "w": 0.3317,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: stes-tēki",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 140,
+   "form": "yesiñk",
+   "gloss": "Kettle",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "POT"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1294,
+    "y": 0.7545,
+    "w": 0.2219,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 141,
+   "form": "kitē (N), ktē, kitēse",
+   "gloss": "Kill",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "KILL"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1284,
+    "y": 0.7716,
+    "w": 0.4543,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 142,
+   "form": "maséñi, masēi, masāi (N) masā",
+   "gloss": "Knife",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "KNIFE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1281,
+    "y": 0.7901,
+    "w": 0.3486,
+    "h": 0.0143,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: ma-sāi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 143,
+   "form": "(see Sea)",
+   "gloss": "Lake",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "LAKE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1275,
+    "y": 0.8368,
+    "w": 0.2477,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cross-reference only; no Tutelo form printed",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 144,
+   "form": "(see Earth)",
+   "gloss": "Land",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "LAND"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1281,
+    "y": 0.8539,
+    "w": 0.2704,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cross-reference only; no Tutelo form printed",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 145,
+   "form": "inksēha, īñkçē (N)",
+   "gloss": "Laugh",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "LAUGH"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1275,
+    "y": 0.8723,
+    "w": 0.3968,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 146,
+   "form": "otōi, otōq (N)",
+   "gloss": "Leaf",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "LEAF"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1294,
+    "y": 0.8894,
+    "w": 0.2959,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 147,
+   "form": "yeksā (N), ieksā, yeksāi; minī (my leg)",
+   "gloss": "Leg",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "LEG"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1406,
+    "y": 0.1297,
+    "w": 0.3435,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 148,
+   "form": "yapóske (N) sui; yumpañkatska",
+   "gloss": "Long",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "LONG"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1393,
+    "y": 0.1813,
+    "w": 0.3371,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 149,
+   "form": "yandowasteka",
+   "gloss": "Love",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "LOVE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1396,
+    "y": 0.2322,
+    "w": 0.2991,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 150,
+   "form": "mandaqēi, mātāqē (N)",
+   "gloss": "Maize",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MAIZE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1412,
+    "y": 0.2667,
+    "w": 0.3521,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 151,
+   "form": "aōma, aōñ",
+   "gloss": "Make",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MAKE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1412,
+    "y": 0.3019,
+    "w": 0.2567,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 152,
+   "form": "wahtahka, wāiyuā (N), waiyūwa, waiwaq; yuhkañ, nōna",
+   "gloss": "Man",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1399,
+    "y": 0.3191,
+    "w": 0.3454,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 153,
+   "form": "ohōn, ohōteha",
+   "gloss": "Marry",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MARRY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1393,
+    "y": 0.4061,
+    "w": 0.2995,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 154,
+   "form": "mi, wi",
+   "gloss": "Me",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ME"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1396,
+    "y": 0.4225,
+    "w": 0.2209,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 155,
+   "form": "oaki",
+   "gloss": "Meet",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MEET"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1409,
+    "y": 0.4396,
+    "w": 0.1999,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 156,
+   "form": "migītowe",
+   "gloss": "Mine",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 5,
+    "x": 0.1402,
+    "y": 0.4564,
+    "w": 0.249,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 157,
+   "form": "mīnōsā' (N), mimahēi (see Sun)",
+   "gloss": "Moon",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1412,
+    "y": 0.474,
+    "w": 0.3448,
+    "h": 0.0143,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: mi-mahēi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 158,
+   "form": "kanahāmpuai, kanahābnen (see Day)",
+   "gloss": "Morning",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MORNING"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1412,
+    "y": 0.5091,
+    "w": 0.3556,
+    "h": 0.0143,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: kana-hābnen",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 159,
+   "form": "īnā (N), henā, henùñ",
+   "gloss": "Mother",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1418,
+    "y": 0.5425,
+    "w": 0.3923,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 160,
+   "form": "çūqe, sūhi; ohēki",
+   "gloss": "Mountain",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MOUNTAIN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1396,
+    "y": 0.5595,
+    "w": 0.4501,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 161,
+   "form": "ihī, īh (N)",
+   "gloss": "Mouth",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1393,
+    "y": 0.5765,
+    "w": 0.2596,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 162,
+   "form": "(see \"I alone\")",
+   "gloss": "Myself",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 5,
+    "x": 0.1402,
+    "y": 0.595,
+    "w": 0.3173,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "cross-reference only; no Tutelo form printed",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 163,
+   "form": "iñktēi, āskai",
+   "gloss": "Near",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "NEAR"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1387,
+    "y": 0.6253,
+    "w": 0.2797,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 164,
+   "form": "tasēi, mintasēi (my n.)",
+   "gloss": "Neck",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "NECK"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1409,
+    "y": 0.6426,
+    "w": 0.3556,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 165,
+   "form": "usī, osī",
+   "gloss": "Night",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "NIGHT"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1387,
+    "y": 0.678,
+    "w": 0.2302,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 166,
+   "form": "tsāen or tça (N), sā, sāñ, ksānk; ksākai, kasāñkai",
+   "gloss": "Nine",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1412,
+    "y": 0.694,
+    "w": 0.3553,
+    "h": 0.0143,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: ksā-kai",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 167,
+   "form": "agekisañka",
+   "gloss": "Nineteen",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "NINETEEN"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.138,
+    "y": 0.7455,
+    "w": 0.2682,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 168,
+   "form": "yahan, ihao",
+   "gloss": "No",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "NO"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1374,
+    "y": 0.7627,
+    "w": 0.2771,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 169,
+   "form": "pāqtē, paqti",
+   "gloss": "None",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 5,
+    "x": 0.138,
+    "y": 0.7799,
+    "w": 0.2803,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 170,
+   "form": "tāskahōi, taskahūi (N)",
+   "gloss": "Oak",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "OAK"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1409,
+    "y": 0.814,
+    "w": 0.3537,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 171,
+   "form": "hōakāi, hōhka",
+   "gloss": "Old",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "OLD"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1412,
+    "y": 0.8482,
+    "w": 0.2979,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 172,
+   "form": "noñç (N), noñs, nosāi, noñsa",
+   "gloss": "One",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1402,
+    "y": 0.8653,
+    "w": 0.3387,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 173,
+   "form": "maqgītowe",
+   "gloss": "Ours",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "OUR"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1311,
+    "y": 0.1371,
+    "w": 0.2649,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 174,
+   "form": "maesāi, maesáñi",
+   "gloss": "Ourselves",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1311,
+    "y": 0.1542,
+    "w": 0.3159,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 175,
+   "form": "wustetkai",
+   "gloss": "Partridge",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "PARTRIDGE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1269,
+    "y": 0.19,
+    "w": 0.255,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 176,
+   "form": "mayūtkāi, wayōtkāi",
+   "gloss": "Pigeon",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1269,
+    "y": 0.2072,
+    "w": 0.4739,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 177,
+   "form": "wāstī, wāste (N)",
+   "gloss": "Pine-tree",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1272,
+    "y": 0.2228,
+    "w": 0.321,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 178,
+   "form": "yehíñstik (N), ihīrtik, iheñstek (qu, \"mouth-stone\")",
+   "gloss": "Pipe",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TOBACCO PIPE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1272,
+    "y": 0.2411,
+    "w": 0.3571,
+    "h": 0.0159,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: ihīr-tik",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 179,
+   "form": "pahē",
+   "gloss": "Pound (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1269,
+    "y": 0.3108,
+    "w": 0.2084,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 180,
+   "form": "latahkoi",
+   "gloss": "Prairie",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1272,
+    "y": 0.3262,
+    "w": 0.24,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 181,
+   "form": "qawōi (N), qawōqa, hāwōhā, qawō",
+   "gloss": "Rain",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1275,
+    "y": 0.3434,
+    "w": 0.3552,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 182,
+   "form": "hasisiāi",
+   "gloss": "Raspberry",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1275,
+    "y": 0.3794,
+    "w": 0.2323,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 183,
+   "form": "atsūti, atçūti, atçūt",
+   "gloss": "Red",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "RED"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1275,
+    "y": 0.3954,
+    "w": 0.5652,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 184,
+   "form": "koñspēwa",
+   "gloss": "Remember",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "REMEMBER"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1282,
+    "y": 0.4298,
+    "w": 0.2588,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 185,
+   "form": "taksīta, taksītai",
+   "gloss": "River",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "RIVER"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1279,
+    "y": 0.4469,
+    "w": 0.3127,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 186,
+   "form": "hinda, hantá (N)",
+   "gloss": "Run (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1282,
+    "y": 0.4659,
+    "w": 0.4442,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 187,
+   "form": "hahēwa (see Speak)",
+   "gloss": "Say (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1291,
+    "y": 0.5002,
+    "w": 0.3973,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 188,
+   "form": "yetañi, yetāi, iētañ",
+   "gloss": "Sea",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SEA"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1298,
+    "y": 0.5158,
+    "w": 0.5614,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 189,
+   "form": "ohāta, inēwa, waqēta",
+   "gloss": "See (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1307,
+    "y": 0.5691,
+    "w": 0.5655,
+    "h": 0.0159
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: wa-qēta",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 190,
+   "form": "sāgóm (N), sagomēi, sagomíñk",
+   "gloss": "Seven",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1311,
+    "y": 0.602,
+    "w": 0.3549,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 191,
+   "form": "agesagōmi",
+   "gloss": "Seventeen",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SEVENTEEN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1311,
+    "y": 0.6364,
+    "w": 0.2613,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 192,
+   "form": "ihōha",
+   "gloss": "Sew (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1307,
+    "y": 0.6553,
+    "w": 0.2138,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 193,
+   "form": "handisonōi (N), añgohlēi, āgōre, āgōdē",
+   "gloss": "Shoes",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1317,
+    "y": 0.671,
+    "w": 0.3514,
+    "h": 0.0159,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: añ-gohlēi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 194,
+   "form": "opatañsel",
+   "gloss": "Shoot off (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.1323,
+    "y": 0.7244,
+    "w": 0.4321,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 195,
+   "form": "waginōma",
+   "gloss": "Sick",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SICK"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1327,
+    "y": 0.7395,
+    "w": 0.2601,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 196,
+   "form": "yāmùñiyē (N)",
+   "gloss": "Sing (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 6,
+    "x": 0.132,
+    "y": 0.7578,
+    "w": 0.2961,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 197,
+   "form": "minēk (N), tahañk",
+   "gloss": "Sister",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SISTER"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1327,
+    "y": 0.7734,
+    "w": 0.5572,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 198,
+   "form": "mahanañka",
+   "gloss": "Sit",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SIT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1333,
+    "y": 0.8076,
+    "w": 0.2728,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 199,
+   "form": "agùs (N), akásp, akāspei",
+   "gloss": "Six",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1339,
+    "y": 0.8247,
+    "w": 0.3523,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 200,
+   "form": "agegaspe",
+   "gloss": "Sixteen",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SIXTEEN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.133,
+    "y": 0.8587,
+    "w": 0.2463,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 201,
+   "form": "mañtōi, matoñi, matōi",
+   "gloss": "Sky",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SKY"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1349,
+    "y": 0.8768,
+    "w": 0.352,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 202,
+   "form": "hīyăñ (N); hianta, hiantkapewa",
+   "gloss": "Sleep (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 7,
+    "x": 0.128,
+    "y": 0.1408,
+    "w": 0.354,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 203,
+   "form": "kutçkai (N), kūtskai, kotskai",
+   "gloss": "Small",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 7,
+    "x": 0.1283,
+    "y": 0.1735,
+    "w": 0.3572,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 204,
+   "form": "wāgenī",
+   "gloss": "Snake",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SNAKE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1286,
+    "y": 0.2248,
+    "w": 0.2301,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 205,
+   "form": "witēka (N), tēkai; qūtçkai (see Small)",
+   "gloss": "Son",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SON"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1283,
+    "y": 0.2419,
+    "w": 0.3438,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 206,
+   "form": "niça (N), sahéñta, sahīta, hahēwa, oaklaka",
+   "gloss": "Speak",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SPEAK"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1286,
+    "y": 0.2945,
+    "w": 0.3422,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 207,
+   "form": "wehahempēi, wehaéhimpē; maste",
+   "gloss": "Spring (n)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 7,
+    "x": 0.1293,
+    "y": 0.346,
+    "w": 0.3527,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: weha-éhimpē",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 208,
+   "form": "nistāqkai",
+   "gloss": "Squirrel",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SQUIRREL"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1283,
+    "y": 0.3801,
+    "w": 0.2486,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 209,
+   "form": "nañkōkisek",
+   "gloss": "Stamp (v) with foot",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 7,
+    "x": 0.1475,
+    "y": 0.4303,
+    "w": 0.5078,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 210,
+   "form": "tabunītçkai (N), tapniñskai",
+   "gloss": "Star",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1309,
+    "y": 0.4472,
+    "w": 0.3485,
+    "h": 0.0165,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: tap-niñskai",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 211,
+   "form": "nañka (see Sit)",
+   "gloss": "Stay (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 7,
+    "x": 0.128,
+    "y": 0.4828,
+    "w": 0.3099,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 212,
+   "form": "manoñ, manōma",
+   "gloss": "Steal",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "STEAL"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1289,
+    "y": 0.4986,
+    "w": 0.4315,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 213,
+   "form": "histéki, nistēk (N)",
+   "gloss": "Stone",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1286,
+    "y": 0.5157,
+    "w": 0.4207,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 214,
+   "form": "haspahínuk",
+   "gloss": "Strawberry",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 7,
+    "x": 0.1286,
+    "y": 0.5341,
+    "w": 0.473,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 215,
+   "form": "kohinùnhiwa",
+   "gloss": "Strike",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "STRIKE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.128,
+    "y": 0.5501,
+    "w": 0.2895,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 216,
+   "form": "itāi; soti; wāyupāki",
+   "gloss": "Strong",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "STRONG"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1283,
+    "y": 0.5685,
+    "w": 0.5027,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 217,
+   "form": "wēhē piwa (see Spring)",
+   "gloss": "Summer",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SUMMER"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1286,
+    "y": 0.5843,
+    "w": 0.3422,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 218,
+   "form": "mīe or mīn (N), mi (see Moon)",
+   "gloss": "Sun",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1277,
+    "y": 0.6184,
+    "w": 0.3543,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 219,
+   "form": "lakaplék",
+   "gloss": "Sweep (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 7,
+    "x": 0.128,
+    "y": 0.6539,
+    "w": 0.2477,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 220,
+   "form": "pōtsk (N), putsk, butçk, putskai, putskáñi",
+   "gloss": "Ten",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1283,
+    "y": 0.6973,
+    "w": 0.3415,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 221,
+   "form": "yukān; nēikiñ",
+   "gloss": "That",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THAT"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1267,
+    "y": 0.7482,
+    "w": 0.2994,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 222,
+   "form": "hi, yi",
+   "gloss": "Thee",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THEE (OBLIQUE CASE OF YOU)"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1264,
+    "y": 0.7653,
+    "w": 0.2151,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 223,
+   "form": "gitonnēsel",
+   "gloss": "Their",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 7,
+    "x": 0.1261,
+    "y": 0.7824,
+    "w": 0.2589,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 224,
+   "form": "kowai",
+   "gloss": "There",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THERE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1261,
+    "y": 0.7994,
+    "w": 0.2145,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 225,
+   "form": "imahese",
+   "gloss": "They",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THEY"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1251,
+    "y": 0.8344,
+    "w": 0.2365,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 226,
+   "form": "yiñgītowe",
+   "gloss": "Thine",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THIN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1242,
+    "y": 0.8501,
+    "w": 0.2585,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 227,
+   "form": "agelali",
+   "gloss": "Thirteen",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THIRTEEN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1238,
+    "y": 0.8672,
+    "w": 0.2237,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 228,
+   "form": "putçka nani",
+   "gloss": "Thirty",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THIRTY"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1235,
+    "y": 0.8856,
+    "w": 0.2758,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 229,
+   "form": "néke, nēikiñ",
+   "gloss": "This",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THIS"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1262,
+    "y": 0.1372,
+    "w": 0.2793,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 230,
+   "form": "opemīha; koñspēwa",
+   "gloss": "Think",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THINK"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1268,
+    "y": 0.1542,
+    "w": 0.4673,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 231,
+   "form": "yīm, ya, ye",
+   "gloss": "Thou",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THOU"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1272,
+    "y": 0.1715,
+    "w": 0.2707,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 232,
+   "form": "okeni butskai, ukenī mbutskai",
+   "gloss": "Thousand",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THOUSAND"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1281,
+    "y": 0.1886,
+    "w": 0.3601,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 233,
+   "form": "nān (N) nāni, lāt, lāni",
+   "gloss": "Three",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1275,
+    "y": 0.2227,
+    "w": 0.4246,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 234,
+   "form": "tūi; tūhangrūa",
+   "gloss": "Thunder",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "THUNDER"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1268,
+    "y": 0.2401,
+    "w": 0.3062,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 235,
+   "form": "yisái, yesáñi",
+   "gloss": "Thyself",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 8,
+    "x": 0.1262,
+    "y": 0.2588,
+    "w": 0.2806,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 236,
+   "form": "olohī",
+   "gloss": "Tie (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 8,
+    "x": 0.1275,
+    "y": 0.276,
+    "w": 0.2069,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 237,
+   "form": "yéhni, yihnū",
+   "gloss": "Tobacco",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TOBACCO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1291,
+    "y": 0.2918,
+    "w": 0.2813,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 238,
+   "form": "nahámblekéñ (see Day)",
+   "gloss": "To-day",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 8,
+    "x": 0.1275,
+    "y": 0.3102,
+    "w": 0.3342,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 239,
+   "form": "atkasusai",
+   "gloss": "Toes",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 8,
+    "x": 0.1281,
+    "y": 0.36,
+    "w": 0.2455,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 240,
+   "form": "nahampk (see To-day)",
+   "gloss": "To-morrow",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TOMORROW"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1294,
+    "y": 0.3774,
+    "w": 0.3342,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 241,
+   "form": "netçi, netsi, letci",
+   "gloss": "Tongue",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TONGUE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1288,
+    "y": 0.4133,
+    "w": 0.4064,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 242,
+   "form": "ihī (N)",
+   "gloss": "Tooth",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1288,
+    "y": 0.429,
+    "w": 0.2213,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 243,
+   "form": "māmpī, māmbī",
+   "gloss": "Town",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TOWN"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1288,
+    "y": 0.4464,
+    "w": 0.3078,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 244,
+   "form": "onī; wiéñ (N) mīéñ (see Wood)",
+   "gloss": "Tree",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.13,
+    "y": 0.4634,
+    "w": 0.3505,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 245,
+   "form": "māndāhkāi, māndùhkāi",
+   "gloss": "Turkey",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TURKEY"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.132,
+    "y": 0.4997,
+    "w": 0.3282,
+    "h": 0.0143
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: mān-dùhkāi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 246,
+   "form": "agenomba",
+   "gloss": "Twelve",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TWELVE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1304,
+    "y": 0.5326,
+    "w": 0.2567,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 247,
+   "form": "putska nomba",
+   "gloss": "Twenty",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TWENTY"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1297,
+    "y": 0.5689,
+    "w": 0.295,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 248,
+   "form": "nomp (N) nomba",
+   "gloss": "Two",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.13,
+    "y": 0.5847,
+    "w": 0.423,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 249,
+   "form": "ukāyik (see Bad)",
+   "gloss": "Ugly",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "UGLY"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.2762,
+    "y": 0.6201,
+    "w": 0.4555,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 250,
+   "form": "minēk'",
+   "gloss": "Uncle (my)",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "UNCLE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1326,
+    "y": 0.6363,
+    "w": 0.6627,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 251,
+   "form": "mae, wae",
+   "gloss": "Us",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "US (OBLIQUE CASE OF WE)"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1323,
+    "y": 0.6534,
+    "w": 0.2481,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 252,
+   "form": "oñqyāyùñ",
+   "gloss": "Valley",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "VALLEY"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1335,
+    "y": 0.6887,
+    "w": 0.2522,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 253,
+   "form": "yalēwa (see Go)",
+   "gloss": "Walk (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 8,
+    "x": 0.1339,
+    "y": 0.7197,
+    "w": 0.3148,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 254,
+   "form": "akāteka, akātia",
+   "gloss": "Warm",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WARM"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1332,
+    "y": 0.7358,
+    "w": 0.3033,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 255,
+   "form": "ērutāoñe",
+   "gloss": "Warrior",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WARRIOR"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1335,
+    "y": 0.7527,
+    "w": 0.241,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 256,
+   "form": "manī (N)",
+   "gloss": "Water",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1339,
+    "y": 0.7869,
+    "w": 0.2446,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 257,
+   "form": "mīm, mae, wae, mañ, māesáñ",
+   "gloss": "We",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1342,
+    "y": 0.8039,
+    "w": 0.3464,
+    "h": 0.0143,
+    "approx": true
+   }
+  },
+  {
+   "n": 258,
+   "form": "añktāka",
+   "gloss": "Weave",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WEAVE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1355,
+    "y": 0.838,
+    "w": 0.2343,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 259,
+   "form": "qaka",
+   "gloss": "Weep",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 8,
+    "x": 0.1355,
+    "y": 0.8558,
+    "w": 0.2011,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 260,
+   "form": "ētuk",
+   "gloss": "Which",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WHICH"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1358,
+    "y": 0.8717,
+    "w": 0.1999,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 261,
+   "form": "kakāñwā",
+   "gloss": "What is that?",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 8,
+    "x": 0.1364,
+    "y": 0.888,
+    "w": 0.4734,
+    "h": 0.0143
+   }
+  },
+  {
+   "n": 262,
+   "form": "tokēnāq",
+   "gloss": "When",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WHEN"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1239,
+    "y": 0.1384,
+    "w": 0.2386,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 263,
+   "form": "tokā",
+   "gloss": "Where",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WHERE"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1255,
+    "y": 0.1726,
+    "w": 0.1999,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 264,
+   "form": "asùñi (N), asañi, asai, asei",
+   "gloss": "White",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1255,
+    "y": 0.1899,
+    "w": 0.3547,
+    "h": 0.0162,
+    "approx": true
+   }
+  },
+  {
+   "n": 265,
+   "form": "ketoa, hetōa",
+   "gloss": "Who",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WHO"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.272,
+    "y": 0.2252,
+    "w": 0.2663,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 266,
+   "form": "tewakītùnwa",
+   "gloss": "Whose",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 9,
+    "x": 0.1259,
+    "y": 0.2412,
+    "w": 0.2848,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 267,
+   "form": "(same as Woman) mihañi",
+   "gloss": "Wife",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WIFE"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1265,
+    "y": 0.2591,
+    "w": 0.3544,
+    "h": 0.0162,
+    "approx": true
+   }
+  },
+  {
+   "n": 268,
+   "form": "maniñkiē (N), mamùnklēi, maminkrē, omaklēwa",
+   "gloss": "Wind",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WIND"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1268,
+    "y": 0.2928,
+    "w": 0.3557,
+    "h": 0.0162,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: mam-ùnklēi",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 269,
+   "form": "wāneñi, wānēi",
+   "gloss": "Winter",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WINTER"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1265,
+    "y": 0.3445,
+    "w": 0.3018,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 270,
+   "form": "mùñktagín (N), mùnktōkāi, maktukai",
+   "gloss": "Wolf",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WOLF"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1278,
+    "y": 0.3624,
+    "w": 0.3531,
+    "h": 0.0162,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "hyphen at a line break in the print joined: mak-tukai",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 271,
+   "form": "miháñi, mihañ (N), mahēi",
+   "gloss": "Woman",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1274,
+    "y": 0.413,
+    "w": 0.3528,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 272,
+   "form": "miyeñi, miéñ, miyēi",
+   "gloss": "Wood",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "WOOD"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1278,
+    "y": 0.447,
+    "w": 0.4045,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 273,
+   "form": "oknahō",
+   "gloss": "Work (v)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 9,
+    "x": 0.1271,
+    "y": 0.4657,
+    "w": 0.2296,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 274,
+   "form": "yim (see Thou)",
+   "gloss": "Ye",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 9,
+    "x": 0.272,
+    "y": 0.4999,
+    "w": 0.2781,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 275,
+   "form": "sīi",
+   "gloss": "Yellow",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "YELLOW"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1278,
+    "y": 0.5155,
+    "w": 0.1805,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 276,
+   "form": "ahá, aháñ, awāqa",
+   "gloss": "Yes",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "YES"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1274,
+    "y": 0.5326,
+    "w": 0.4483,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 277,
+   "form": "sitō",
+   "gloss": "Yesterday",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "YESTERDAY"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1271,
+    "y": 0.5509,
+    "w": 0.1916,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 278,
+   "form": "yéñki",
+   "gloss": "Young",
+   "section": "VOCABULARY.",
+   "concepts": [
+    "YOUNG"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1271,
+    "y": 0.5851,
+    "w": 0.2121,
+    "h": 0.0162
+   }
+  },
+  {
+   "n": 279,
+   "form": "yiñgītambūi",
+   "gloss": "Your (pl)",
+   "section": "VOCABULARY.",
+   "box": {
+    "page": 9,
+    "x": 0.1278,
+    "y": 0.6027,
+    "w": 0.2775,
+    "h": 0.0162
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Siouan",
+   "Ohio Valley Siouan"
+  ],
+  "support": [
+   1.0,
+   0.53
+  ],
+  "concepts": 212,
+  "excluded": [],
+  "leading": {
+   "name": "TUTELO",
+   "family": "Siouan",
+   "z": 10.82
+  },
+  "candidates": [
+   {
+    "name": "TUTELO",
+    "db": "ASJP",
+    "family": "Siouan",
+    "path": [
+     "Siouan",
+     "Ohio Valley Siouan",
+     "Tutelo"
+    ],
+    "z": 10.82,
+    "n": 23
+   },
+   {
+    "name": "HIDATSA",
+    "db": "ASJP",
+    "family": "Siouan",
+    "path": [
+     "Siouan",
+     "Missouri River Siouan",
+     "Hidatsa"
+    ],
+    "z": 6.61,
+    "n": 54
+   },
+   {
+    "name": "LAKOTA",
+    "db": "ASJP",
+    "family": "Siouan",
+    "path": [
+     "Siouan",
+     "Mississippi Valley",
+     "Dakotan",
+     "Sioux"
+    ],
+    "z": 5.44,
+    "n": 25
+   },
+   {
+    "name": "DAKOTA",
+    "db": "ASJP",
+    "family": "Siouan",
+    "path": [
+     "Siouan",
+     "Mississippi Valley",
+     "Dakotan",
+     "Sioux"
+    ],
+    "z": 5.2,
+    "n": 25
+   },
+   {
+    "name": "WINNEBAGO",
+    "db": "ASJP",
+    "family": "Siouan",
+    "path": [
+     "Siouan",
+     "Mississippi Valley",
+     "Winnebago-Chiwere",
+     "Ho-Chunk"
+    ],
+    "z": 5.19,
+    "n": 25
+   },
+   {
+    "name": "QUAPAW",
+    "db": "ASJP",
+    "family": "Siouan",
+    "path": [
+     "Siouan",
+     "Mississippi Valley",
+     "Dhegiha",
+     "Quapaw"
+    ],
+    "z": 4.94,
+    "n": 19
+   },
+   {
+    "name": "WOLOF",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "North-Central Atlantic",
+     "Wolof-BKK",
+     "Wolofic"
+    ],
+    "z": 4.73,
+    "n": 22
+   },
+   {
+    "name": "KANSA",
+    "db": "ASJP",
+    "family": "Siouan",
+    "path": [
+     "Siouan",
+     "Mississippi Valley",
+     "Dhegiha",
+     "Osage-Kansa"
+    ],
+    "z": 4.71,
+    "n": 25
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "bone",
+    "form": "wahōi",
+    "ref": "wahu",
+    "d": 0.0
+   },
+   {
+    "concept": "come",
+    "form": "hī",
+    "ref": "hu",
+    "d": 0.0
+   },
+   {
+    "concept": "die",
+    "form": "tēolāha",
+    "ref": "teolah",
+    "d": 0.0
+   },
+   {
+    "concept": "eye",
+    "form": "tasūi",
+    "ref": "tasu",
+    "d": 0.0
+   },
+   {
+    "concept": "hand",
+    "form": "hāki",
+    "ref": "haki",
+    "d": 0.0
+   },
+   {
+    "concept": "mountain",
+    "form": "ohēki",
+    "ref": "heki",
+    "d": 0.0
+   },
+   {
+    "concept": "night",
+    "form": "osī",
+    "ref": "ohsi",
+    "d": 0.0
+   },
+   {
+    "concept": "one",
+    "form": "nosāi",
+    "ref": "no*sa",
+    "d": 0.0
+   },
+   {
+    "concept": "stone",
+    "form": "histéki",
+    "ref": "histeki",
+    "d": 0.0
+   },
+   {
+    "concept": "sun",
+    "form": "mīe",
+    "ref": "mi*",
+    "d": 0.0
+   },
+   {
+    "concept": "tree",
+    "form": "onī",
+    "ref": "oni",
+    "d": 0.0
+   },
+   {
+    "concept": "ear",
+    "form": "naqōq (N)",
+    "ref": "naxux",
+    "d": 0.17
+   }
+  ]
+ },
+ "stats": {
+  "entries": 279,
+  "notes": 32,
+  "located": 279
+ },
+ "partial": null,
+ "relation": null
+}

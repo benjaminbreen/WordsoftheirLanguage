@@ -1,0 +1,90 @@
+{
+ "table": "suerre",
+ "ia": "jstor-983406",
+ "scan_note": "",
+ "ia_title": "The Ethnic Affinities of the Guetares of Costa Rica",
+ "contributor": "JSTOR",
+ "rights": null,
+ "pages": [
+  {
+   "leaf": 2,
+   "w": 1541,
+   "h": 2411,
+   "img": {
+    "900": "/scans/huetar_src/0002-900.webp",
+    "1800": "/scans/huetar_src/0002-1800.webp"
+   },
+   "score": 0
+  }
+ ],
+ "boxes": {
+  "6": {
+   "page": 0,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1462,
+    0.4918,
+    0.2644,
+    0.0161
+   ]
+  },
+  "5": {
+   "page": 0,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1469,
+    0.4723,
+    0.1547,
+    0.0161
+   ]
+  },
+  "4": {
+   "page": 0,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1469,
+    0.4521,
+    0.1897,
+    0.0161
+   ]
+  },
+  "3": {
+   "page": 0,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1469,
+    0.4322,
+    0.18,
+    0.0161
+   ]
+  },
+  "2": {
+   "page": 0,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1469,
+    0.4123,
+    0.1184,
+    0.0161
+   ]
+  },
+  "1": {
+   "page": 0,
+   "score": 100,
+   "form_score": 100,
+   "box": [
+    0.1469,
+    0.3926,
+    0.1508,
+    0.0161
+   ]
+  }
+ },
+ "n_entries": 6,
+ "n_aligned": 6
+}

@@ -1,0 +1,7818 @@
+{
+ "schema": 1,
+ "id": "mangue",
+ "wtl": "WTL-0053a",
+ "heading": "The Vocabulary. The words in the vocabulary have been obtained from the Rocha and Berendt MSS. Where these two authorities differ the variants are indicated by the affixed initials, R. and B. All words quoted for the sake of comparison from Squier, are marked by an affixed S.",
+ "headings": [
+  "Vocabulary: English–Mangue.",
+  "Numerals.",
+  "The Verb “to be,” R.",
+  "Pronouns.",
+  "Phrases.",
+  "Color Names."
+ ],
+ "language": {
+  "name": "Mangue",
+  "glottocode": "moni1237",
+  "family": "Otomanguean",
+  "path": [
+   "Otomanguean",
+   "Eastern Otomanguean",
+   "Manguean"
+  ],
+  "labels": [
+   "B.",
+   "R.",
+   "S."
+  ]
+ },
+ "region": "North America",
+ "book": {
+  "short": "Notes on the Mangue",
+  "title": "Notes on the Mangue; an extinct Dialect formerly spoken in Nicaragua.",
+  "author": "Daniel G. Brinton",
+  "printed": 1886,
+  "imprint": "Proceedings of the American Philosophical Society, 23, 1886, pp. 238-257",
+  "tcp": "",
+  "cover": "mangue_src"
+ },
+ "provenance": {
+  "collector": "Juan Eligio de la Rocha; C. H. Berendt",
+  "place": "Masaya, Masatepec, Niquindomo and Namotiva, Nicaragua",
+  "heard": "before 1874"
+ },
+ "scan": {
+  "ia": "jstor-983235",
+  "url": "https://archive.org/details/jstor-983235",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Brinton printed these Mangue words and phrases from Juan Eligio de la Rocha's manuscript notes made at Masaya in 1842, as copied by C. H. Berendt in 1874, and from Berendt's own notes taken in 1874 from old people around the lakes of Masaya and Apoyo, adding comparisons from Squier (S.) and from Chapanec (Chap.).",
+ "pages": [
+  {
+   "leaf": 8,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0008-900.webp",
+   "lg": "/scans/mangue_src/0008-1800.webp"
+  },
+  {
+   "leaf": 9,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0009-900.webp",
+   "lg": "/scans/mangue_src/0009-1800.webp"
+  },
+  {
+   "leaf": 10,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0010-900.webp",
+   "lg": "/scans/mangue_src/0010-1800.webp"
+  },
+  {
+   "leaf": 11,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0011-900.webp",
+   "lg": "/scans/mangue_src/0011-1800.webp"
+  },
+  {
+   "leaf": 12,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0012-900.webp",
+   "lg": "/scans/mangue_src/0012-1800.webp"
+  },
+  {
+   "leaf": 13,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0013-900.webp",
+   "lg": "/scans/mangue_src/0013-1800.webp"
+  },
+  {
+   "leaf": 14,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0014-900.webp",
+   "lg": "/scans/mangue_src/0014-1800.webp"
+  },
+  {
+   "leaf": 15,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0015-900.webp",
+   "lg": "/scans/mangue_src/0015-1800.webp"
+  },
+  {
+   "leaf": 16,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0016-900.webp",
+   "lg": "/scans/mangue_src/0016-1800.webp"
+  },
+  {
+   "leaf": 17,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0017-900.webp",
+   "lg": "/scans/mangue_src/0017-1800.webp"
+  },
+  {
+   "leaf": 18,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0018-900.webp",
+   "lg": "/scans/mangue_src/0018-1800.webp"
+  },
+  {
+   "leaf": 19,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0019-900.webp",
+   "lg": "/scans/mangue_src/0019-1800.webp"
+  },
+  {
+   "leaf": 20,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0020-900.webp",
+   "lg": "/scans/mangue_src/0020-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "nariyu",
+   "gloss": "Achiote. (The Bixa orellana, a fruit tree; achiote is Nahuatl).",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1482,
+    "y": 0.4781,
+    "w": 0.7348,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 2,
+   "form": "nirimo′",
+   "gloss": "Aguacate. (Fruit of the Persea gratissima).",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1462,
+    "y": 0.5189,
+    "w": 0.7348,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 3,
+   "form": "narimu",
+   "gloss": "Aguacate. (Fruit of the Persea gratissima).",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1462,
+    "y": 0.5189,
+    "w": 0.7348,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 4,
+   "form": "kopo′",
+   "gloss": "Ancestor",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1482,
+    "y": 0.5394,
+    "w": 0.4831,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 5,
+   "form": "kapoi",
+   "gloss": "Ancestress",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1482,
+    "y": 0.5598,
+    "w": 0.7355,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 6,
+   "form": "naria′",
+   "gloss": "Anona. Fruit of the Anona squamosa.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.5786,
+    "w": 0.5531,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 7,
+   "form": "an",
+   "gloss": "Ant",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ANT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1475,
+    "y": 0.6008,
+    "w": 0.2235,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 8,
+   "form": "náju",
+   "gloss": "Ant",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ANT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1475,
+    "y": 0.6008,
+    "w": 0.2235,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 9,
+   "form": "naᵃ",
+   "gloss": "Ant",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ANT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1475,
+    "y": 0.6008,
+    "w": 0.2235,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 10,
+   "form": "lapa",
+   "gloss": "Ara. The Ara macao, of ornithologists.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.6207,
+    "w": 0.7342,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 11,
+   "form": "ndiro",
+   "gloss": "Arm. Properly “the upper extremity.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.6408,
+    "w": 0.7361,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 12,
+   "form": "deno",
+   "gloss": "Arm. Properly “the upper extremity.”",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "box": {
+    "page": 0,
+    "x": 0.1235,
+    "y": 0.6613,
+    "w": 0.5084,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 13,
+   "form": "ngisa",
+   "gloss": "Armpit. Perhaps “hair of the armpit.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1475,
+    "y": 0.6814,
+    "w": 0.7368,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 14,
+   "form": "nyuku′",
+   "gloss": "Armadillo (Dasypus)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.7017,
+    "w": 0.5707,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 15,
+   "form": "nitsu",
+   "gloss": "Ashes",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ASH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.7222,
+    "w": 0.2241,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 16,
+   "form": "nisú",
+   "gloss": "Ashes",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ASH"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.7222,
+    "w": 0.2241,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 17,
+   "form": "nambo",
+   "gloss": "Atole. (A dish prepared from maize.)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1462,
+    "y": 0.7426,
+    "w": 0.5577,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 18,
+   "form": "gangame",
+   "gloss": "Bad. Properly not-good.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.7631,
+    "w": 0.5369,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 19,
+   "form": "ganyame",
+   "gloss": "Bad. Properly not-good.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.7631,
+    "w": 0.5369,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 20,
+   "form": "nansoᵘa′",
+   "gloss": "Bark",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BARK"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1462,
+    "y": 0.783,
+    "w": 0.1917,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 21,
+   "form": "najᵘari",
+   "gloss": "Basket",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BASKET"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1475,
+    "y": 0.8029,
+    "w": 0.1884,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 22,
+   "form": "nyuta′",
+   "gloss": "Bat",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BAT"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1475,
+    "y": 0.8234,
+    "w": 0.1476,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 23,
+   "form": "nyumú",
+   "gloss": "Bean",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BEAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1475,
+    "y": 0.8439,
+    "w": 0.1696,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 24,
+   "form": "nyumbú",
+   "gloss": "Beast",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.8624,
+    "w": 0.3877,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 25,
+   "form": "pindih",
+   "gloss": "Bear, to (to bear children)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1475,
+    "y": 0.8819,
+    "w": 0.4104,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 26,
+   "form": "gísa",
+   "gloss": "Beard",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BEARD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1482,
+    "y": 0.902,
+    "w": 0.1469,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 27,
+   "form": "nakutá",
+   "gloss": "Bed",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BED"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.1224,
+    "w": 0.1557,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 28,
+   "form": "nopopo",
+   "gloss": "Bee",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BEE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1421,
+    "y": 0.1442,
+    "w": 0.1583,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 29,
+   "form": "nagᵘa",
+   "gloss": "Beetle",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BEETLE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1428,
+    "y": 0.1635,
+    "w": 0.1668,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 30,
+   "form": "ngusi",
+   "gloss": "Belly",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BELLY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1428,
+    "y": 0.1828,
+    "w": 0.157,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 31,
+   "form": "nori",
+   "gloss": "Bird",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BIRD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.2027,
+    "w": 0.7326,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 32,
+   "form": "nyuri′",
+   "gloss": "Bird",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BIRD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.2027,
+    "w": 0.7326,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 33,
+   "form": "yasi",
+   "gloss": "Bitter",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BITTER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.2234,
+    "w": 0.1473,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 34,
+   "form": "nansome",
+   "gloss": "Black",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.2435,
+    "w": 0.1973,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 35,
+   "form": "nijnyú",
+   "gloss": "Blood",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BLOOD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.2634,
+    "w": 0.3043,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 36,
+   "form": "nenuh",
+   "gloss": "Blood",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "BLOOD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.2634,
+    "w": 0.3043,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 37,
+   "form": "nandipame",
+   "gloss": "Blue",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BLUE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.2837,
+    "w": 0.2096,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 38,
+   "form": "nimbrome",
+   "gloss": "Body or Flesh",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BODY",
+    "MEAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.3038,
+    "w": 0.4555,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 39,
+   "form": "nampoome",
+   "gloss": "Body or Flesh",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BODY",
+    "MEAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.3038,
+    "w": 0.4555,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 40,
+   "form": "n̄yuⁱ",
+   "gloss": "Bone",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BONE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.3237,
+    "w": 0.1389,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 41,
+   "form": "ngita",
+   "gloss": "Bowels",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.344,
+    "w": 0.1752,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 42,
+   "form": "nasome",
+   "gloss": "Boy",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BOY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.3641,
+    "w": 0.6042,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 43,
+   "form": "norome",
+   "gloss": "Boy",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "concepts": [
+    "BOY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.3641,
+    "w": 0.6042,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 44,
+   "form": "noromiñamu",
+   "gloss": "little boy",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BOY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.3641,
+    "w": 0.6042,
+    "h": 0.0165
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "follows the form marked R. in the same entry; no marker of its own",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 45,
+   "form": "ndiro nya",
+   "gloss": "Branch (of a tree); = “its arm, tree.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.3844,
+    "w": 0.5762,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 46,
+   "form": "nimbuyasi",
+   "gloss": "Brandy; = “water, bitter.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.4041,
+    "w": 0.4711,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 47,
+   "form": "pusitⁱu",
+   "gloss": "Brave",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BRAVE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.4245,
+    "w": 0.1772,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 48,
+   "form": "nanda",
+   "gloss": "Brook",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BROOK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.4442,
+    "w": 0.1746,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 49,
+   "form": "man̄ku",
+   "gloss": "Brother",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BROTHER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.4643,
+    "w": 0.3018,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 50,
+   "form": "mambo",
+   "gloss": "Brother",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BROTHER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.4854,
+    "w": 0.4984,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 51,
+   "form": "mambo nyamo nasome",
+   "gloss": "Brother, younger",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.4854,
+    "w": 0.4984,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 52,
+   "form": "bojoⁱ",
+   "gloss": "Buttocks",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BUTTOCKS"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.5057,
+    "w": 0.3576,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 53,
+   "form": "nbasi",
+   "gloss": "Buttocks",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BUTTOCKS"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.5057,
+    "w": 0.3576,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 54,
+   "form": "basti′",
+   "gloss": "Buttocks",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BUTTOCKS"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.5057,
+    "w": 0.3576,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 55,
+   "form": "nyúsi",
+   "gloss": "Cacao",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.5289,
+    "w": 0.1655,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 56,
+   "form": "yujmi",
+   "gloss": "Camote (an edible root)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.5492,
+    "w": 0.3809,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 57,
+   "form": "niriómbome",
+   "gloss": "Cane, sugar",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1454,
+    "y": 0.5693,
+    "w": 0.3037,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 58,
+   "form": "natiyojpo",
+   "gloss": "Cantaro (a water jar)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.5886,
+    "w": 0.3926,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 59,
+   "form": "misa",
+   "gloss": "Cat",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "CAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.6298,
+    "w": 0.1973,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 60,
+   "form": "mixa",
+   "gloss": "Cat",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "CAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.6298,
+    "w": 0.1973,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 61,
+   "form": "misa se nirome",
+   "gloss": "Cat, wild; = “cat of the forest.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1454,
+    "y": 0.6489,
+    "w": 0.5931,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 62,
+   "form": "tásara",
+   "gloss": "Chachalaca. A kind of partridge called, in Nahuatl, chachalacatl.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.6688,
+    "w": 0.7333,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 63,
+   "form": "nyu se rayo",
+   "gloss": "Chalchihuitl (a green stone, Nah.); the expression means “stone of the lightning,”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.7142,
+    "w": 0.7333,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 64,
+   "form": "girote",
+   "gloss": "Cheek",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "CHEEK"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1454,
+    "y": 0.7778,
+    "w": 0.3673,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 65,
+   "form": "mánkeme",
+   "gloss": "Chief, ruler",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.7979,
+    "w": 0.7326,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 66,
+   "form": "najyumbu",
+   "gloss": "Chief, female",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.8373,
+    "w": 0.2992,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 67,
+   "form": "nasun̄gi",
+   "gloss": "Child",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "CHILD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.8572,
+    "w": 0.1856,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 68,
+   "form": "nin̄gi",
+   "gloss": "Chile (a sort of red pepper)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1441,
+    "y": 0.8756,
+    "w": 0.4121,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 69,
+   "form": "nimbu nyusi",
+   "gloss": "Chocolate; = “water-cacao.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.8955,
+    "w": 0.5159,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 70,
+   "form": "naturi",
+   "gloss": "Chocollo (a bird)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1455,
+    "y": 0.1199,
+    "w": 0.3034,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 71,
+   "form": "nakúmbui",
+   "gloss": "Church",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "CHURCH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.14,
+    "w": 0.2372,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 72,
+   "form": "nambroj",
+   "gloss": "Clay",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "CLAY"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.1802,
+    "w": 0.5955,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 73,
+   "form": "nambrój se nati",
+   "gloss": "Clay, potter's; = “clay of jars.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.1802,
+    "w": 0.5955,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 74,
+   "form": "norijᵘé",
+   "gloss": "Cock, a",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.2005,
+    "w": 0.1938,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 75,
+   "form": "nambisa",
+   "gloss": "Cockroach",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "COCKROACH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.2202,
+    "w": 0.2502,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 76,
+   "form": "neme",
+   "gloss": "Cocoyol; a species of palm.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1455,
+    "y": 0.2407,
+    "w": 0.4151,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 77,
+   "form": "poro′",
+   "gloss": "Cold",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "COLD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.261,
+    "w": 0.2703,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 78,
+   "form": "yoro",
+   "gloss": "Cold",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "COLD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.261,
+    "w": 0.2703,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 79,
+   "form": "oro",
+   "gloss": "Cold",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "COLD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.261,
+    "w": 0.2703,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 80,
+   "form": "bakoya′jo",
+   "gloss": "Collar, or necklace",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "COLLAR",
+    "NECKLACE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.2811,
+    "w": 0.3612,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 81,
+   "form": "nambujyoⁱ",
+   "gloss": "Comal (a dish or plate)",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DISH",
+    "PLATE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.3014,
+    "w": 0.4248,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 82,
+   "form": "na",
+   "gloss": "Come, to",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "COME"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.3217,
+    "w": 0.1652,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 83,
+   "form": "txote",
+   "gloss": "Conch-shell",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1474,
+    "y": 0.3418,
+    "w": 0.2269,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 84,
+   "form": "nakaⁱ nakupasi",
+   "gloss": "Cook, a female",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1468,
+    "y": 0.3622,
+    "w": 0.576,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 85,
+   "form": "namasinyu′",
+   "gloss": "Corn-field",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.3827,
+    "w": 0.4469,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 86,
+   "form": "ndam bur′rio",
+   "gloss": "Corn-field",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1461,
+    "y": 0.3827,
+    "w": 0.4469,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 87,
+   "form": "naroti′",
+   "gloss": "Cotton",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "COTTON"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1455,
+    "y": 0.4227,
+    "w": 0.441,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 88,
+   "form": "tapakúsime naròti",
+   "gloss": "Cotton, thread of",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1455,
+    "y": 0.4227,
+    "w": 0.441,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 89,
+   "form": "tasosmo",
+   "gloss": "Dance, to",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DANCE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.4467,
+    "w": 0.2379,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 90,
+   "form": "banya nasinyamo",
+   "gloss": "Daughter",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DAUGHTER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1435,
+    "y": 0.4674,
+    "w": 0.5981,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 91,
+   "form": "mbájtioro",
+   "gloss": "Daughter-in-law",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DAUGHTER-IN-LAW"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.4873,
+    "w": 0.3307,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 92,
+   "form": "koⁱjme",
+   "gloss": "Dead",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DEAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1435,
+    "y": 0.507,
+    "w": 0.345,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 93,
+   "form": "gungupajo",
+   "gloss": "Deaf; = not hearing.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.5281,
+    "w": 0.3995,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 94,
+   "form": "nyúmba ngami",
+   "gloss": "Deer",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DEER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.548,
+    "w": 0.2626,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 95,
+   "form": "natamasimo",
+   "gloss": "Devil",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DEVIL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.5677,
+    "w": 0.2321,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 96,
+   "form": "nagaᵃnyu",
+   "gloss": "Die, to",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DIE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.5885,
+    "w": 0.4021,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 97,
+   "form": "koijme",
+   "gloss": "Die, to, imper.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.5885,
+    "w": 0.4021,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 98,
+   "form": "nambira",
+   "gloss": "Dish from a gourd",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.6077,
+    "w": 0.5215,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 99,
+   "form": "haⁱtsu",
+   "gloss": "Distant",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.6289,
+    "w": 0.1886,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 100,
+   "form": "nya síyu",
+   "gloss": "Door",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DOOR"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.6492,
+    "w": 0.1931,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 101,
+   "form": "koi ri (?)",
+   "gloss": "Drink, to, imper.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1455,
+    "y": 0.6695,
+    "w": 0.3274,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 102,
+   "form": "nyunsú",
+   "gloss": "Drum",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DRUM"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1429,
+    "y": 0.69,
+    "w": 0.3703,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 103,
+   "form": "nyumbi′",
+   "gloss": "Dog",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "DOG"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.7304,
+    "w": 0.3424,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 104,
+   "form": "nyumbi nyakaⁱ",
+   "gloss": "Dog, female",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.7304,
+    "w": 0.3424,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 105,
+   "form": "nyújmi",
+   "gloss": "Ear",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.7538,
+    "w": 0.1581,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 106,
+   "form": "nikupu′",
+   "gloss": "Earth, land",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.7737,
+    "w": 0.3943,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 107,
+   "form": "nambrome",
+   "gloss": "Earth, land",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1442,
+    "y": 0.7737,
+    "w": 0.3943,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 108,
+   "form": "nasu",
+   "gloss": "Eat, to",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "EAT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.7942,
+    "w": 0.3313,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 109,
+   "form": "koⁱta′",
+   "gloss": "Eat, to, imper.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1448,
+    "y": 0.7942,
+    "w": 0.3313,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 110,
+   "form": "nyuga-yori",
+   "gloss": "Egg",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "EGG"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1429,
+    "y": 0.8137,
+    "w": 0.3696,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 111,
+   "form": "nansoᵘa",
+   "gloss": "Egg-shell",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1429,
+    "y": 0.8334,
+    "w": 0.4293,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 112,
+   "form": "mendí",
+   "gloss": "Enclosure",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1416,
+    "y": 0.8714,
+    "w": 0.382,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 113,
+   "form": "mendi nyuᵃ",
+   "gloss": "Enclosure of stone",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1416,
+    "y": 0.8714,
+    "w": 0.382,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 114,
+   "form": "nigᵘa",
+   "gloss": "Excrement",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 2,
+    "x": 0.1422,
+    "y": 0.8929,
+    "w": 0.2204,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 115,
+   "form": "nate",
+   "gloss": "Eye",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1442,
+    "y": 0.1242,
+    "w": 0.1308,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 116,
+   "form": "ngroti",
+   "gloss": "Face",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FACE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1442,
+    "y": 0.1445,
+    "w": 0.369,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 117,
+   "form": "kᵘé",
+   "gloss": "Father",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.1642,
+    "w": 0.5215,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 118,
+   "form": "kújkᵘe",
+   "gloss": "Father",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.1642,
+    "w": 0.5215,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 119,
+   "form": "gooha",
+   "gloss": "Father",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.1642,
+    "w": 0.5215,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 120,
+   "form": "coehyo",
+   "gloss": "Father",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.1642,
+    "w": 0.5215,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 121,
+   "form": "napa yorí",
+   "gloss": "Feather",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FEATHER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.1863,
+    "w": 0.236,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 122,
+   "form": "nyaka",
+   "gloss": "Female, of animals",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.2048,
+    "w": 0.3197,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 123,
+   "form": "ndiro",
+   "gloss": "Finger",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FINGER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.2245,
+    "w": 0.7097,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 124,
+   "form": "monsu′",
+   "gloss": "Finger nail",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.2448,
+    "w": 0.3404,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 125,
+   "form": "munsú",
+   "gloss": "Finger nail",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.2448,
+    "w": 0.3404,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 126,
+   "form": "nyayu",
+   "gloss": "Fire",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1455,
+    "y": 0.2649,
+    "w": 0.3372,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 127,
+   "form": "naku",
+   "gloss": "Fire",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1455,
+    "y": 0.2649,
+    "w": 0.3372,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 128,
+   "form": "nahu",
+   "gloss": "Fire",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1455,
+    "y": 0.2649,
+    "w": 0.3372,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 129,
+   "form": "nyujú",
+   "gloss": "Fish",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FISH"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1455,
+    "y": 0.2854,
+    "w": 0.1529,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 130,
+   "form": "píjⁱ",
+   "gloss": "Flatus",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1455,
+    "y": 0.3055,
+    "w": 0.1445,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 131,
+   "form": "nyuⁱ",
+   "gloss": "Flea, louse, etc.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1455,
+    "y": 0.3256,
+    "w": 0.2652,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 132,
+   "form": "nampumi",
+   "gloss": "Flesh, for eating",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.3459,
+    "w": 0.3365,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 133,
+   "form": "nyupa nyugo",
+   "gloss": "Flint",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1461,
+    "y": 0.3663,
+    "w": 0.4469,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 134,
+   "form": "nyuri",
+   "gloss": "Flower",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FLOWER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1461,
+    "y": 0.3862,
+    "w": 0.5507,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 135,
+   "form": "niri",
+   "gloss": "Flower",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FLOWER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1461,
+    "y": 0.3862,
+    "w": 0.5507,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 136,
+   "form": "nimbrome",
+   "gloss": "Fly, a",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FLY (INSECT)"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1468,
+    "y": 0.4067,
+    "w": 0.2197,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 137,
+   "form": "nyumuta",
+   "gloss": "Food",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FOOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1468,
+    "y": 0.427,
+    "w": 0.3625,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 138,
+   "form": "ngirá",
+   "gloss": "Foot",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.4473,
+    "w": 0.1516,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 139,
+   "form": "gula",
+   "gloss": "Forehead",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FOREHEAD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.4674,
+    "w": 0.1925,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 140,
+   "form": "nijome",
+   "gloss": "Forest",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FOREST"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.4873,
+    "w": 0.2885,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 141,
+   "form": "n̄mandi",
+   "gloss": "Forest",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FOREST"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.4873,
+    "w": 0.2885,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 142,
+   "form": "nya nan̄gu",
+   "gloss": "Fork, a. Probably the forked stick, which supports the ridge-pole.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1468,
+    "y": 0.5076,
+    "w": 0.7324,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 143,
+   "form": "ngurí",
+   "gloss": "Friend",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FRIEND"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.548,
+    "w": 0.4761,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 144,
+   "form": "manku",
+   "gloss": "Friend",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FRIEND"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.548,
+    "w": 0.4761,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 145,
+   "form": "natakopó",
+   "gloss": "Frog",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FROG"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.5684,
+    "w": 0.3625,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 146,
+   "form": "narime",
+   "gloss": "Fruit",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FRUIT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.5883,
+    "w": 0.1762,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 147,
+   "form": "bayatimé",
+   "gloss": "Gall",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.6086,
+    "w": 0.1847,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 148,
+   "form": "nyuju yansu",
+   "gloss": "Gaspar. A fish sometimes called the “lizard fish.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1474,
+    "y": 0.6279,
+    "w": 0.7343,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 149,
+   "form": "nasunyamo",
+   "gloss": "Girl",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "GIRL"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.6732,
+    "w": 0.3813,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 150,
+   "form": "najiñamu",
+   "gloss": "Girl",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "concepts": [
+    "GIRL"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.6732,
+    "w": 0.3813,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 151,
+   "form": "kupan̄keme Dio",
+   "gloss": "God",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "GOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.6937,
+    "w": 0.7324,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 152,
+   "form": "nikus′pᵘa",
+   "gloss": "God. (Our Lord.)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.6937,
+    "w": 0.7324,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 153,
+   "form": "gopahemedeo",
+   "gloss": "God",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "GOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1221,
+    "y": 0.714,
+    "w": 0.4955,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 154,
+   "form": "pami",
+   "gloss": "Good",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1494,
+    "y": 0.7356,
+    "w": 0.3054,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 155,
+   "form": "pame",
+   "gloss": "Good",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1494,
+    "y": 0.7356,
+    "w": 0.3054,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 156,
+   "form": "yame",
+   "gloss": "Good",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1494,
+    "y": 0.7356,
+    "w": 0.3054,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 157,
+   "form": "yokᵘe",
+   "gloss": "Great",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1494,
+    "y": 0.754,
+    "w": 0.2742,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 158,
+   "form": "yokᵘeme",
+   "gloss": "Great",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1494,
+    "y": 0.754,
+    "w": 0.2742,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 159,
+   "form": "apame",
+   "gloss": "Green",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "GREEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.7762,
+    "w": 0.2775,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 160,
+   "form": "yapame",
+   "gloss": "Green",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "GREEN"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.7762,
+    "w": 0.2775,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 161,
+   "form": "narí",
+   "gloss": "Guacal (small dish)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.7945,
+    "w": 0.3106,
+    "h": 0.0198,
+    "approx": true
+   }
+  },
+  {
+   "n": 162,
+   "form": "nikonyo′",
+   "gloss": "Guayabo (a fruit)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.8146,
+    "w": 0.3424,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 163,
+   "form": "nimbi′",
+   "gloss": "Hair",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HAIR"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.8375,
+    "w": 0.162,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 164,
+   "form": "nyukúsᵘa",
+   "gloss": "Half-breed",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.8574,
+    "w": 0.2606,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 165,
+   "form": "nyu",
+   "gloss": "Hamack",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.8773,
+    "w": 0.3657,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 166,
+   "form": "ndiro",
+   "gloss": "Hand",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.897,
+    "w": 0.6097,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 167,
+   "form": "nimpe",
+   "gloss": "Hat",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HAT"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1487,
+    "y": 0.1141,
+    "w": 0.149,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 168,
+   "form": "nimunguyá",
+   "gloss": "Hatchet",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "AXE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1494,
+    "y": 0.1346,
+    "w": 0.2574,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 169,
+   "form": "nake′",
+   "gloss": "Hawk",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HAWK"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.15,
+    "y": 0.1547,
+    "w": 0.1639,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 170,
+   "form": "neje",
+   "gloss": "He, pron.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.15,
+    "y": 0.1748,
+    "w": 0.1821,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 171,
+   "form": "ngu′ kimo",
+   "gloss": "Head",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1513,
+    "y": 0.1947,
+    "w": 0.2139,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 172,
+   "form": "nambume",
+   "gloss": "Heart",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HEART"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.15,
+    "y": 0.2146,
+    "w": 0.2106,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 173,
+   "form": "nakupᵘi",
+   "gloss": "Heaven, sky",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.15,
+    "y": 0.2354,
+    "w": 0.3839,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 174,
+   "form": "nakujpu",
+   "gloss": "Heaven, sky",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.15,
+    "y": 0.2354,
+    "w": 0.3839,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 175,
+   "form": "arime",
+   "gloss": "Heavy",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HEAVY"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.15,
+    "y": 0.2559,
+    "w": 0.1743,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 176,
+   "form": "notome",
+   "gloss": "Henequen (a fibrous plant)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1513,
+    "y": 0.2963,
+    "w": 0.4326,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 177,
+   "form": "opome",
+   "gloss": "High",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HIGH"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1513,
+    "y": 0.3187,
+    "w": 0.1685,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 178,
+   "form": "bajarítojo",
+   "gloss": "Hoe",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HOE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1474,
+    "y": 0.3369,
+    "w": 0.1938,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 179,
+   "form": "nyuju",
+   "gloss": "Hog",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1507,
+    "y": 0.3778,
+    "w": 0.4819,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 180,
+   "form": "nyuju mandi",
+   "gloss": "Hog, wild",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1507,
+    "y": 0.3778,
+    "w": 0.4819,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 181,
+   "form": "nambo′ pu",
+   "gloss": "Honey",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HONEY"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1513,
+    "y": 0.3981,
+    "w": 0.3249,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 182,
+   "form": "nombó",
+   "gloss": "Honey",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HONEY"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1513,
+    "y": 0.3981,
+    "w": 0.3249,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 183,
+   "form": "nimbomo",
+   "gloss": "Horn",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HORN (ANATOMY)"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1533,
+    "y": 0.4184,
+    "w": 0.2029,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 184,
+   "form": "nyumpie′",
+   "gloss": "Horse",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HORSE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.15,
+    "y": 0.4387,
+    "w": 0.3917,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 185,
+   "form": "tsujmu",
+   "gloss": "Hot",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HOT"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.152,
+    "y": 0.4592,
+    "w": 0.2742,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 186,
+   "form": "yátsumu",
+   "gloss": "Hot",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HOT"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.152,
+    "y": 0.4592,
+    "w": 0.2742,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 187,
+   "form": "nan̄gu",
+   "gloss": "House",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.152,
+    "y": 0.4814,
+    "w": 0.234,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 188,
+   "form": "nge",
+   "gloss": "House",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.152,
+    "y": 0.4814,
+    "w": 0.234,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 189,
+   "form": "bohᵘe",
+   "gloss": "Husband",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HUSBAND"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1526,
+    "y": 0.4992,
+    "w": 0.4825,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 190,
+   "form": "nyumbu",
+   "gloss": "Iguana",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "IGUANA"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.152,
+    "y": 0.5197,
+    "w": 0.4735,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 191,
+   "form": "namba′jimo",
+   "gloss": "Indian, an",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.152,
+    "y": 0.54,
+    "w": 0.2879,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 192,
+   "form": "nimbúgu",
+   "gloss": "Jar, of pottery",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.152,
+    "y": 0.561,
+    "w": 0.3112,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 193,
+   "form": "nyúnsu",
+   "gloss": "Jicaro (tall jar)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1513,
+    "y": 0.5813,
+    "w": 0.2995,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 194,
+   "form": "tambajme",
+   "gloss": "Kill, to",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "KILL"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1539,
+    "y": 0.6012,
+    "w": 0.2308,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 195,
+   "form": "nakupasi",
+   "gloss": "Kitchen",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "KITCHEN"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1533,
+    "y": 0.6217,
+    "w": 0.2314,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 196,
+   "form": "ninda",
+   "gloss": "Lake",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "LAKE"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1546,
+    "y": 0.642,
+    "w": 0.1561,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 197,
+   "form": "nyuma′",
+   "gloss": "Leaf",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "LEAF"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1539,
+    "y": 0.6621,
+    "w": 0.173,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 198,
+   "form": "ngiko",
+   "gloss": "Leg",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "LEG"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1539,
+    "y": 0.6828,
+    "w": 0.1451,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 199,
+   "form": "ngári me",
+   "gloss": "Light, adj.; = not-heavy.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1533,
+    "y": 0.7029,
+    "w": 0.4228,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 200,
+   "form": "kŏyo′mo (?)",
+   "gloss": "Lightning",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "LIGHTNING"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1546,
+    "y": 0.7231,
+    "w": 0.2905,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 201,
+   "form": "nyumbú nyangami",
+   "gloss": "Lion, couguar",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1546,
+    "y": 0.7436,
+    "w": 0.5786,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 202,
+   "form": "kame",
+   "gloss": "Little",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1539,
+    "y": 0.7622,
+    "w": 0.2853,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 203,
+   "form": "ñamu",
+   "gloss": "Little",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "box": {
+    "page": 4,
+    "x": 0.1539,
+    "y": 0.7622,
+    "w": 0.2853,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 204,
+   "form": "nyukú",
+   "gloss": "Lizard",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "LIZARD"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1552,
+    "y": 0.784,
+    "w": 0.1853,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 205,
+   "form": "nyamo",
+   "gloss": "Low",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "LOW"
+   ],
+   "box": {
+    "page": 4,
+    "x": 0.1539,
+    "y": 0.8037,
+    "w": 0.3417,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 206,
+   "form": "nampúj",
+   "gloss": "Macana (an iron implement for cutting brush)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1539,
+    "y": 0.8232,
+    "w": 0.6584,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 207,
+   "form": "napalumu",
+   "gloss": "Mecapal (a net for carrying loads)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1526,
+    "y": 0.8429,
+    "w": 0.5487,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 208,
+   "form": "nímbⁱu",
+   "gloss": "Machete (a heavy knife)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 4,
+    "x": 0.1526,
+    "y": 0.8622,
+    "w": 0.4021,
+    "h": 0.0198,
+    "approx": true
+   }
+  },
+  {
+   "n": 209,
+   "form": "namá",
+   "gloss": "Maize",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MAIZE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.1191,
+    "w": 0.255,
+    "h": 0.0192,
+    "approx": true
+   }
+  },
+  {
+   "n": 210,
+   "form": "nyupó",
+   "gloss": "Maize, ear of",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.1191,
+    "w": 0.255,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 211,
+   "form": "neje′",
+   "gloss": "Maize, cob of",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1398,
+    "y": 0.1392,
+    "w": 0.2427,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 212,
+   "form": "nyopome",
+   "gloss": "Maize, green",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.1614,
+    "w": 0.2842,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 213,
+   "form": "nyu′ritu",
+   "gloss": "Maize, cooked (nistamal)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1405,
+    "y": 0.1794,
+    "w": 0.4192,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 214,
+   "form": "nambima",
+   "gloss": "Maize, masa of",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1405,
+    "y": 0.1995,
+    "w": 0.3121,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 215,
+   "form": "jᵘe",
+   "gloss": "Male, of animals",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.2197,
+    "w": 0.3005,
+    "h": 0.0192,
+    "approx": true
+   }
+  },
+  {
+   "n": 216,
+   "form": "fᵘe",
+   "gloss": "Male, of animals",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.2197,
+    "w": 0.3005,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 217,
+   "form": "su ngitsu",
+   "gloss": "Mamma",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.2404,
+    "w": 0.3102,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 218,
+   "form": "ngisu",
+   "gloss": "Mamma",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.2404,
+    "w": 0.3102,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 219,
+   "form": "ndijpu",
+   "gloss": "Man (homo)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.2601,
+    "w": 0.4367,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 220,
+   "form": "nyugo",
+   "gloss": "Man (vir)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.2802,
+    "w": 0.6561,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 221,
+   "form": "nojue",
+   "gloss": "Man (vir)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.2802,
+    "w": 0.6561,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 222,
+   "form": "enkaj",
+   "gloss": "Man (vir)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.2802,
+    "w": 0.6561,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 223,
+   "form": "nuho",
+   "gloss": "Man (vir)",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.2802,
+    "w": 0.6561,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 224,
+   "form": "nambu sán̄gui",
+   "gloss": "Mantle, of cotton",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1418,
+    "y": 0.3007,
+    "w": 0.6411,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 225,
+   "form": "nimbu ranguma",
+   "gloss": "Mantle, of cotton",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "box": {
+    "page": 5,
+    "x": 0.1418,
+    "y": 0.3007,
+    "w": 0.6411,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 226,
+   "form": "koipujma nasominyamo",
+   "gloss": "Married man",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.3208,
+    "w": 0.4575,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 227,
+   "form": "nojí",
+   "gloss": "Married woman",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.3407,
+    "w": 0.2609,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 228,
+   "form": "nuri",
+   "gloss": "Mat",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MAT"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.361,
+    "w": 0.1285,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 229,
+   "form": "ndiro nyupa (hand-stone)",
+   "gloss": "Metapail (hand-stone for pounding grain)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.3807,
+    "w": 0.7326,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 230,
+   "form": "nyupá",
+   "gloss": "Metate (mealing stone, mortar); = stone.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.4215,
+    "w": 0.5814,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 231,
+   "form": "nasinyamo tapa′ kupᵘi",
+   "gloss": "Mill woman, a",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1444,
+    "y": 0.4412,
+    "w": 0.4575,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 232,
+   "form": "nyu′kupu",
+   "gloss": "Mole",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOLE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.4613,
+    "w": 0.4348,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 233,
+   "form": "najmo′",
+   "gloss": "Money",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MONEY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.4817,
+    "w": 0.377,
+    "h": 0.0192
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed najmo.′ with the prime after the full stop",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 234,
+   "form": "nambi",
+   "gloss": "Monkey",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MONKEY"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.5018,
+    "w": 0.1986,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 235,
+   "form": "yu",
+   "gloss": "Moon",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5221,
+    "w": 0.294,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 236,
+   "form": "ngumo",
+   "gloss": "Mother",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5438,
+    "w": 0.6931,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 237,
+   "form": "nyame",
+   "gloss": "Mother",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5438,
+    "w": 0.6931,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 238,
+   "form": "ngimo",
+   "gloss": "Mother",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5438,
+    "w": 0.6931,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 239,
+   "form": "goomo",
+   "gloss": "Mother",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5438,
+    "w": 0.6931,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 240,
+   "form": "guirmoh",
+   "gloss": "Mother",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5438,
+    "w": 0.6931,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 241,
+   "form": "tiri",
+   "gloss": "Mountain, hill",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5623,
+    "w": 0.294,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 242,
+   "form": "diri",
+   "gloss": "Mountain, hill",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5623,
+    "w": 0.294,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 243,
+   "form": "nyunsu",
+   "gloss": "Mouth",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1437,
+    "y": 0.5824,
+    "w": 0.3232,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 244,
+   "form": "ñunzu",
+   "gloss": "Mouth",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1437,
+    "y": 0.5824,
+    "w": 0.3232,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 245,
+   "form": "pókopi",
+   "gloss": "Much",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MUCH"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1444,
+    "y": 0.6027,
+    "w": 0.1759,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 246,
+   "form": "néju",
+   "gloss": "Musquito",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1437,
+    "y": 0.6245,
+    "w": 0.1914,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 247,
+   "form": "nyuga mpume",
+   "gloss": "Nacatamal (maize cooked with flesh)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.646,
+    "w": 0.7346,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 248,
+   "form": "ngutinyamo",
+   "gloss": "Navel",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "NAVEL"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.6903,
+    "w": 0.2421,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 249,
+   "form": "kopunapu",
+   "gloss": "Near",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "NEAR"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.7104,
+    "w": 0.2051,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 250,
+   "form": "nkoⁱ",
+   "gloss": "Neck",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "NECK"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.7303,
+    "w": 0.1421,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 251,
+   "form": "nanso′me",
+   "gloss": "Negro, a",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.75,
+    "w": 0.4192,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 252,
+   "form": "batsún kényamo",
+   "gloss": "Nephew",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "NEPHEW"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.7701,
+    "w": 0.3167,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 253,
+   "form": "ngä",
+   "gloss": "Nest",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "NEST"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.7906,
+    "w": 0.3108,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 254,
+   "form": "niskupu",
+   "gloss": "Net (for carrying)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.8101,
+    "w": 0.4166,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 255,
+   "form": "namu",
+   "gloss": "Net (for carrying)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.8101,
+    "w": 0.4166,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 256,
+   "form": "najkupu",
+   "gloss": "Net (for fishing)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.8298,
+    "w": 0.5328,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 257,
+   "form": "niskupu se yuju",
+   "gloss": "Net (for fishing)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.8298,
+    "w": 0.5328,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 258,
+   "form": "koyujmi (it is now night)",
+   "gloss": "Night",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "NIGHT"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.8495,
+    "w": 0.3991,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 259,
+   "form": "áku",
+   "gloss": "No",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "NO"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1437,
+    "y": 0.8688,
+    "w": 0.1136,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 260,
+   "form": "nyungú",
+   "gloss": "Nose",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1418,
+    "y": 0.8897,
+    "w": 0.316,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 261,
+   "form": "nuñgu",
+   "gloss": "Nose",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1418,
+    "y": 0.8897,
+    "w": 0.316,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 262,
+   "form": "kopo′",
+   "gloss": "Old, man",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1481,
+    "y": 0.118,
+    "w": 0.4151,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 263,
+   "form": "nakaⁱ",
+   "gloss": "Old woman",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.15,
+    "y": 0.1369,
+    "w": 0.3469,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 264,
+   "form": "naskaⁱme",
+   "gloss": "Old woman",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.15,
+    "y": 0.1369,
+    "w": 0.3469,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 265,
+   "form": "niyú",
+   "gloss": "Opossum",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "OPOSSUM"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.15,
+    "y": 0.1588,
+    "w": 0.1905,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 266,
+   "form": "butájmu",
+   "gloss": "Orphan",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ORPHAN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.15,
+    "y": 0.1789,
+    "w": 0.2152,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 267,
+   "form": "gaime",
+   "gloss": "Pain",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "PAIN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.2027,
+    "w": 0.1555,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 268,
+   "form": "nimbusojo",
+   "gloss": "Parrot",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "PARROT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.2228,
+    "w": 0.2288,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 269,
+   "form": "narimbame",
+   "gloss": "Pearl color (nacar)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.2413,
+    "w": 0.3826,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 270,
+   "form": "nipa",
+   "gloss": "Pebble",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.2633,
+    "w": 0.3352,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 271,
+   "form": "buᵃyore",
+   "gloss": "Penis",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "PENIS"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1487,
+    "y": 0.2836,
+    "w": 0.186,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 272,
+   "form": "nimbusame",
+   "gloss": "Petticoats",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1507,
+    "y": 0.3039,
+    "w": 0.674,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 273,
+   "form": "nambusangume",
+   "gloss": "Petticoats",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1507,
+    "y": 0.3039,
+    "w": 0.674,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 274,
+   "form": "nyurinyamo",
+   "gloss": "Pigeon",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.15,
+    "y": 0.3242,
+    "w": 0.2541,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 275,
+   "form": "nindi",
+   "gloss": "Pineapple",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "PINEAPPLE"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1507,
+    "y": 0.3441,
+    "w": 0.208,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 276,
+   "form": "nambari",
+   "gloss": "Pinole (maize roasted and pulverized)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.15,
+    "y": 0.3626,
+    "w": 0.5701,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 277,
+   "form": "nyundi",
+   "gloss": "Pisote (a badger?)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.3845,
+    "w": 0.3333,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 278,
+   "form": "nirinte",
+   "gloss": "Plantain, green",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.4048,
+    "w": 0.4066,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 279,
+   "form": "nikotona",
+   "gloss": "Plantain, green",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.4048,
+    "w": 0.4066,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 280,
+   "form": "ndurime",
+   "gloss": "Plantain, ripe",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.4249,
+    "w": 0.2885,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 281,
+   "form": "nambira",
+   "gloss": "Plate (of dried gourd)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1487,
+    "y": 0.4436,
+    "w": 0.3852,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 282,
+   "form": "napopo",
+   "gloss": "Pleiades, the",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.4656,
+    "w": 0.2665,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 283,
+   "form": "nambájimo",
+   "gloss": "Poor",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "POOR"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1487,
+    "y": 0.4857,
+    "w": 0.3852,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 284,
+   "form": "nambainjume",
+   "gloss": "Poor",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "POOR"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1487,
+    "y": 0.4857,
+    "w": 0.3852,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 285,
+   "form": "tapustxuya",
+   "gloss": "Pretty",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1481,
+    "y": 0.5066,
+    "w": 0.2372,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 286,
+   "form": "kuᵘjkᵘé",
+   "gloss": "Priest",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "PRIEST"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1494,
+    "y": 0.5247,
+    "w": 0.1821,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 287,
+   "form": "sungipᵘai motxo′tete",
+   "gloss": "Privates (female)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1487,
+    "y": 0.5466,
+    "w": 0.4728,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 288,
+   "form": "nyuku",
+   "gloss": "Rabbit",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "RABBIT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.5702,
+    "w": 0.3761,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 289,
+   "form": "nimbu",
+   "gloss": "Rain",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "RAIN (RAINING)"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1468,
+    "y": 0.5905,
+    "w": 0.343,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 290,
+   "form": "nan̄gi",
+   "gloss": "Rat",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "RAT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1468,
+    "y": 0.611,
+    "w": 0.1419,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 291,
+   "form": "arimbome",
+   "gloss": "Red",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "RED"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.6307,
+    "w": 0.1951,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 292,
+   "form": "néjeri",
+   "gloss": "Reed",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "REED"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.6512,
+    "w": 0.1581,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 293,
+   "form": "nansoᵘa′",
+   "gloss": "Rind (peel)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.6699,
+    "w": 0.4306,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 294,
+   "form": "neju",
+   "gloss": "River",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "RIVER"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.6919,
+    "w": 0.1496,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 295,
+   "form": "niro",
+   "gloss": "Road",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ROAD"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.712,
+    "w": 0.1425,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 296,
+   "form": "nimú",
+   "gloss": "Roof",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ROOF"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.7323,
+    "w": 0.2632,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 297,
+   "form": "nakamu′",
+   "gloss": "Roof",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "ROOF"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.7323,
+    "w": 0.2632,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 298,
+   "form": "nakangu",
+   "gloss": "Room, apartment",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1468,
+    "y": 0.7522,
+    "w": 0.5104,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 299,
+   "form": "nyuⁱ",
+   "gloss": "Rope, string (mecate)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1468,
+    "y": 0.7727,
+    "w": 0.3365,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 300,
+   "form": "nimú",
+   "gloss": "Sacate (a species of grass)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.7959,
+    "w": 0.502,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 301,
+   "form": "nakamo",
+   "gloss": "Sacate (a species of grass)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.7959,
+    "w": 0.502,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 302,
+   "form": "nimbójmo",
+   "gloss": "Saliva",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SALIVA"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1474,
+    "y": 0.8158,
+    "w": 0.2184,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 303,
+   "form": "niri",
+   "gloss": "Salt",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SALT"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1468,
+    "y": 0.8355,
+    "w": 0.123,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 304,
+   "form": "nyansu",
+   "gloss": "Sandal, or moccasin",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOCCASIN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1461,
+    "y": 0.8552,
+    "w": 0.4306,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 305,
+   "form": "ninsu",
+   "gloss": "Sandal, or moccasin",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOCCASIN"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1461,
+    "y": 0.8552,
+    "w": 0.4306,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 306,
+   "form": "noxa′",
+   "gloss": "Sapote, red (a fruit)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1455,
+    "y": 0.8745,
+    "w": 0.4287,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 307,
+   "form": "nyuxa′",
+   "gloss": "Sapote, red (a fruit)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 6,
+    "x": 0.1455,
+    "y": 0.8745,
+    "w": 0.4287,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 308,
+   "form": "nyumbukukí",
+   "gloss": "Scorpion",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SCORPION"
+   ],
+   "box": {
+    "page": 6,
+    "x": 0.1461,
+    "y": 0.8946,
+    "w": 0.282,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 309,
+   "form": "nimbu yumbu",
+   "gloss": "Sea",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SEA"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1409,
+    "y": 0.1235,
+    "w": 0.236,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 310,
+   "form": "neja",
+   "gloss": "She, pron.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1409,
+    "y": 0.1439,
+    "w": 0.3047,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 311,
+   "form": "mboyú",
+   "gloss": "Shirt, for men",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1416,
+    "y": 0.1646,
+    "w": 0.2755,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 312,
+   "form": "nayu",
+   "gloss": "Shirt, of women",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1429,
+    "y": 0.1861,
+    "w": 0.2749,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 313,
+   "form": "ninda",
+   "gloss": "Shore",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SHORE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1422,
+    "y": 0.2042,
+    "w": 0.3255,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 314,
+   "form": "inkuⁱ",
+   "gloss": "Shoulder",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SHOULDER"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1429,
+    "y": 0.2245,
+    "w": 0.1944,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 315,
+   "form": "najmo",
+   "gloss": "Silver",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SILVER"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1409,
+    "y": 0.245,
+    "w": 0.3612,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 316,
+   "form": "undamo",
+   "gloss": "Sing, to",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SING"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1422,
+    "y": 0.2647,
+    "w": 0.2158,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 317,
+   "form": "boronyamo",
+   "gloss": "Sister",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SISTER"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1403,
+    "y": 0.2846,
+    "w": 0.5293,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 318,
+   "form": "mambo",
+   "gloss": "Sister",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SISTER"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1403,
+    "y": 0.2846,
+    "w": 0.5293,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 319,
+   "form": "nínsu",
+   "gloss": "Skin, hide (of animals)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1416,
+    "y": 0.3055,
+    "w": 0.5546,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 320,
+   "form": "nansú",
+   "gloss": "Skin, hide (of animals)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1416,
+    "y": 0.3055,
+    "w": 0.5546,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 321,
+   "form": "nyún su",
+   "gloss": "Skin, hide (of animals)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1416,
+    "y": 0.3055,
+    "w": 0.5546,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 322,
+   "form": "nagu",
+   "gloss": "Sleep, to",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SLEEP"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1422,
+    "y": 0.326,
+    "w": 0.1931,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 323,
+   "form": "txote",
+   "gloss": "Small",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1422,
+    "y": 0.3455,
+    "w": 0.4079,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 324,
+   "form": "nyamo",
+   "gloss": "Small",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1422,
+    "y": 0.3455,
+    "w": 0.4079,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 325,
+   "form": "nyujmi",
+   "gloss": "Smoke",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SMOKE (INHALE)"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1429,
+    "y": 0.3659,
+    "w": 0.3313,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 326,
+   "form": "nemare",
+   "gloss": "Smoke",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "SMOKE (INHALE)"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1429,
+    "y": 0.3659,
+    "w": 0.3313,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 327,
+   "form": "nyurí",
+   "gloss": "Snake",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SNAKE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1422,
+    "y": 0.3855,
+    "w": 0.6253,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 328,
+   "form": "banya",
+   "gloss": "Son",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SON"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1442,
+    "y": 0.4065,
+    "w": 0.1477,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 329,
+   "form": "ngismó",
+   "gloss": "Son-in-law",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SON-IN-LAW"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1442,
+    "y": 0.4266,
+    "w": 0.2372,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 330,
+   "form": "nyuᵘja",
+   "gloss": "Sorcerer",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SORCERER"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1455,
+    "y": 0.4469,
+    "w": 0.2029,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 331,
+   "form": "yagu",
+   "gloss": "Sour",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SOUR"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1461,
+    "y": 0.4693,
+    "w": 0.1451,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 332,
+   "form": "nata",
+   "gloss": "Speak, to",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SPEAK"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1455,
+    "y": 0.4873,
+    "w": 0.3872,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 333,
+   "form": "papa′me",
+   "gloss": "Speak, to, imper.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1455,
+    "y": 0.4873,
+    "w": 0.3872,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 334,
+   "form": "naré",
+   "gloss": "Squirrel",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SQUIRREL"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1481,
+    "y": 0.5074,
+    "w": 0.1769,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 335,
+   "form": "nyutí",
+   "gloss": "Star",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1442,
+    "y": 0.5271,
+    "w": 0.5637,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 336,
+   "form": "nuti",
+   "gloss": "Star",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "R.",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1442,
+    "y": 0.5271,
+    "w": 0.5637,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 337,
+   "form": "nuete",
+   "gloss": "Star",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1442,
+    "y": 0.5271,
+    "w": 0.5637,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 338,
+   "form": "nyupá",
+   "gloss": "Stone, rock",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.5478,
+    "w": 0.3567,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 339,
+   "form": "nipa",
+   "gloss": "Stone, rock (pl.)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.5478,
+    "w": 0.3567,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 340,
+   "form": "nambu ku ta′",
+   "gloss": "Stool",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "STOOL"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.5667,
+    "w": 0.2496,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 341,
+   "form": "nombó",
+   "gloss": "Sugar",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SUGAR"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1474,
+    "y": 0.5883,
+    "w": 0.3534,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 342,
+   "form": "nyumbᵘi",
+   "gloss": "Sun",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.608,
+    "w": 0.7259,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 343,
+   "form": "nomo",
+   "gloss": "Sun",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.608,
+    "w": 0.7259,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 344,
+   "form": "numbu",
+   "gloss": "Sun",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.608,
+    "w": 0.7259,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 345,
+   "form": "nombo′",
+   "gloss": "Sweet",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SWEET"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.6287,
+    "w": 0.1886,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 346,
+   "form": "nyuga",
+   "gloss": "Tamal (a dumpling of sweetened maize)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1455,
+    "y": 0.6517,
+    "w": 0.5708,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 347,
+   "form": "nyumpié mandi",
+   "gloss": "Tapir, the",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TAPIR"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1448,
+    "y": 0.6724,
+    "w": 0.5091,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 348,
+   "form": "nimbu nate",
+   "gloss": "Tear, a",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TEAR (SHRED)"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1461,
+    "y": 0.6925,
+    "w": 0.5169,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 349,
+   "form": "hajmi nyugu (three stones)",
+   "gloss": "Tenamaste or cooking stone",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1461,
+    "y": 0.7132,
+    "w": 0.733,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 350,
+   "form": "nakupasí (see, to cook)",
+   "gloss": "Tenamaste or cooking stone",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1215,
+    "y": 0.7337,
+    "w": 0.4177,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 351,
+   "form": "nikusugo′",
+   "gloss": "Tenamaste or cooking stone",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1215,
+    "y": 0.7337,
+    "w": 0.4177,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 352,
+   "form": "tiposi′tinyo",
+   "gloss": "Thief",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "THIEF"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.7534,
+    "w": 0.2275,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 353,
+   "form": "ni",
+   "gloss": "Thorn",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "THORN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1474,
+    "y": 0.7739,
+    "w": 0.2035,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 354,
+   "form": "nindi",
+   "gloss": "Thorn",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "THORN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1474,
+    "y": 0.7739,
+    "w": 0.2035,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 355,
+   "form": "Koi tapu′meme",
+   "gloss": "Thunder; lit, “it thunders.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.7922,
+    "w": 0.5552,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 356,
+   "form": "nyújᵘa",
+   "gloss": "Thrush. A species of Caprimulgus.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.8133,
+    "w": 0.5254,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 357,
+   "form": "nambisá",
+   "gloss": "Tick",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TICK"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1474,
+    "y": 0.8334,
+    "w": 0.3002,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 358,
+   "form": "nansumá",
+   "gloss": "Tick",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TICK"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1474,
+    "y": 0.8334,
+    "w": 0.3002,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 359,
+   "form": "nyumbú",
+   "gloss": "Tiger, jaguar",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1474,
+    "y": 0.8531,
+    "w": 0.4767,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 360,
+   "form": "nimbyusi",
+   "gloss": "Tiste (a drink of cacao, etc.)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 7,
+    "x": 0.1474,
+    "y": 0.8722,
+    "w": 0.6493,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 361,
+   "form": "natakopó",
+   "gloss": "Toad",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TOAD"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1487,
+    "y": 0.8931,
+    "w": 0.1977,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 362,
+   "form": "nyumurime",
+   "gloss": "Tobacco",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TOBACCO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.1082,
+    "w": 0.7359,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 363,
+   "form": "nimburime",
+   "gloss": "Tobacco",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TOBACCO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.1082,
+    "w": 0.7359,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 364,
+   "form": "nemurema",
+   "gloss": "Tobacco",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "TOBACCO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.1082,
+    "w": 0.7359,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 365,
+   "form": "fasomo nimbu rimi",
+   "gloss": "To smoke tobacco",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1178,
+    "y": 0.1269,
+    "w": 0.3355,
+    "h": 0.0192
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "first letter printed f (compare tasosmo, to dance)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 366,
+   "form": "naripo",
+   "gloss": "Tomate",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.1489,
+    "w": 0.196,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 367,
+   "form": "majimi",
+   "gloss": "To-morrow",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TOMORROW"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.169,
+    "w": 0.4679,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 368,
+   "form": "grijᵘí",
+   "gloss": "Tongue",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TONGUE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.1891,
+    "w": 0.1785,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 369,
+   "form": "niji",
+   "gloss": "Tooth",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.147,
+    "y": 0.209,
+    "w": 0.1428,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 370,
+   "form": "noⁱ",
+   "gloss": "Tortilla",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.2293,
+    "w": 0.1544,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 371,
+   "form": "nyua yan̄jí",
+   "gloss": "Totoposte (a kind of corn-bread)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.2498,
+    "w": 0.5412,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 372,
+   "form": "namá puma",
+   "gloss": "Town",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TOWN"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.272,
+    "w": 0.3679,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 373,
+   "form": "namépume",
+   "gloss": "Town",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TOWN"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.272,
+    "w": 0.3679,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 374,
+   "form": "nya",
+   "gloss": "Tree",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.2904,
+    "w": 0.3011,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 375,
+   "form": "nimbóya",
+   "gloss": "Trough",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "TROUGH"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.3108,
+    "w": 0.3997,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 376,
+   "form": "nyuka",
+   "gloss": "Turtle, of water",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.3313,
+    "w": 0.2894,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 377,
+   "form": "ganyame",
+   "gloss": "Ugly",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "UGLY"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.3512,
+    "w": 0.3517,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 378,
+   "form": "nyukanyamu",
+   "gloss": "Unio (the shell so-called)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.3711,
+    "w": 0.4757,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 379,
+   "form": "ndipí",
+   "gloss": "Vapor (mist, steam, etc.)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.3916,
+    "w": 0.379,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 380,
+   "form": "nojpú",
+   "gloss": "Vase (tinaja)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.4121,
+    "w": 0.2531,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 381,
+   "form": "nasinyamo tapapa′poro",
+   "gloss": "Washwoman",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.4328,
+    "w": 0.4504,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 382,
+   "form": "najú (?)",
+   "gloss": "Wasp",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WASP"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.4525,
+    "w": 0.1888,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 383,
+   "form": "nimbú",
+   "gloss": "Water",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.4728,
+    "w": 0.1798,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 384,
+   "form": "nyu",
+   "gloss": "Wax",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.4954,
+    "w": 0.1343,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 385,
+   "form": "kita",
+   "gloss": "Well (noun)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.5122,
+    "w": 0.22,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 386,
+   "form": "nde",
+   "gloss": "Where?",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WHERE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.5321,
+    "w": 0.1778,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 387,
+   "form": "nandirime",
+   "gloss": "White",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.5545,
+    "w": 0.2226,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 388,
+   "form": "mboome",
+   "gloss": "Wife",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WIFE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.575,
+    "w": 0.4848,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 389,
+   "form": "njujmi",
+   "gloss": "Wife",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WIFE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.575,
+    "w": 0.4848,
+    "h": 0.0192
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "first letter damaged in the print: n or r",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 390,
+   "form": "nitiu′",
+   "gloss": "Wind",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WIND"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.5947,
+    "w": 0.3868,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 391,
+   "form": "níjtⁱu",
+   "gloss": "Wind",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WIND"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.5947,
+    "w": 0.3868,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 392,
+   "form": "neshtu",
+   "gloss": "Wind",
+   "section": "Vocabulary: English–Mangue.",
+   "col": "S.",
+   "concepts": [
+    "WIND"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.5947,
+    "w": 0.3868,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 393,
+   "form": "noji",
+   "gloss": "Woman",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.147,
+    "y": 0.615,
+    "w": 0.2291,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 394,
+   "form": "nasi",
+   "gloss": "Woman",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.147,
+    "y": 0.615,
+    "w": 0.2291,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 395,
+   "form": "nya",
+   "gloss": "Wood",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WOOD"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.6364,
+    "w": 0.2946,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 396,
+   "form": "nindomi (?)",
+   "gloss": "Wood",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "WOOD"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.145,
+    "y": 0.6364,
+    "w": 0.2946,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 397,
+   "form": "nandiume",
+   "gloss": "Yellow",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "YELLOW"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.6552,
+    "w": 0.2284,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 398,
+   "form": "un",
+   "gloss": "Yes",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "YES"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.6768,
+    "w": 0.2317,
+    "h": 0.0192
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "a faint mark above the word may be a macron over n",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 399,
+   "form": "taspo (?)",
+   "gloss": "Yes",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "YES"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.6768,
+    "w": 0.2317,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 400,
+   "form": "yajimi",
+   "gloss": "Yesterday",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "YESTERDAY"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.1463,
+    "y": 0.6969,
+    "w": 0.2265,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 401,
+   "form": "noya",
+   "gloss": "Yuca (the Yatropha manihot)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.7182,
+    "w": 0.6723,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 402,
+   "form": "nuya",
+   "gloss": "Yuca (the Yatropha manihot)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.7182,
+    "w": 0.6723,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 403,
+   "form": "tike",
+   "gloss": "1.",
+   "section": "Numerals.",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3825,
+    "y": 0.7703,
+    "w": 0.096,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 404,
+   "form": "ha",
+   "gloss": "2.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3825,
+    "y": 0.7778,
+    "w": 0.2382,
+    "h": 0.0192,
+    "approx": true
+   }
+  },
+  {
+   "n": 405,
+   "form": "ja",
+   "gloss": "2.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3825,
+    "y": 0.7852,
+    "w": 0.2382,
+    "h": 0.0192,
+    "approx": true
+   }
+  },
+  {
+   "n": 406,
+   "form": "jami",
+   "gloss": "2.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3838,
+    "y": 0.7927,
+    "w": 0.2382,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 407,
+   "form": "jojo",
+   "gloss": "2.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3838,
+    "y": 0.7927,
+    "w": 0.2382,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 408,
+   "form": "hajmi",
+   "gloss": "3.",
+   "section": "Numerals.",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3825,
+    "y": 0.8122,
+    "w": 0.2057,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 409,
+   "form": "jajame",
+   "gloss": "3.",
+   "section": "Numerals.",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3825,
+    "y": 0.8122,
+    "w": 0.2057,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 410,
+   "form": "hahome",
+   "gloss": "4.",
+   "section": "Numerals.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3819,
+    "y": 0.8307,
+    "w": 0.1408,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 411,
+   "form": "hagujmi",
+   "gloss": "5.",
+   "section": "Numerals.",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3812,
+    "y": 0.8518,
+    "w": 0.1447,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 412,
+   "form": "jendo",
+   "gloss": "10,",
+   "section": "Numerals.",
+   "box": {
+    "page": 8,
+    "x": 0.3696,
+    "y": 0.8715,
+    "w": 0.1265,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 413,
+   "form": "jajué",
+   "gloss": "20.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWENTY"
+   ],
+   "box": {
+    "page": 8,
+    "x": 0.3689,
+    "y": 0.891,
+    "w": 0.1168,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 414,
+   "form": "jaⁱmbí",
+   "gloss": "800.",
+   "section": "Numerals.",
+   "box": {
+    "page": 8,
+    "x": 0.3585,
+    "y": 0.9105,
+    "w": 0.1467,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 415,
+   "form": "cejo",
+   "gloss": "I am,",
+   "section": "The Verb “to be,” R.",
+   "col": "R.",
+   "box": {
+    "page": 9,
+    "x": 0.3286,
+    "y": 0.1543,
+    "w": 0.2553,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 416,
+   "form": "simuh",
+   "gloss": "Thou art,",
+   "section": "The Verb “to be,” R.",
+   "col": "R.",
+   "box": {
+    "page": 9,
+    "x": 0.3292,
+    "y": 0.1716,
+    "w": 0.2748,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 417,
+   "form": "neje sumu",
+   "gloss": "He is,",
+   "section": "The Verb “to be,” R.",
+   "col": "R.",
+   "concepts": [
+    "HE"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.3286,
+    "y": 0.1927,
+    "w": 0.326,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 418,
+   "form": "cis mi muh",
+   "gloss": "We are,",
+   "section": "The Verb “to be,” R.",
+   "col": "R.",
+   "box": {
+    "page": 9,
+    "x": 0.3292,
+    "y": 0.2147,
+    "w": 0.3332,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 419,
+   "form": "saho",
+   "gloss": "I,",
+   "section": "Pronouns.",
+   "col": "S.",
+   "concepts": [
+    "I"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.5148,
+    "y": 0.2813,
+    "w": 0.0989,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 420,
+   "form": "amba",
+   "gloss": "My,",
+   "section": "Pronouns.",
+   "box": {
+    "page": 9,
+    "x": 0.3292,
+    "y": 0.3016,
+    "w": 0.326,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 421,
+   "form": "mba",
+   "gloss": "My,",
+   "section": "Pronouns.",
+   "box": {
+    "page": 9,
+    "x": 0.3292,
+    "y": 0.3016,
+    "w": 0.326,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 422,
+   "form": "neje",
+   "gloss": "He,",
+   "section": "Pronouns.",
+   "col": "R.",
+   "concepts": [
+    "HE"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.3286,
+    "y": 0.3213,
+    "w": 0.2845,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 423,
+   "form": "neja",
+   "gloss": "She,",
+   "section": "Pronouns.",
+   "col": "R.",
+   "concepts": [
+    "SHE"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.3292,
+    "y": 0.3417,
+    "w": 0.289,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 424,
+   "form": "Koi múrio",
+   "gloss": "It is already dawn.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1202,
+    "y": 0.4133,
+    "w": 0.3676,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 425,
+   "form": "Koi yujmi",
+   "gloss": "It is already night.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1202,
+    "y": 0.435,
+    "w": 0.3643,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 426,
+   "form": "Koi prijpi",
+   "gloss": "It is already growing dark.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.4533,
+    "w": 0.4597,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 427,
+   "form": "Koi újumbo",
+   "gloss": "He has already urinated.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.4734,
+    "w": 0.4506,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 428,
+   "form": "Koi gaimi ndiro",
+   "gloss": "He gave me his hand.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.4945,
+    "w": 0.4649,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 429,
+   "form": "Koi pajo nama siñú",
+   "gloss": "I am going to die (ya me voy à la muerte).",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.515,
+    "w": 0.7576,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 430,
+   "form": "Koi-li nimbuyati",
+   "gloss": "I drank some brandy.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.5351,
+    "w": 0.4694,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 431,
+   "form": "Koi-tā cutaca ñumbi′",
+   "gloss": "I ate like a dog.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1196,
+    "y": 0.5548,
+    "w": 0.4519,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 432,
+   "form": "Koi-li gipomo ga muningui",
+   "gloss": "I ate broth with chile.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1202,
+    "y": 0.5739,
+    "w": 0.5927,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 433,
+   "form": "Tagüaime ga muñunso yokᵘe",
+   "gloss": "Give me a large jar.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1202,
+    "y": 0.5959,
+    "w": 0.5901,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 434,
+   "form": "Tari nimbuin̄, on güari?",
+   "gloss": "Will you drink some tiste, or will you not?",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1196,
+    "y": 0.616,
+    "w": 0.755,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 435,
+   "form": "Oyat us ma?",
+   "gloss": "How do you like it (i. e., hot or cold)?",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1196,
+    "y": 0.6562,
+    "w": 0.6375,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 436,
+   "form": "Pókopi ndijpo",
+   "gloss": "Many people,",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1196,
+    "y": 0.6765,
+    "w": 0.2488,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 437,
+   "form": "Taku pámu ndijpú",
+   "gloss": "Many people,",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.6966,
+    "w": 0.2501,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 438,
+   "form": "Koi jini kújkᵘe",
+   "gloss": "His father died.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1196,
+    "y": 0.7155,
+    "w": 0.376,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 439,
+   "form": "Muri kagroⁱ",
+   "gloss": "Here is the old woman.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.7356,
+    "w": 0.4324,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 440,
+   "form": "Ai nambunú ju",
+   "gloss": "I have a pain in the belly.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1196,
+    "y": 0.7559,
+    "w": 0.4993,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 441,
+   "form": "Ni koi sime",
+   "gloss": "You have already bought.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.7756,
+    "w": 0.4616,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 442,
+   "form": "Pe ya puti nakutá",
+   "gloss": "Go and lie down in the room.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1196,
+    "y": 0.7963,
+    "w": 0.572,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 443,
+   "form": "Tiki numapuna",
+   "gloss": "It is the town.",
+   "section": "Phrases.",
+   "concepts": [
+    "TOWN"
+   ],
+   "box": {
+    "page": 9,
+    "x": 0.1189,
+    "y": 0.8158,
+    "w": 0.3643,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 444,
+   "form": "Nam bu mejo",
+   "gloss": "His stomach is weak.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1177,
+    "y": 0.8353,
+    "w": 0.426,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 445,
+   "form": "Koi tsujmú nimbu",
+   "gloss": "The water is already warm.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1196,
+    "y": 0.8562,
+    "w": 0.5531,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 446,
+   "form": "Koi puró nimbu",
+   "gloss": "The water is already cold.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1183,
+    "y": 0.8757,
+    "w": 0.5142,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 447,
+   "form": "Koi piro",
+   "gloss": "He has already come.",
+   "section": "Phrases.",
+   "box": {
+    "page": 9,
+    "x": 0.1183,
+    "y": 0.8962,
+    "w": 0.376,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 448,
+   "form": "Pami nyumuta",
+   "gloss": "The food is good.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1162,
+    "y": 0.12,
+    "w": 0.4023,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 449,
+   "form": "Cajo rismoh",
+   "gloss": "I am seated.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1162,
+    "y": 0.1417,
+    "w": 0.3102,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 450,
+   "form": "Neje zumu rimah",
+   "gloss": "They are lying down.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1162,
+    "y": 0.1622,
+    "w": 0.4776,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 451,
+   "form": "Guay cane noy",
+   "gloss": "Give me a piece of tortilla.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1181,
+    "y": 0.1822,
+    "w": 0.5101,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 452,
+   "form": "Koi guaja",
+   "gloss": "I have already given you some.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1181,
+    "y": 0.2025,
+    "w": 0.5049,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 453,
+   "form": "Garoh",
+   "gloss": "Not yet.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1201,
+    "y": 0.2222,
+    "w": 0.194,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 454,
+   "form": "Ejeh",
+   "gloss": "Take some!",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1194,
+    "y": 0.2556,
+    "w": 0.2401,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 455,
+   "form": "Uji!",
+   "gloss": "Take some!",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1194,
+    "y": 0.2759,
+    "w": 0.3491,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 456,
+   "form": "Susupusca?",
+   "gloss": "How are you?",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1201,
+    "y": 0.2962,
+    "w": 0.3491,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 457,
+   "form": "Kuj mi mo?",
+   "gloss": "How are you?",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1207,
+    "y": 0.3204,
+    "w": 0.549,
+    "h": 0.0165,
+    "approx": true
+   }
+  },
+  {
+   "n": 458,
+   "form": "Ko′ mi muya′ i ku?",
+   "gloss": "And you, how are you?",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1207,
+    "y": 0.3204,
+    "w": 0.549,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 459,
+   "form": "Camo cujmi umyaique, Nasi pujimo camo?",
+   "gloss": "There is nothing new; and you, how are you?",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1213,
+    "y": 0.3428,
+    "w": 0.7592,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 460,
+   "form": "Gusapo",
+   "gloss": "Take a seat.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1233,
+    "y": 0.3894,
+    "w": 0.2524,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 461,
+   "form": "Nam bro′ gatsuro yaji?",
+   "gloss": "Why did you not come yesterday?",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.122,
+    "y": 0.4078,
+    "w": 0.7151,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 462,
+   "form": "Koi kᵘeme",
+   "gloss": "I was up there.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1233,
+    "y": 0.429,
+    "w": 0.3232,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 463,
+   "form": "Kupa kastai, Señor",
+   "gloss": "Good-by, Señor.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1239,
+    "y": 0.4493,
+    "w": 0.438,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 464,
+   "form": "Nohue opome",
+   "gloss": "A tall man.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1239,
+    "y": 0.4692,
+    "w": 0.3186,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 465,
+   "form": "Nya opome",
+   "gloss": "A high tree.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1246,
+    "y": 0.4899,
+    "w": 0.2985,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 466,
+   "form": "Nya nyamo",
+   "gloss": "A short tree.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1246,
+    "y": 0.5086,
+    "w": 0.3095,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 467,
+   "form": "Nyumbi yokᵘe",
+   "gloss": "A large dog.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1246,
+    "y": 0.5307,
+    "w": 0.3394,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 468,
+   "form": "Nyumbi pusitⁱu",
+   "gloss": "A brave dog.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1259,
+    "y": 0.5504,
+    "w": 0.3582,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 469,
+   "form": "Kŏyómo nikújᵘi nímbu",
+   "gloss": "With thunder comes rain.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1265,
+    "y": 0.5693,
+    "w": 0.5886,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 470,
+   "form": "Koⁱ pirami nimbᵘí",
+   "gloss": "Already comes the rain.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1272,
+    "y": 0.5902,
+    "w": 0.5146,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 471,
+   "form": "Tapuko kuno tipo kunyo",
+   "gloss": "Let us go to see the sick man.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1272,
+    "y": 0.6105,
+    "w": 0.6665,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 472,
+   "form": "Mundamó",
+   "gloss": "The pigeon sings.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1272,
+    "y": 0.6317,
+    "w": 0.3446,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 473,
+   "form": "Nde yat supu is ya?",
+   "gloss": "Where are you going?",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1278,
+    "y": 0.651,
+    "w": 0.536,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 474,
+   "form": "Tsupu nekajui",
+   "gloss": "I am going to the garden.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1285,
+    "y": 0.6719,
+    "w": 0.4964,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 475,
+   "form": "Munsu supu kujkui",
+   "gloss": "They are (go) lame.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1291,
+    "y": 0.6918,
+    "w": 0.4828,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 476,
+   "form": "Ropia",
+   "gloss": "Come here.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1298,
+    "y": 0.7328,
+    "w": 0.5308,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 477,
+   "form": "Ropia no somíngamo",
+   "gloss": "Come here and sweep.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1298,
+    "y": 0.7328,
+    "w": 0.5308,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 478,
+   "form": "Koi apiñame naturi",
+   "gloss": "The Chocollo (bird) has already cried.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1304,
+    "y": 0.7511,
+    "w": 0.6957,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 479,
+   "form": "Koi píndih Juaná",
+   "gloss": "Joanna is with child.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1317,
+    "y": 0.7716,
+    "w": 0.475,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 480,
+   "form": "Pieyas mah",
+   "gloss": "She already was.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1324,
+    "y": 0.7936,
+    "w": 0.3517,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 481,
+   "form": "La puta (Span.) ansu punah",
+   "gloss": "The whore that bore thee.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1324,
+    "y": 0.8128,
+    "w": 0.6528,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 482,
+   "form": "Cumbú puy muh",
+   "gloss": "I do not remember.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1324,
+    "y": 0.8321,
+    "w": 0.4471,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 483,
+   "form": "Neje rumu coy cuhme",
+   "gloss": "He is already a great man.",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1317,
+    "y": 0.8524,
+    "w": 0.5957,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 484,
+   "form": "Nis puzu punah?",
+   "gloss": "What did she bring forth?",
+   "section": "Phrases.",
+   "box": {
+    "page": 10,
+    "x": 0.1317,
+    "y": 0.8711,
+    "w": 0.5496,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 485,
+   "form": "Naci ñamu",
+   "gloss": "A little girl.",
+   "section": "Phrases.",
+   "concepts": [
+    "GIRL"
+   ],
+   "box": {
+    "page": 10,
+    "x": 0.1324,
+    "y": 0.8916,
+    "w": 0.2972,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 486,
+   "form": "Taru miro",
+   "gloss": "They are all mine.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1235,
+    "y": 0.1211,
+    "w": 0.3565,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 487,
+   "form": "Neja guirmiño",
+   "gloss": "That is my half.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1215,
+    "y": 0.1402,
+    "w": 0.3799,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 488,
+   "form": "Niora múta pu ninda?",
+   "gloss": "Are you going to the shore?",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1222,
+    "y": 0.1603,
+    "w": 0.6297,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 489,
+   "form": "Taspo",
+   "gloss": "Yes.",
+   "section": "Phrases.",
+   "concepts": [
+    "YES"
+   ],
+   "box": {
+    "page": 11,
+    "x": 0.1228,
+    "y": 0.1812,
+    "w": 0.1456,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 490,
+   "form": "Ya pu camu",
+   "gloss": "In a little while.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1228,
+    "y": 0.2003,
+    "w": 0.3572,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 491,
+   "form": "Mu koi cu pumé",
+   "gloss": "Thou hast already seen it.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1222,
+    "y": 0.2206,
+    "w": 0.5207,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 492,
+   "form": "Koi cu pumé",
+   "gloss": "I have already seen it.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1222,
+    "y": 0.2206,
+    "w": 0.5207,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 493,
+   "form": "Uño!",
+   "gloss": "See!",
+   "section": "Phrases.",
+   "concepts": [
+    "SEE"
+   ],
+   "box": {
+    "page": 11,
+    "x": 0.1222,
+    "y": 0.2206,
+    "w": 0.5207,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 494,
+   "form": "Mis upa′?",
+   "gloss": "Where are you going?",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1215,
+    "y": 0.2813,
+    "w": 0.4175,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 495,
+   "form": "Umimo uyako",
+   "gloss": "We are out of breath.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1222,
+    "y": 0.3094,
+    "w": 0.4597,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 496,
+   "form": "Pasi pújimo",
+   "gloss": "We are out of breath.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1222,
+    "y": 0.3094,
+    "w": 0.4597,
+    "h": 0.0159,
+    "approx": true
+   }
+  },
+  {
+   "n": 497,
+   "form": "Pangare′ manijitaré",
+   "gloss": "Be quiet, I will pay you to-morrow.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1228,
+    "y": 0.3419,
+    "w": 0.6726,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 498,
+   "form": "Gugapi, koy ujmi",
+   "gloss": "Let us sleep, it is night.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1235,
+    "y": 0.3622,
+    "w": 0.5071,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 499,
+   "form": "Buᵘsi naᵃ, munikako",
+   "gloss": "Get away from here, you son of a devil!",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1222,
+    "y": 0.3825,
+    "w": 0.7277,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 500,
+   "form": "Nim bu′ tajo pa′yamo?",
+   "gloss": "What were you doing by the water?",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1202,
+    "y": 0.402,
+    "w": 0.731,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 501,
+   "form": "Tapame",
+   "gloss": "Be good.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1215,
+    "y": 0.4225,
+    "w": 0.2183,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 502,
+   "form": "Motan atima nyumpia",
+   "gloss": "You come on horseback.",
+   "section": "Phrases.",
+   "box": {
+    "page": 11,
+    "x": 0.1209,
+    "y": 0.4414,
+    "w": 0.5648,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 503,
+   "form": "nanzome",
+   "gloss": "Black,",
+   "section": "Color Names.",
+   "col": "R.",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.1735,
+    "y": 0.1827,
+    "w": 0.3617,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 504,
+   "form": "nandirime",
+   "gloss": "White,",
+   "section": "Color Names.",
+   "col": "R.",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.1735,
+    "y": 0.203,
+    "w": 0.376,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 505,
+   "form": "nandiume",
+   "gloss": "Yellow,",
+   "section": "Color Names.",
+   "col": "R.",
+   "concepts": [
+    "YELLOW"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.1728,
+    "y": 0.2233,
+    "w": 0.3714,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 506,
+   "form": "nandipame",
+   "gloss": "Blue or Green,",
+   "section": "Color Names.",
+   "col": "R.",
+   "concepts": [
+    "BLUE",
+    "GREEN"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.1735,
+    "y": 0.2522,
+    "w": 0.35,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 507,
+   "form": "apame",
+   "gloss": "Blue or Green,",
+   "section": "Color Names.",
+   "col": "B.",
+   "concepts": [
+    "BLUE",
+    "GREEN"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.1735,
+    "y": 0.2522,
+    "w": 0.35,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 508,
+   "form": "arimbome",
+   "gloss": "Red,",
+   "section": "Color Names.",
+   "col": "B.",
+   "concepts": [
+    "RED"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.1741,
+    "y": 0.2803,
+    "w": 0.3721,
+    "h": 0.0159
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Otomanguean",
+   "Eastern Otomanguean",
+   "Manguean",
+   "Mangue"
+  ],
+  "support": [
+   1.0,
+   1.0,
+   1.0,
+   0.7
+  ],
+  "concepts": 188,
+  "excluded": [],
+  "leading": {
+   "name": "MANGUE",
+   "family": "Otomanguean",
+   "z": 10.43
+  },
+  "candidates": [
+   {
+    "name": "MANGUE",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Manguean",
+     "Mangue"
+    ],
+    "z": 10.43,
+    "n": 23
+   },
+   {
+    "name": "CHOROTEGA",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Manguean",
+     "Mangue"
+    ],
+    "z": 9.82,
+    "n": 24
+   },
+   {
+    "name": "CHIAPANEC_3",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Manguean",
+     "Chiapanec"
+    ],
+    "z": 7.19,
+    "n": 49
+   },
+   {
+    "name": "CHIAPANEC_2",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Manguean",
+     "Chiapanec"
+    ],
+    "z": 6.31,
+    "n": 47
+   },
+   {
+    "name": "EMBERA_DARIEN",
+    "db": "ASJP",
+    "family": "Chocoan",
+    "path": [
+     "Chocoan",
+     "Embera",
+     "Atrato",
+     "Panama-Baudo-Atrato"
+    ],
+    "z": 4.63,
+    "n": 22
+   },
+   {
+    "name": "CHIAPANEC",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Manguean",
+     "Chiapanec"
+    ],
+    "z": 4.57,
+    "n": 24
+   },
+   {
+    "name": "SUI_PYO",
+    "db": "ASJP",
+    "family": "Tai-Kadai",
+    "path": [
+     "Tai-Kadai",
+     "Kam-Tai",
+     "Kam-Sui",
+     "Then-MMS"
+    ],
+    "z": 4.01,
+    "n": 19
+   },
+   {
+    "name": "VIYA",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 3.8,
+    "n": 24
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "come",
+    "form": "na",
+    "ref": "na",
+    "d": 0.0
+   },
+   {
+    "concept": "hand",
+    "form": "ndiro",
+    "ref": "ndiro",
+    "d": 0.0
+   },
+   {
+    "concept": "horn (anatomy)",
+    "form": "nimbomo",
+    "ref": "nimbomo",
+    "d": 0.0
+   },
+   {
+    "concept": "i",
+    "form": "saho",
+    "ref": "saho",
+    "d": 0.0
+   },
+   {
+    "concept": "one",
+    "form": "tike",
+    "ref": "tike",
+    "d": 0.0
+   },
+   {
+    "concept": "star",
+    "form": "nuete",
+    "ref": "5uti",
+    "d": 0.0
+   },
+   {
+    "concept": "sun",
+    "form": "numbu",
+    "ref": "5umbui",
+    "d": 0.0
+   },
+   {
+    "concept": "tongue",
+    "form": "grijᵘí",
+    "ref": "grijui",
+    "d": 0.0
+   },
+   {
+    "concept": "tooth",
+    "form": "niji",
+    "ref": "niji",
+    "d": 0.0
+   },
+   {
+    "concept": "two",
+    "form": "ha",
+    "ref": "ha",
+    "d": 0.0
+   },
+   {
+    "concept": "water",
+    "form": "nimbú",
+    "ref": "nimbu",
+    "d": 0.0
+   },
+   {
+    "concept": "blood",
+    "form": "nijnyú",
+    "ref": "nij5u",
+    "d": 0.17
+   }
+  ]
+ },
+ "stats": {
+  "entries": 508,
+  "notes": 5,
+  "located": 508
+ },
+ "partial": null,
+ "relation": null
+}

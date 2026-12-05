@@ -1,0 +1,1520 @@
+{
+ "schema": 1,
+ "id": "xinca_jutiapa",
+ "wtl": "WTL-0047c",
+ "heading": "Vocabulary of the Xinca Language.",
+ "headings": [
+  "Vocabulary of the Xinca Language.",
+  "Numerals."
+ ],
+ "language": {
+  "name": "Xinca (Jutiapa)",
+  "glottocode": "xinc1237",
+  "family": "Xincan",
+  "path": [],
+  "labels": [
+   "Jutiapa."
+  ]
+ },
+ "region": "North America",
+ "book": {
+  "short": "On the Language and Ethnologic Position of the Xinca Indians",
+  "title": "On the Language and Ethnologic Position of the Xinca Indians of Guatemala",
+  "author": "Daniel G. Brinton",
+  "printed": 1885,
+  "imprint": "Proceedings of the American Philosophical Society, 22, 1885, pp. 91-93 (vocabulary); article 89-97",
+  "tcp": "",
+  "cover": "xinca"
+ },
+ "provenance": {
+  "collector": "Sebastian Valdez, Cura of Jutiapa",
+  "place": "Jutiapa, Guatemala",
+  "heard": "1868"
+ },
+ "scan": {
+  "ia": "jstor-982669",
+  "url": "https://archive.org/details/jstor-982669",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Juan Gavarrete of Guatemala obtained the Sinacantan vocabulary from a native of that place in 1868, Sebastian Valdez, Cura of Jutiapa, obtained the other two for him in the same year, and Brinton printed them from copies in the collection of C. Hermann Berendt.",
+ "pages": [
+  {
+   "leaf": 3,
+   "w": 1527,
+   "h": 2407,
+   "sm": "/scans/xinca/0003-900.webp",
+   "lg": "/scans/xinca/0003-1800.webp"
+  },
+  {
+   "leaf": 4,
+   "w": 1527,
+   "h": 2407,
+   "sm": "/scans/xinca/0004-900.webp",
+   "lg": "/scans/xinca/0004-1800.webp"
+  },
+  {
+   "leaf": 5,
+   "w": 1527,
+   "h": 2407,
+   "sm": "/scans/xinca/0005-900.webp",
+   "lg": "/scans/xinca/0005-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "jurgaqui",
+   "gloss": "Man",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "MAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6655,
+    "y": 0.733,
+    "w": 0.1032,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 2,
+   "form": "aiya",
+   "gloss": "Woman",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "WOMAN"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1174,
+    "y": 0.7484,
+    "w": 0.2656,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 3,
+   "form": "soroni",
+   "gloss": "Boy",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "BOY"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6648,
+    "y": 0.766,
+    "w": 0.0764,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 4,
+   "form": "tataj",
+   "gloss": "Father",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "FATHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1167,
+    "y": 0.7832,
+    "w": 0.2637,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 5,
+   "form": "utac",
+   "gloss": "Mother",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "MOTHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.1174,
+    "y": 0.8005,
+    "w": 0.2571,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 6,
+   "form": "naguij",
+   "gloss": "Son",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "SON"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6675,
+    "y": 0.8368,
+    "w": 0.0718,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 7,
+   "form": "naguij",
+   "gloss": "Daughter",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "DAUGHTER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6675,
+    "y": 0.8368,
+    "w": 0.0718,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 8,
+   "form": "suyac",
+   "gloss": "Brother",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "BROTHER"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6661,
+    "y": 0.8555,
+    "w": 0.0724,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 9,
+   "form": "gesalia",
+   "gloss": "Head",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "HEAD"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6655,
+    "y": 0.8709,
+    "w": 0.0829,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 10,
+   "form": "musal",
+   "gloss": "Hair",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "HAIR"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6661,
+    "y": 0.8869,
+    "w": 0.075,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 11,
+   "form": "yuratica",
+   "gloss": "Eyes",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "EYE"
+   ],
+   "box": {
+    "page": 0,
+    "x": 0.6655,
+    "y": 0.9054,
+    "w": 0.0993,
+    "h": 0.0145
+   }
+  },
+  {
+   "n": 12,
+   "form": "narica",
+   "gloss": "Nose",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "NOSE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6686,
+    "y": 0.1387,
+    "w": 0.0786,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 13,
+   "form": "lurate",
+   "gloss": "Nostril",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "NOSTRIL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.1564,
+    "w": 0.0766,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 14,
+   "form": "manca",
+   "gloss": "Ear",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "EAR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.668,
+    "y": 0.1751,
+    "w": 0.0819,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 15,
+   "form": "sajac",
+   "gloss": "Mouth",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "MOUTH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6673,
+    "y": 0.1923,
+    "w": 0.0661,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 16,
+   "form": "eglajac",
+   "gloss": "Tongue",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "TONGUE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.2096,
+    "w": 0.0871,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 17,
+   "form": "sajac",
+   "gloss": "Teeth",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "TOOTH"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.227,
+    "w": 0.0661,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 18,
+   "form": "tarti",
+   "gloss": "Throat",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "THROAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.2424,
+    "w": 0.0596,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 19,
+   "form": "paja′",
+   "gloss": "Arm",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "ARM"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4905,
+    "y": 0.2794,
+    "w": 0.2423,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 20,
+   "form": "puj",
+   "gloss": "Hand",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1198,
+    "y": 0.2956,
+    "w": 0.298,
+    "h": 0.0167,
+    "approx": true
+   }
+  },
+  {
+   "n": 21,
+   "form": "pere puj",
+   "gloss": "Fingers",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "FINGER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.3151,
+    "w": 0.1009,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 22,
+   "form": "ururi",
+   "gloss": "Belly",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "BELLY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4912,
+    "y": 0.3307,
+    "w": 0.2436,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 23,
+   "form": "uapi",
+   "gloss": "Leg",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "LEG"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.383,
+    "w": 0.072,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 24,
+   "form": "guapi",
+   "gloss": "Foot",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "FOOT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.383,
+    "w": 0.072,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 25,
+   "form": "saguqui",
+   "gloss": "Town",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "TOWN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.4931,
+    "y": 0.4005,
+    "w": 0.2692,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 26,
+   "form": "macu",
+   "gloss": "House",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "HOUSE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1192,
+    "y": 0.4173,
+    "w": 0.2672,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 27,
+   "form": "alutaj",
+   "gloss": "Bed",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "BED"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6673,
+    "y": 0.4351,
+    "w": 0.0747,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 28,
+   "form": "guaro",
+   "gloss": "Hamack",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 1,
+    "x": 0.1185,
+    "y": 0.452,
+    "w": 0.2718,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 29,
+   "form": "uic",
+   "gloss": "Mortar (mill stone)",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 1,
+    "x": 0.1185,
+    "y": 0.4698,
+    "w": 0.4217,
+    "h": 0.0167,
+    "approx": true
+   }
+  },
+  {
+   "n": 30,
+   "form": "augeal",
+   "gloss": "Plate",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "PLATE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.4871,
+    "w": 0.0825,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 31,
+   "form": "erec",
+   "gloss": "Jar",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 1,
+    "x": 0.1179,
+    "y": 0.5041,
+    "w": 0.2554,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 32,
+   "form": "icura′",
+   "gloss": "Fire",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "FIRE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6673,
+    "y": 0.5203,
+    "w": 0.072,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 33,
+   "form": "huy",
+   "gloss": "Water",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "WATER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1185,
+    "y": 0.5388,
+    "w": 0.2318,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 34,
+   "form": "ahua",
+   "gloss": "Maize",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "MAIZE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.5552,
+    "w": 0.0648,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 35,
+   "form": "aima",
+   "gloss": "Ear of maize",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 1,
+    "x": 0.6673,
+    "y": 0.5727,
+    "w": 0.0648,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 36,
+   "form": "cshidna",
+   "gloss": "Bean",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "BEAN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.5899,
+    "w": 0.093,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 37,
+   "form": "tila",
+   "gloss": "Salt",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "SALT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6667,
+    "y": 0.6069,
+    "w": 0.0498,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 38,
+   "form": "tayuc",
+   "gloss": "Hat",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "HAT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1185,
+    "y": 0.6254,
+    "w": 0.2757,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 39,
+   "form": "asiuna",
+   "gloss": "Breeches",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 1,
+    "x": 0.6673,
+    "y": 0.6414,
+    "w": 0.0806,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 40,
+   "form": "popoque",
+   "gloss": "Paper",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "PAPER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6673,
+    "y": 0.662,
+    "w": 0.1015,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 41,
+   "form": "güigna",
+   "gloss": "Heaven (sky)",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 1,
+    "x": 0.1192,
+    "y": 0.6784,
+    "w": 0.2574,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 42,
+   "form": "parri",
+   "gloss": "Sun",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1192,
+    "y": 0.6954,
+    "w": 0.2534,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 43,
+   "form": "ahua",
+   "gloss": "Moon",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6673,
+    "y": 0.7116,
+    "w": 0.0648,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 44,
+   "form": "gūeso",
+   "gloss": "Star",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6686,
+    "y": 0.7318,
+    "w": 0.0727,
+    "h": 0.0167
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "mark over u prints as a single bar; may be a worn diaeresis (compare güigna)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 45,
+   "form": "ti parri",
+   "gloss": "Day",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "DAY"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1185,
+    "y": 0.748,
+    "w": 0.2534,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 46,
+   "form": "schugmac",
+   "gloss": "Night",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "NIGHT"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.668,
+    "y": 0.7654,
+    "w": 0.1146,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 47,
+   "form": "yeuha",
+   "gloss": "Wind",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "WIND"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.668,
+    "y": 0.7829,
+    "w": 0.0773,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 48,
+   "form": "ture",
+   "gloss": "River",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "RIVER"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6686,
+    "y": 0.7991,
+    "w": 0.0583,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 49,
+   "form": "querter",
+   "gloss": "Hill",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "HILL"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6686,
+    "y": 0.8178,
+    "w": 0.0904,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 50,
+   "form": "caragua",
+   "gloss": "Woods",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "FOREST"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1198,
+    "y": 0.8342,
+    "w": 0.2888,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 51,
+   "form": "talma",
+   "gloss": "Road",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "ROAD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6686,
+    "y": 0.8504,
+    "w": 0.0727,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 52,
+   "form": "guaya′",
+   "gloss": "Cornfield",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 1,
+    "x": 0.1205,
+    "y": 0.8687,
+    "w": 0.2777,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 53,
+   "form": "narro",
+   "gloss": "Earth (land)",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 1,
+    "x": 0.1192,
+    "y": 0.8867,
+    "w": 0.2587,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 54,
+   "form": "gicshe",
+   "gloss": "Stone",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "STONE"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.6686,
+    "y": 0.904,
+    "w": 0.0792,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 55,
+   "form": "utu′",
+   "gloss": "Tree",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "TREE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1153,
+    "y": 0.1404,
+    "w": 0.2803,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 56,
+   "form": "guilai",
+   "gloss": "Jaguar",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "JAGUAR"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6667,
+    "y": 0.1927,
+    "w": 0.0733,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 57,
+   "form": "tubma",
+   "gloss": "Deer",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "DEER"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1159,
+    "y": 0.2096,
+    "w": 0.2665,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 58,
+   "form": "urunugūi",
+   "gloss": "Snake",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "SNAKE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.4905,
+    "y": 0.2644,
+    "w": 0.2881,
+    "h": 0.0167
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "mark over u prints as a single bar; may be a worn diaeresis",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 59,
+   "form": "giamuc",
+   "gloss": "Fish",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "FISH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6673,
+    "y": 0.2804,
+    "w": 0.0897,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 60,
+   "form": "isig",
+   "gloss": "Alive",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 2,
+    "x": 0.6654,
+    "y": 0.3325,
+    "w": 0.0524,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 61,
+   "form": "tero′",
+   "gloss": "Dead",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "DEAD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1159,
+    "y": 0.3491,
+    "w": 0.2901,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 62,
+   "form": "mochi",
+   "gloss": "Old",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "OLD"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.668,
+    "y": 0.3656,
+    "w": 0.0779,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 63,
+   "form": "mougua",
+   "gloss": "White",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6667,
+    "y": 0.3861,
+    "w": 0.0976,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 64,
+   "form": "sijmatig",
+   "gloss": "Black",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6673,
+    "y": 0.4019,
+    "w": 0.0976,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 65,
+   "form": "tenajtig",
+   "gloss": "Red",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "RED"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6673,
+    "y": 0.4194,
+    "w": 0.095,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 66,
+   "form": "meyatij",
+   "gloss": "Green",
+   "section": "Vocabulary of the Xinca Language.",
+   "concepts": [
+    "GREEN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6667,
+    "y": 0.4543,
+    "w": 0.0936,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 67,
+   "form": "cshi mani maqui con Dios",
+   "gloss": "Good-day",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 2,
+    "x": 0.6667,
+    "y": 0.5417,
+    "w": 0.2187,
+    "h": 0.0167,
+    "approx": true
+   }
+  },
+  {
+   "n": 68,
+   "form": "cshi manusiguai con adios",
+   "gloss": "Good-night",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 2,
+    "x": 0.6667,
+    "y": 0.6292,
+    "w": 0.2187,
+    "h": 0.0167
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "the letter after manu is damaged; read as s",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 69,
+   "form": "coo-par",
+   "gloss": "Good-bye",
+   "section": "Vocabulary of the Xinca Language.",
+   "box": {
+    "page": 2,
+    "x": 0.6667,
+    "y": 0.6651,
+    "w": 0.091,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 70,
+   "form": "ical",
+   "gloss": "1.",
+   "section": "Numerals.",
+   "concepts": [
+    "ONE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6974,
+    "y": 0.7461,
+    "w": 0.0537,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 71,
+   "form": "pia′r",
+   "gloss": "2.",
+   "section": "Numerals.",
+   "concepts": [
+    "TWO"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6968,
+    "y": 0.7652,
+    "w": 0.0616,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 72,
+   "form": "guarar",
+   "gloss": "3.",
+   "section": "Numerals.",
+   "concepts": [
+    "THREE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6981,
+    "y": 0.7845,
+    "w": 0.0832,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 73,
+   "form": "iriar",
+   "gloss": "4.",
+   "section": "Numerals.",
+   "concepts": [
+    "FOUR"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6974,
+    "y": 0.7987,
+    "w": 0.0602,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 74,
+   "form": "pujar",
+   "gloss": "5.",
+   "section": "Numerals.",
+   "concepts": [
+    "FIVE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6961,
+    "y": 0.8176,
+    "w": 0.072,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 75,
+   "form": "tacalar",
+   "gloss": "6.",
+   "section": "Numerals.",
+   "concepts": [
+    "SIX"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6948,
+    "y": 0.8332,
+    "w": 0.0858,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 76,
+   "form": "pulluar",
+   "gloss": "7.",
+   "section": "Numerals.",
+   "concepts": [
+    "SEVEN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6929,
+    "y": 0.8514,
+    "w": 0.091,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 77,
+   "form": "apocar",
+   "gloss": "8.",
+   "section": "Numerals.",
+   "concepts": [
+    "EIGHT"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6968,
+    "y": 0.8701,
+    "w": 0.0832,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 78,
+   "form": "gerjsar",
+   "gloss": "9.",
+   "section": "Numerals.",
+   "concepts": [
+    "NINE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6942,
+    "y": 0.8861,
+    "w": 0.0864,
+    "h": 0.0167
+   }
+  },
+  {
+   "n": 79,
+   "form": "paquilar",
+   "gloss": "10.",
+   "section": "Numerals.",
+   "concepts": [
+    "TEN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.6948,
+    "y": 0.9034,
+    "w": 0.1002,
+    "h": 0.0167
+   }
+  }
+ ],
+ "identification": {
+  "status": "resolved",
+  "path": [
+   "Xincan"
+  ],
+  "support": [
+   1.0
+  ],
+  "concepts": 67,
+  "excluded": [],
+  "leading": {
+   "name": "XINCA",
+   "family": "Xincan",
+   "z": 7.81
+  },
+  "candidates": [
+   {
+    "name": "XINCA",
+    "db": "ASJP",
+    "family": "Xincan",
+    "path": [
+     "Xincan"
+    ],
+    "z": 7.81,
+    "n": 16
+   },
+   {
+    "name": "BIDIYA",
+    "db": "ASJP",
+    "family": "Afro-Asiatic",
+    "path": [
+     "Afro-Asiatic",
+     "Chadic",
+     "East Chadic",
+     "East Chadic B"
+    ],
+    "z": 4.2,
+    "n": 16
+   },
+   {
+    "name": "ZAMBA_2",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 4.18,
+    "n": 14
+   },
+   {
+    "name": "TALAUD",
+    "db": "ASJP",
+    "family": "Austronesian",
+    "path": [
+     "Austronesian",
+     "Malayo-Polynesian",
+     "Sangiric-Minahasan",
+     "Sangiric"
+    ],
+    "z": 3.9,
+    "n": 14
+   },
+   {
+    "name": "ZAMBA",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 3.9,
+    "n": 14
+   },
+   {
+    "name": "NAHUATL_BUENOS_AIRES_ALAMO",
+    "db": "ASJP",
+    "family": "Uto-Aztecan",
+    "path": [
+     "Uto-Aztecan",
+     "Southern Uto-Aztecan",
+     "Corachol-Aztecan",
+     "Aztec"
+    ],
+    "z": 3.84,
+    "n": 12
+   },
+   {
+    "name": "NKUMM",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 3.77,
+    "n": 13
+   },
+   {
+    "name": "LIBINZA",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "Benue-Congo",
+     "Bantoid"
+    ],
+    "z": 3.7,
+    "n": 14
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "one",
+    "form": "ical",
+    "ref": "ikal",
+    "d": 0.0
+   },
+   {
+    "concept": "sun",
+    "form": "parri",
+    "ref": "pari",
+    "d": 0.0
+   },
+   {
+    "concept": "tree",
+    "form": "utu′",
+    "ref": "utu",
+    "d": 0.0
+   },
+   {
+    "concept": "two",
+    "form": "pia′r",
+    "ref": "piar",
+    "d": 0.0
+   },
+   {
+    "concept": "stone",
+    "form": "gicshe",
+    "ref": "xiSi",
+    "d": 0.2
+   },
+   {
+    "concept": "star",
+    "form": "gūeso",
+    "ref": "weSa",
+    "d": 0.25
+   },
+   {
+    "concept": "tongue",
+    "form": "eglajac",
+    "ref": "elaxa",
+    "d": 0.29
+   },
+   {
+    "concept": "hand",
+    "form": "puj",
+    "ref": "pu",
+    "d": 0.33
+   },
+   {
+    "concept": "night",
+    "form": "schugmac",
+    "ref": "suma",
+    "d": 0.33
+   },
+   {
+    "concept": "nose",
+    "form": "narica",
+    "ref": "nari",
+    "d": 0.33
+   },
+   {
+    "concept": "eye",
+    "form": "yuratica",
+    "ref": "hurati",
+    "d": 0.38
+   },
+   {
+    "concept": "ear",
+    "form": "manca",
+    "ref": "mami",
+    "d": 0.4
+   }
+  ]
+ },
+ "stats": {
+  "entries": 79,
+  "notes": 3,
+  "located": 79
+ },
+ "partial": null,
+ "relation": null
+}

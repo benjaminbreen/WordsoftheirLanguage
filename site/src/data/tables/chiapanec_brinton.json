@@ -1,0 +1,624 @@
+{
+ "schema": 1,
+ "id": "chiapanec_brinton",
+ "wtl": "WTL-0053b",
+ "heading": "The Vocabulary. The words in the vocabulary have been obtained from the Rocha and Berendt MSS. Where these two authorities differ the variants are indicated by the affixed initials, R. and B. All words quoted for the sake of comparison from Squier, are marked by an affixed S.",
+ "headings": [
+  "Vocabulary: English–Mangue.",
+  "Color Names."
+ ],
+ "language": {
+  "name": "Chiapanec",
+  "glottocode": "chia1262",
+  "family": "Otomanguean",
+  "path": [
+   "Otomanguean",
+   "Eastern Otomanguean",
+   "Manguean"
+  ],
+  "labels": [
+   "Chap."
+  ]
+ },
+ "region": "North America",
+ "book": {
+  "short": "Notes on the Mangue",
+  "title": "Notes on the Mangue; an extinct Dialect formerly spoken in Nicaragua.",
+  "author": "Daniel G. Brinton",
+  "printed": 1886,
+  "imprint": "Proceedings of the American Philosophical Society, 23, 1886, pp. 238-257",
+  "tcp": "",
+  "cover": "mangue_src"
+ },
+ "provenance": {
+  "collector": "as printed by Brinton",
+  "place": "Chiapas",
+  "heard": "before 1874"
+ },
+ "scan": {
+  "ia": "jstor-983235",
+  "url": "https://archive.org/details/jstor-983235",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Chiapanec words set beside the Mangue for comparison in Brinton's vocabulary and colour names.",
+ "pages": [
+  {
+   "leaf": 8,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0008-900.webp",
+   "lg": "/scans/mangue_src/0008-1800.webp"
+  },
+  {
+   "leaf": 9,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0009-900.webp",
+   "lg": "/scans/mangue_src/0009-1800.webp"
+  },
+  {
+   "leaf": 10,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0010-900.webp",
+   "lg": "/scans/mangue_src/0010-1800.webp"
+  },
+  {
+   "leaf": 11,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0011-900.webp",
+   "lg": "/scans/mangue_src/0011-1800.webp"
+  },
+  {
+   "leaf": 12,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0012-900.webp",
+   "lg": "/scans/mangue_src/0012-1800.webp"
+  },
+  {
+   "leaf": 13,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0013-900.webp",
+   "lg": "/scans/mangue_src/0013-1800.webp"
+  },
+  {
+   "leaf": 14,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0014-900.webp",
+   "lg": "/scans/mangue_src/0014-1800.webp"
+  },
+  {
+   "leaf": 15,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0015-900.webp",
+   "lg": "/scans/mangue_src/0015-1800.webp"
+  },
+  {
+   "leaf": 16,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0016-900.webp",
+   "lg": "/scans/mangue_src/0016-1800.webp"
+  },
+  {
+   "leaf": 17,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0017-900.webp",
+   "lg": "/scans/mangue_src/0017-1800.webp"
+  },
+  {
+   "leaf": 18,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0018-900.webp",
+   "lg": "/scans/mangue_src/0018-1800.webp"
+  },
+  {
+   "leaf": 19,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0019-900.webp",
+   "lg": "/scans/mangue_src/0019-1800.webp"
+  },
+  {
+   "leaf": 20,
+   "w": 1541,
+   "h": 2437,
+   "sm": "/scans/mangue_src/0020-900.webp",
+   "lg": "/scans/mangue_src/0020-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "txapa",
+   "gloss": "Ara. The Ara macao, of ornithologists.",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1469,
+    "y": 0.6207,
+    "w": 0.7342,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 2,
+   "form": "guluᵘa",
+   "gloss": "Arm. Properly “the upper extremity.”",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 0,
+    "x": 0.1235,
+    "y": 0.6613,
+    "w": 0.5084,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 3,
+   "form": "nuri",
+   "gloss": "Bird",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "BIRD"
+   ],
+   "box": {
+    "page": 1,
+    "x": 0.1434,
+    "y": 0.2027,
+    "w": 0.7326,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 4,
+   "form": "manaχämä",
+   "gloss": "Chief, ruler",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 1,
+    "x": 0.1447,
+    "y": 0.7979,
+    "w": 0.7326,
+    "h": 0.0165
+   }
+  },
+  {
+   "n": 5,
+   "form": "banya dilá",
+   "gloss": "Finger",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "FINGER"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1448,
+    "y": 0.2245,
+    "w": 0.7097,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 6,
+   "form": "kopandχame",
+   "gloss": "God",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "GOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.6937,
+    "w": 0.7324,
+    "h": 0.0198,
+    "approx": true
+   }
+  },
+  {
+   "n": 7,
+   "form": "diⁱla",
+   "gloss": "Hand",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "HAND"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1487,
+    "y": 0.897,
+    "w": 0.6097,
+    "h": 0.0198
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "the raised letter after di is small and unclear in the scan (i or a prime)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 8,
+   "form": "dipaju",
+   "gloss": "Man (homo)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1424,
+    "y": 0.2601,
+    "w": 0.4367,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 9,
+   "form": "nuᵘa",
+   "gloss": "Man (vir)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 5,
+    "x": 0.1411,
+    "y": 0.2802,
+    "w": 0.6561,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 10,
+   "form": "yujú",
+   "gloss": "Moon",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "MOON"
+   ],
+   "box": {
+    "page": 5,
+    "x": 0.1431,
+    "y": 0.5221,
+    "w": 0.294,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 11,
+   "form": "nulú",
+   "gloss": "Snake",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SNAKE"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1422,
+    "y": 0.3855,
+    "w": 0.6253,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 12,
+   "form": "nahuiti",
+   "gloss": "Star",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "STAR"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1442,
+    "y": 0.5271,
+    "w": 0.5637,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 13,
+   "form": "mapíju",
+   "gloss": "Sun",
+   "section": "Vocabulary: English–Mangue.",
+   "concepts": [
+    "SUN"
+   ],
+   "box": {
+    "page": 7,
+    "x": 0.1468,
+    "y": 0.608,
+    "w": 0.7259,
+    "h": 0.0198
+   }
+  },
+  {
+   "n": 14,
+   "form": "niya",
+   "gloss": "Yuca (the Yatropha manihot)",
+   "section": "Vocabulary: English–Mangue.",
+   "box": {
+    "page": 8,
+    "x": 0.1457,
+    "y": 0.7182,
+    "w": 0.6723,
+    "h": 0.0192
+   }
+  },
+  {
+   "n": 15,
+   "form": "dujamä",
+   "gloss": "Black,",
+   "section": "Color Names.",
+   "concepts": [
+    "BLACK"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.6589,
+    "y": 0.1835,
+    "w": 0.1008,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 16,
+   "form": "dilimä",
+   "gloss": "White,",
+   "section": "Color Names.",
+   "concepts": [
+    "WHITE"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.6589,
+    "y": 0.2017,
+    "w": 0.0898,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 17,
+   "form": "nandikumä",
+   "gloss": "Yellow,",
+   "section": "Color Names.",
+   "concepts": [
+    "YELLOW"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.1728,
+    "y": 0.2233,
+    "w": 0.3714,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 18,
+   "form": "ndipamä",
+   "gloss": "Blue or Green,",
+   "section": "Color Names.",
+   "concepts": [
+    "BLUE",
+    "GREEN"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.1735,
+    "y": 0.2522,
+    "w": 0.6012,
+    "h": 0.0159
+   }
+  },
+  {
+   "n": 19,
+   "form": "nduimä",
+   "gloss": "Red,",
+   "section": "Color Names.",
+   "concepts": [
+    "RED"
+   ],
+   "box": {
+    "page": 12,
+    "x": 0.6615,
+    "y": 0.2797,
+    "w": 0.1034,
+    "h": 0.0159
+   }
+  }
+ ],
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 14,
+  "excluded": [],
+  "leading": {
+   "name": "CHIAPANEC_2",
+   "family": "Otomanguean",
+   "z": 4.73
+  },
+  "candidates": [
+   {
+    "name": "CHIAPANEC_2",
+    "db": "ASJP",
+    "family": "Otomanguean",
+    "path": [
+     "Otomanguean",
+     "Eastern Otomanguean",
+     "Manguean",
+     "Chiapanec"
+    ],
+    "z": 4.73,
+    "n": 10
+   },
+   {
+    "name": "Kumamoto",
+    "db": "Lexibank",
+    "family": "Japonic",
+    "path": [
+     "Japonic",
+     "Japanesic",
+     "Japan-Taiwan Japanese",
+     "Japanese"
+    ],
+    "z": 3.65,
+    "n": 8
+   },
+   {
+    "name": "Alamblak",
+    "db": "Lexibank",
+    "family": "Sepik",
+    "path": [
+     "Sepik",
+     "Sepik Hill",
+     "Central-Eastern Sepik Hill",
+     "Eastern Sepik Hill"
+    ],
+    "z": 3.27,
+    "n": 10
+   },
+   {
+    "name": "KAM_NIGERIA_2",
+    "db": "ASJP",
+    "family": "Atlantic-Congo",
+    "path": [
+     "Atlantic-Congo",
+     "Volta-Congo",
+     "North Volta-Congo",
+     "Kam"
+    ],
+    "z": 3.22,
+    "n": 8
+   },
+   {
+    "name": "NGARDI",
+    "db": "ASJP",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "Desert Nyungic",
+     "Ngumpin-Yapa",
+     "Ngumpin"
+    ],
+    "z": 3.18,
+    "n": 9
+   },
+   {
+    "name": "KARAWA_2",
+    "db": "ASJP",
+    "family": "Sepik",
+    "path": [
+     "Sepik",
+     "Ram",
+     "Pouye-Karawa",
+     "Karawa"
+    ],
+    "z": 3.06,
+    "n": 9
+   },
+   {
+    "name": "JARU_2",
+    "db": "ASJP",
+    "family": "Pama-Nyungan",
+    "path": [
+     "Pama-Nyungan",
+     "Desert Nyungic",
+     "Ngumpin-Yapa",
+     "Ngumpin"
+    ],
+    "z": 3.0,
+    "n": 9
+   },
+   {
+    "name": "Runga-Kibet",
+    "db": "Lexibank",
+    "family": "Maban",
+    "path": [
+     "Maban",
+     "Mabang",
+     "Runga-Kibet",
+     "Runga"
+    ],
+    "z": 2.96,
+    "n": 10
+   }
+  ],
+  "evidence": [
+   {
+    "concept": "hand",
+    "form": "diⁱla",
+    "ref": "dila",
+    "d": 0.0
+   },
+   {
+    "concept": "moon",
+    "form": "yujú",
+    "ref": "yuxu",
+    "d": 0.0
+   },
+   {
+    "concept": "sun",
+    "form": "mapíju",
+    "ref": "mapixu",
+    "d": 0.0
+   },
+   {
+    "concept": "red",
+    "form": "nduimä",
+    "ref": "douime",
+    "d": 0.2
+   },
+   {
+    "concept": "star",
+    "form": "nahuiti",
+    "ref": "xuiti",
+    "d": 0.25
+   },
+   {
+    "concept": "black",
+    "form": "dujamä",
+    "ref": "nanduxuame",
+    "d": 0.33
+   },
+   {
+    "concept": "white",
+    "form": "dilimä",
+    "ref": "dili",
+    "d": 0.33
+   },
+   {
+    "concept": "yellow",
+    "form": "nandikumä",
+    "ref": "dikume",
+    "d": 0.33
+   },
+   {
+    "concept": "bird",
+    "form": "nuri",
+    "ref": "ri",
+    "d": 0.5
+   },
+   {
+    "concept": "green",
+    "form": "ndipamä",
+    "ref": "botipa",
+    "d": 0.57
+   }
+  ]
+ },
+ "stats": {
+  "entries": 19,
+  "notes": 1,
+  "located": 19
+ },
+ "partial": null,
+ "relation": null
+}

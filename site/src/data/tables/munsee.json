@@ -1,0 +1,753 @@
+{
+ "schema": 1,
+ "id": "munsee",
+ "wtl": "WTL-0058",
+ "heading": "The following sentences and letter should be of interest to the student of Algic languages, as they represent the Minsi dialect as at present in use among the Delawares of Ontario.",
+ "headings": [
+  "Examples.",
+  "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :"
+ ],
+ "language": {
+  "name": "Munsee",
+  "glottocode": "muns1251",
+  "family": "Algic",
+  "path": [
+   "Algic",
+   "Algonquian-Blackfoot",
+   "Algonquian",
+   "Eastern Algonquian",
+   "Delawaran",
+   "Common Delaware"
+  ],
+  "labels": []
+ },
+ "region": "North America",
+ "book": {
+  "short": "Notes on the Modern Minsi-Delaware Dialect",
+  "title": "Notes on the Modern Minsi-Delaware Dialect",
+  "author": "J. Dyneley Prince",
+  "printed": 1900,
+  "imprint": "The American Journal of Philology, 21, 1900, pp. 297-300 (examples and letter); article 295-302",
+  "tcp": "",
+  "cover": "munsee"
+ },
+ "provenance": {
+  "collector": "J. Dyneley Prince, from Chief Nelles Montour",
+  "place": "Hagersville, Ontario",
+  "heard": "before 1900"
+ },
+ "scan": {
+  "ia": "jstor-287720",
+  "url": "https://archive.org/details/jstor-287720",
+  "holder": "JSTOR",
+  "note": null,
+  "rights": "Public domain scan; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the scan; spellings kept as printed",
+ "about": "Chief Nelles Montour of Hagersville, Ontario, wrote the sentences and a letter in Minsi for Prince, with other material and without grammatical comment, spelling in the English style.",
+ "pages": [
+  {
+   "leaf": 3,
+   "w": 1620,
+   "h": 2550,
+   "sm": "/scans/munsee/0003-900.webp",
+   "lg": "/scans/munsee/0003-1800.webp"
+  },
+  {
+   "leaf": 4,
+   "w": 1620,
+   "h": 2550,
+   "sm": "/scans/munsee/0004-900.webp",
+   "lg": "/scans/munsee/0004-1800.webp"
+  },
+  {
+   "leaf": 5,
+   "w": 1620,
+   "h": 2550,
+   "sm": "/scans/munsee/0005-900.webp",
+   "lg": "/scans/munsee/0005-1800.webp"
+  },
+  {
+   "leaf": 6,
+   "w": 1620,
+   "h": 2550,
+   "sm": "/scans/munsee/0006-900.webp",
+   "lg": "/scans/munsee/0006-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "Unisheek quawpunurheen joh",
+   "gloss": "Thanks for your morning, my friend (good morning).",
+   "section": "Examples.",
+   "box": {
+    "page": 0,
+    "x": 0.1636,
+    "y": 0.6404,
+    "w": 0.6981,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed no. 1; after joh is printed “(pl. jothuk)”",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 2,
+   "form": "jothuk",
+   "gloss": "pl.",
+   "section": "Examples.",
+   "box": {
+    "page": 0,
+    "x": 0.1358,
+    "y": 0.7905,
+    "w": 0.7253,
+    "h": 0.0158,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed in no. 1 as “joh (pl. jothuk)”; joh is the word for ‘my friend’",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 3,
+   "form": "Ninotumin ayleerhtheyun chungeweesh. Queengah-kahkihkloolil",
+   "gloss": "I know your language a little. I would like to talk with you.",
+   "section": "Examples.",
+   "box": {
+    "page": 1,
+    "x": 0.1667,
+    "y": 0.1976,
+    "w": 0.7,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed no. 2",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 4,
+   "form": "Ayleerhtheyun",
+   "gloss": "that which you speak",
+   "section": "Examples.",
+   "box": {
+    "page": 1,
+    "x": 0.1389,
+    "y": 0.4419,
+    "w": 0.7253,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 2 (“lit.”)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 5,
+   "form": "Queengah-kahkihkloolil",
+   "gloss": "I would like to talk with you.",
+   "section": "Examples.",
+   "box": {
+    "page": 1,
+    "x": 0.1389,
+    "y": 0.5,
+    "w": 0.7259,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 2",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 6,
+   "form": "k’meel-il",
+   "gloss": "I give you",
+   "section": "Examples.",
+   "box": {
+    "page": 1,
+    "x": 0.1389,
+    "y": 0.5941,
+    "w": 0.7247,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 2; cited without a language label, beside an Abenaki form",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 7,
+   "form": "Dillahkakeemquin linape talli Hagersville",
+   "gloss": "An Indian at H. taught it to me.",
+   "section": "Examples.",
+   "box": {
+    "page": 1,
+    "x": 0.1642,
+    "y": 0.6309,
+    "w": 0.6988,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed no. 3",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 8,
+   "form": "Dillahkakeemquin",
+   "gloss": "he taught it to me",
+   "section": "Examples.",
+   "box": {
+    "page": 1,
+    "x": 0.1642,
+    "y": 0.6309,
+    "w": 0.6988,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 3 (“The first word here”)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 9,
+   "form": "Nweengahtumin dullahween waukah numathhan",
+   "gloss": "I like to hunt better than to fish.",
+   "section": "Examples.",
+   "box": {
+    "page": 2,
+    "x": 0.1667,
+    "y": 0.1205,
+    "w": 0.6994,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed no. 4",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 10,
+   "form": "weengah",
+   "gloss": "like",
+   "section": "Examples.",
+   "concepts": [
+    "LIKE"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1667,
+    "y": 0.1205,
+    "w": 0.6994,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 4",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 11,
+   "form": "Dullahween",
+   "gloss": "that I hunt",
+   "section": "Examples.",
+   "box": {
+    "page": 2,
+    "x": 0.1407,
+    "y": 0.1778,
+    "w": 0.7235,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 4",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 12,
+   "form": "wauk",
+   "gloss": "and",
+   "section": "Examples.",
+   "box": {
+    "page": 2,
+    "x": 0.1475,
+    "y": 0.2355,
+    "w": 0.716,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 4: “Waukah = wauk, O.D. woak ‘and’ + ah, the sign of negation”",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 13,
+   "form": "Numathhan",
+   "gloss": "that I fish",
+   "section": "Examples.",
+   "box": {
+    "page": 2,
+    "x": 0.1401,
+    "y": 0.2725,
+    "w": 0.7247,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 4",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 14,
+   "form": "numath",
+   "gloss": "fish",
+   "section": "Examples.",
+   "concepts": [
+    "FISH"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1395,
+    "y": 0.2925,
+    "w": 0.7247,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 4 and of the letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 15,
+   "form": "Keeshahuhkeendumin ayleerhtheyun",
+   "gloss": "you can read your language.",
+   "section": "Examples.",
+   "box": {
+    "page": 2,
+    "x": 0.1642,
+    "y": 0.3686,
+    "w": 0.6988,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "printed no. 5",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 16,
+   "form": "keeshah",
+   "gloss": "can",
+   "section": "Examples.",
+   "concepts": [
+    "CAN"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1383,
+    "y": 0.3858,
+    "w": 0.7235,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of no. 5",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 17,
+   "form": "Ahwaulilun joth :—",
+   "gloss": "My dear friend :—",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 2,
+    "x": 0.1574,
+    "y": 0.5858,
+    "w": 0.7025,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "letter; Minsi and English are printed in parallel columns, matched here sentence by sentence",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 18,
+   "form": "kutuhlilin alaulowyon talli Canada kohpe tuckquauqua.",
+   "gloss": "I will tell you about my hunting in Canada last autumn.",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 2,
+    "x": 0.137,
+    "y": 0.6047,
+    "w": 0.7228,
+    "h": 0.0158,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 19,
+   "form": "Yooluk Pontiac ootani Quebec Wsheepwa ootanang.",
+   "gloss": "I went to Pontiac County, Quebec, in the Ojibway country.",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 2,
+    "x": 0.1364,
+    "y": 0.6413,
+    "w": 0.7222,
+    "h": 0.0158,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 20,
+   "form": "Nihluh neeshwuk moothuk.",
+   "gloss": "I killed two moose.",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 2,
+    "x": 0.1358,
+    "y": 0.6611,
+    "w": 0.7228,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 21,
+   "form": "Weetuhwamuk oomba nihla myauthowhwah wlithoo.",
+   "gloss": "My wife also killed a good one.",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 2,
+    "x": 0.1352,
+    "y": 0.6788,
+    "w": 0.7228,
+    "h": 0.0158,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 22,
+   "form": "Ahpwut ahloween nih talli wauk ahwih numathihka.",
+   "gloss": "The hunting is good there and the fishing is even better.",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 2,
+    "x": 0.1358,
+    "y": 0.7162,
+    "w": 0.7216,
+    "h": 0.0158,
+    "approx": true
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 23,
+   "form": "Ne kjoth.",
+   "gloss": "I am your friend.",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 2,
+    "x": 0.184,
+    "y": 0.7555,
+    "w": 0.1099,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 24,
+   "form": "uhl",
+   "gloss": "tell",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "concepts": [
+    "TELL"
+   ],
+   "box": {
+    "page": 2,
+    "x": 0.1364,
+    "y": 0.8635,
+    "w": 0.7191,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 25,
+   "form": "aulowee",
+   "gloss": "hunt",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "concepts": [
+    "HUNT"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1407,
+    "y": 0.1207,
+    "w": 0.7216,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 26,
+   "form": "Yooluk",
+   "gloss": "I went",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 3,
+    "x": 0.1463,
+    "y": 0.1962,
+    "w": 0.7173,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 27,
+   "form": "Ootani",
+   "gloss": "district, country,’ usually ‘a town",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 3,
+    "x": 0.1463,
+    "y": 0.1962,
+    "w": 0.7173,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 28,
+   "form": "Weetuhwamuk",
+   "gloss": "my wife,’ lit. ‘the one who lives with me,’ e. g. ‘my house-mate.",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 3,
+    "x": 0.1481,
+    "y": 0.3084,
+    "w": 0.7154,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter; followed in the print by “(witawemak)”",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 29,
+   "form": "Myauthowhwah",
+   "gloss": "one’ (animate)",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 3,
+    "x": 0.1407,
+    "y": 0.3853,
+    "w": 0.7228,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 30,
+   "form": "wli",
+   "gloss": "good",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "concepts": [
+    "GOOD"
+   ],
+   "box": {
+    "page": 3,
+    "x": 0.1414,
+    "y": 0.4031,
+    "w": 0.7222,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter (“Wlithoo contains the adjective wli ‘good’”)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 31,
+   "form": "ihka",
+   "gloss": "there are plenty",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "box": {
+    "page": 3,
+    "x": 0.1414,
+    "y": 0.4217,
+    "w": 0.7222,
+    "h": 0.0158
+   },
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter; followed in the print by “(ike)”",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 32,
+   "form": "tachquogike",
+   "gloss": "next autumn",
+   "section": "The following short letter in modern Minsi will illustrate further the peculiar construction and the vocabulary of the language :",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "word glossed in Prince's analysis of the letter, printed as “(Minsi tachquogike)” after the Abenaki word for ‘next autumn’; in the older spelling, not Montour’s",
+    "compare": null,
+    "checked": false
+   }
+  }
+ ],
+ "identification": {
+  "status": "abstain",
+  "path": [],
+  "support": [],
+  "concepts": 6,
+  "excluded": [],
+  "leading": null,
+  "candidates": [],
+  "evidence": []
+ },
+ "stats": {
+  "entries": 32,
+  "notes": 32,
+  "located": 31
+ },
+ "partial": null,
+ "relation": null
+}
