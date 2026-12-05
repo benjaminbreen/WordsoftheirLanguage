@@ -1,0 +1,242 @@
+[
+ {
+  "sheet": 9,
+  "cell": 11,
+  "grade": "A",
+  "why": "different manuscript (Dutch hand): headwords in left margin (Chembingally, Chinangatty, Chenotty...) each with a gloss; short word list at foot",
+  "id": "PLANT",
+  "leaf": "0396.jpg"
+ },
+ {
+  "sheet": 12,
+  "cell": 2,
+  "grade": "B",
+  "why": "upside-down short bracketed list of paired lines, not log or accounts; possibly family record",
+  "id": "journalofkutusof00kutu",
+  "leaf": 144
+ },
+ {
+  "sheet": 17,
+  "cell": 9,
+  "grade": "A",
+  "why": "different manuscript (Dutch hand): marginal headwords (Toren..., Tota, Tupassen, Tutucorijn...) each with a gloss; glossary layout",
+  "id": "PLANT",
+  "leaf": "0431.jpg"
+ },
+ {
+  "sheet": 85,
+  "cell": 2,
+  "grade": "A",
+  "why": "different manuscript: headwords in left margin with glosses, non-English (Dutch-looking) glossary layout",
+  "id": "PLANT",
+  "leaf": "0420.jpg"
+ },
+ {
+  "sheet": 87,
+  "cell": 6,
+  "grade": "A",
+  "why": "different manuscript: dense run of short items paired by dashes (word - word), looks like a running vocabulary",
+  "id": "PLANT",
+  "leaf": "159.jpg"
+ },
+ {
+  "sheet": 97,
+  "cell": 4,
+  "grade": "B",
+  "why": "multi-column list of short items; probably provisions tally but list-like",
+  "id": "solonbarkofwestp00solo",
+  "leaf": 163
+ },
+ {
+  "sheet": 97,
+  "cell": 5,
+  "grade": "B",
+  "why": "lower half columnar list of short items; probably provisions tally",
+  "id": "solonbarkofwestp00solo",
+  "leaf": 164
+ },
+ {
+  "sheet": 140,
+  "cell": 3,
+  "grade": "B",
+  "why": "page headed Memoranda; short list of items/place names with numbers at right, probably quantities",
+  "id": "europashipofedga00euro",
+  "leaf": 275
+ },
+ {
+  "sheet": 159,
+  "cell": 2,
+  "grade": "A",
+  "why": "inserted Dutch-hand glossary leaf: headwords (Fanum ...) each with a definition",
+  "id": "PLANT",
+  "leaf": "0408.jpg"
+ },
+ {
+  "sheet": 159,
+  "cell": 10,
+  "grade": "B",
+  "why": "two-column list at foot of prose page; probably ships left at Woahoo",
+  "id": "ms220log212",
+  "leaf": 45
+ },
+ {
+  "sheet": 161,
+  "cell": 9,
+  "grade": "A",
+  "why": "headed '... Language'; columns of word = gloss pairs",
+  "id": "ms220log212",
+  "leaf": 68
+ },
+ {
+  "sheet": 161,
+  "cell": 10,
+  "grade": "A",
+  "why": "ruled 4-column vocabulary, columns headed by place/people names (incl. Newettee), numerals",
+  "id": "ms220log212",
+  "leaf": 69
+ },
+ {
+  "sheet": 161,
+  "cell": 11,
+  "grade": "A",
+  "why": "continuation of 4-column vocabulary",
+  "id": "ms220log212",
+  "leaf": 70
+ },
+ {
+  "sheet": 161,
+  "cell": 12,
+  "grade": "A",
+  "why": "continuation of 4-column vocabulary",
+  "id": "ms220log212",
+  "leaf": 71
+ },
+ {
+  "sheet": 162,
+  "cell": 1,
+  "grade": "A",
+  "why": "end of ruled multi-column vocabulary plus short side list",
+  "id": "ms220log212",
+  "leaf": 72
+ },
+ {
+  "sheet": 162,
+  "cell": 3,
+  "grade": "B",
+  "why": "headed with place name, short table at top; probably compass bearings / sailing directions",
+  "id": "ms220log212",
+  "leaf": 74
+ },
+ {
+  "sheet": 169,
+  "cell": 7,
+  "grade": "B",
+  "why": "mostly blank page, prose with a few short set-off lines, possibly quoted native phrases",
+  "id": "ms220log212",
+  "leaf": 162
+ },
+ {
+  "sheet": 170,
+  "cell": 10,
+  "grade": "B",
+  "why": "two-column list at foot of log page; probably a ship list",
+  "id": "ms220log212",
+  "leaf": 177
+ },
+ {
+  "sheet": 181,
+  "cell": 4,
+  "grade": "A",
+  "why": "inserted Dutch-hand glossary leaf: alphabetical headwords (B...) with definitions",
+  "id": "PLANT",
+  "leaf": "0384.jpg"
+ },
+ {
+  "sheet": 186,
+  "cell": 1,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 117
+ },
+ {
+  "sheet": 186,
+  "cell": 3,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 119
+ },
+ {
+  "sheet": 186,
+  "cell": 5,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 121
+ },
+ {
+  "sheet": 186,
+  "cell": 6,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 122
+ },
+ {
+  "sheet": 186,
+  "cell": 7,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 123
+ },
+ {
+  "sheet": 187,
+  "cell": 3,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 131
+ },
+ {
+  "sheet": 187,
+  "cell": 5,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 133
+ },
+ {
+  "sheet": 187,
+  "cell": 10,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 138
+ },
+ {
+  "sheet": 187,
+  "cell": 11,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 139
+ },
+ {
+  "sheet": 187,
+  "cell": 12,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 140
+ },
+ {
+  "sheet": 188,
+  "cell": 1,
+  "grade": "B",
+  "why": "upside-down non-English running text (Hawaiian-looking, 'aloha'); prose not a list",
+  "id": "KWM-72",
+  "leaf": 141
+ }
+]
