@@ -1,0 +1,77 @@
+{
+ "id": "kygarnee",
+ "language": "Kaigani Haida as used in trade ('Kigarnee'), Tlingit (Tongass / Chatham Strait / Stikine), and the language of Nawitti ('Newettee', north Vancouver Island; Wakashan numerals with trade-jargon words)",
+ "source": "Manuscript vocabulary in Nantucket Historical Association MS220 Log 212 (Internet Archive ms220log212), journal of the brig Rob Roy (Capt. Daniel Cross, owners Bryant & Sturgis), Boston to the Northwest Coast, 1821-1825, continued on the Mentor and Lascar; leaves 68-72",
+ "verdict": "mentioned",
+ "check1": {
+  "works_checked": [
+   "Gallatin, Synopsis of the Indian Tribes, Archaeologia Americana 2 (1836): prefatory letter postscript, Publishing Committee note (Appendix No. III), source table, and vocabulary xxviii/xxix (64) on p. 380-381; full text read on the Internet Archive",
+   "Ludewig, Literature of American Aboriginal Languages (1858), entries Haidah and Queen Charlotte's Island; full text read",
+   "Buschmann, Die Voelker und Sprachen Neu-Mexico's und der Westseite des britischen Nordamerika's (1858): full-text search snippets only",
+   "Pilling, Bibliography of the Wakashan Languages (1894): full text searched for Bryant, Newittee, Newettee",
+   "Gallatin, 'Hale's Indians of North-west America', Transactions of the American Ethnological Society 2 (1848): full text searched for Bryant, Sturgis, Newittee",
+   "Sturgis's 1799 glossary as given from Jackman's 1978 edition (pp. 108-112) on chinookjargon.com (D. Robertson, 2021)",
+   "Enrico, Haida Dictionary appendix on trade jargon, as summarised on chinookjargon.com (2022); the dictionary itself not seen",
+   "Gibson, Otter Skins, Boston Ships, and China Goods (1992): Internet Archive full-text search snippets only",
+   "Galois (ed.), A Voyage to the North West Side of America: the journals of James Colnett (2003), and Kan (ed.), Sharing Our Knowledge: the Tlingit and their coastal neighbors (2015): bibliography snippets only",
+   "Sotheby's New York 2018, lot 137 (log of the Triton, Capt. William Bryant, 1826-28)",
+   "NHA Guide to the Ships' Logs Collection; Internet Archive metadata for ms220log212; SNAC/WorldCat record as shown in search results (the SNAC page itself sits behind a bot check and was not opened)",
+   "Not seen: Lillard & Glavin, A Voice Great Within Us; Malloy, 'Boston Men' on the Northwest Coast (1998) and her 2006 work; Howay's List of Trading Vessels; Enrico's and Krauss's own source lists; Pilling's Proof-sheets (1885)"
+  ],
+  "finding": "The vocabulary was reported in print in 1836 but, as far as I could find, never printed and not used by modern linguists. The Publishing Committee's note in Archaeologia Americana 2 says that after printing began they consulted 'the manuscript journal of Capt. William Bryant, now of Springfield, Massachusetts, kept on that coast during the years 1820-7, embracing vocabularies of several dialects, originally communicated through George Bancroft, Esq., and now in the hands of the Committee'. The note summarises Bryant's four language divisions (Sitka, Nass, Queen Charlotte's Island, and 'a fourth language ... on the northwest extremity of Quadra and Vancouver's Island, in lat. 51, which he terms Newettee or Nooitty, and of which he has preserved a specimen'), and lists Tlingit tribes including Hennega, Stickeen and Tumgarse, the same names that head the manuscript's Tlingit column. Gallatin's postscript says 'the Newittee of Capt. Bryant, appears to me to be a dialect of the Wakash'. The source table credits vocabulary 64 (Queen Charlotte's Island) to 'Sturgis; Bryant', but the words printed on p. 380 (keeset, eethlan, huntle, skwansun, thkoonweell) do not match the spellings in the NHA manuscript (Squonson, Stung, Stun-son, Smoket); the printed list looks like Sturgis's. Ludewig 1858 and Buschmann 1858 repeat the 'MS. authorities of Sturgis and Bryant' credit. Pilling's Wakashan bibliography has no Bryant entry. So Bryant's Tlingit and Newettee columns, and his Haida column in his own spellings, appear to be unpublished. Whether the NHA volume is the very journal the Committee held, or Bryant's own copy, is not established: the dates differ (1820-7 against 1821-25) and the present whereabouts of the Committee's manuscript were not found. The journal itself is known to fur-trade historians: Gibson 1992 cites it repeatedly as Anonymous, 'Journal of a Voyage Round the World on the Brig Rob Roy in the years 1821, 1822, 1823, 1824 and 1825', Nantucket Historical Association; Galois 2003 lists it under James Sturgis; Sharing Our Knowledge (2015) lists it as kept by William Bryant and says the identification of the author was made by Malloy (2006). I saw no sign in the snippets that any of them discuss the vocabulary."
+ },
+ "check2": [
+  {
+   "form": "Kygarnee",
+   "query": "Internet Archive full-text search (service_backend=fts): \"Kygarnee\"; web search \"Kygarnee\" OR \"Kigarnee\" with Smokett/Sturgis",
+   "result": "No full-text hits for Kygarnee. 'Kigarnee' gives 117 hits, led by Gallatin 1836 and works that copy his heading (Ludewig, Buschmann, Bagster's Treasury of Languages) and by Sturgis and Phelps texts using it as a place name. None reproduces this manuscript."
+  },
+  {
+   "form": "Newettee",
+   "query": "Internet Archive full-text search: \"Newettee\"; \"Newettee or Nooitty\"; web search \"Newettee\" vocabulary with Mar-mook, Pishack, Cluck a mish",
+   "result": "'Newettee or Nooitty' occurs only in Archaeologia Americana 2 (1836), in the note on Capt. Bryant's journal. Other 'Newettee' hits are Boas's tribe name and D'Wolf's place name. No hit for the word list."
+  },
+  {
+   "form": "Hootler",
+   "query": "Internet Archive full-text search: \"Hootler\"; web search \"Hootler\" OR \"Kilsly\" OR \"Smokett\" \"Coyer\" Haida vocabulary",
+   "result": "Only unrelated surnames and OCR noise. Nothing on Haida."
+  },
+  {
+   "form": "Kilsly",
+   "query": "Internet Archive full-text search: \"Kilsly\"",
+   "result": "39 hits, all English place names or surnames."
+  },
+  {
+   "form": "Cluck a mish",
+   "query": "Internet Archive full-text search: \"Cluck a mish\"",
+   "result": "0 hits."
+  },
+  {
+   "form": "Smokett + Clato",
+   "query": "Internet Archive full-text search: \"Smokett\" \"Clato\"",
+   "result": "0 hits."
+  },
+  {
+   "form": "comparison with Sturgis 1799",
+   "query": "Sturgis's glossary (Jackman 1978, pp. 108-112) as given on chinookjargon.com",
+   "result": "Same trade vocabulary but independent spellings: Sturgis has chief Smoket, good Lux, bad Pee,Shack, water Hoontle, afraid Klah,wark, one Squan,sen, Tlingit one Che,claick, two Tarke, ten Chincart; the manuscript has Smokett/Smoket, Lux, Hootler (drink), Squark (afraid), Squonson, Cha Clake, Chin Cart. Sturgis has no Newettee column. The manuscript is not a copy of Sturgis's printed list."
+  }
+ ],
+ "check3": "Searches for William Bryant + Rob Roy + journal + vocabulary/Newettee/Kaigani found the 1836 notices above, the historians' citations of the journal (Gibson 1992; Galois 2003; Sharing Our Knowledge 2015, crediting Malloy 2006 with identifying Bryant as author), and a second Bryant document: Sotheby's New York 2018, lot 137, the log of the Triton (Capt. William Bryant, Bryant & Sturgis, 1826-28), with about 25 Northwest Coast words and five Hawaiian words on the penultimate page (earlier Anderson Galleries, 1923). No linguistic work citing the NHA vocabulary was found; the chinookjargon.com posts on Sturgis and on Enrico's sources for the Haida trade jargon do not mention Bryant or the Rob Roy. On the keeper: the Internet Archive record gives 'Keeper: William Bryant' for the Rob Roy and 'James S. Sturgis or Bryant' for the Mentor and Lascar; the older SNAC/WorldCat record (search-result text) says 'kept either by James S. Sturgis or John Bryant'; the NHA finding aid names no keeper. The Sotheby's description calls Capt. William Bryant the son of the owner John Bryant. One leaf of the table is headed 'Kigarnee Language as it is spoken in conversation with Americans | Tumgarse & Chatham Straits &c | My own as near as I can recollect | Newettee', which marks the Haida column as trade-jargon Haida in the writer's own words.",
+ "earliest_other_record": "From memory unless noted, and worth checking. Haida: scattered words in Dixon/Beresford (1787, printed 1789), vocabularies in Ingraham's and Hoskins's journals (1791), and Chanal's words in Fleurieu (1791, printed 1801; cited by Enrico per chinookjargon.com). Kaigani specifically: William Sturgis's 'Caiganee' glossary of 1799 (printed in Jackman's 1978 edition; seen via chinookjargon.com), then the list Gallatin printed in 1836 (seen). Tlingit: Lamanon's words from Lituya Bay with La Perouse (1786), Dixon (1787), the Malaspina expedition at Yakutat (1791), Sturgis's 'Sheetkah' column (1799), Rezanov and Lisiansky (1805), and Davydov's Koluschan list used by Gallatin in 1836 (seen). Nawitti area: no earlier vocabulary found. The 'Fitzhugh Sound' numerals in Gallatin 1836, p. 381 (nimscum, malscum ... highioo; seen) are the nearest early printed Northern Wakashan; a 100-word 'Newittee' vocabulary was printed in Transactions of the American Ethnological Society 2 (1848), pp. 89-95 (per Pilling; source not checked), and Tolmie's lists appeared in Scouler 1841. If Bryant's Newettee column dates from 1821-25 it may be the earliest vocabulary from that place.",
+ "who_to_ask": "Mary Malloy (identified Bryant as the author; knows the Bryant & Sturgis logs); the American Antiquarian Society manuscripts department (whether the Bryant journal sent through George Bancroft in 1836 is still there or was returned); the Nantucket Historical Association Research Library (provenance of Log 212); David Robertson (chinookjargon.com) and Jeff Leer or the Alaska Native Language Archive for the Haida trade jargon and Tlingit columns.",
+ "urls": [
+  "https://archive.org/details/ms220log212",
+  "https://archive.org/metadata/ms220log212",
+  "https://archive.org/download/archaeologiaamer2183amer/archaeologiaamer2183amer_djvu.txt",
+  "https://archive.org/download/synopsisofindian01gall/synopsisofindian01gall_djvu.txt",
+  "https://archive.org/download/literatureofamer00ludeuoft/literatureofamer00ludeuoft_djvu.txt",
+  "https://archive.org/download/wakashanlang00pillrich/wakashanlang00pillrich_djvu.txt",
+  "https://archive.org/download/transactionsame00socigoog/transactionsame00socigoog_djvu.txt",
+  "https://chinookjargon.com/2021/10/13/1799-sturgiss-pidgin-haida-tlingit-word-lists/",
+  "https://chinookjargon.com/2022/11/16/john-enricos-insights-on-the-old-haida-jargon/",
+  "https://www.sothebys.com/en/auctions/ecatalogue/2018/important-printed-and-manuscript-americana-including-cartography-n09801/lot.137.html",
+  "https://nha.org/research/the-collections/finding-aid/guide-to-the-ships-logs-collection-1751-1969-bulk-1820-1870/"
+ ],
+ "summary": "Capt. William Bryant's journal 'embracing vocabularies of several dialects', including a Newettee specimen, was reported to Gallatin and the American Antiquarian Society in 1836 and used to classify Newittee as Wakashan, and the Rob Roy journal is cited by fur-trade historians, but the vocabulary in his spellings appears never to have been printed or used by linguists. It is independent of Sturgis's 1799 glossary, and whether the Nantucket volume is the manuscript the 1836 committee held is not established."
+}

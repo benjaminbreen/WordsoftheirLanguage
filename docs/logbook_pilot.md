@@ -23,5 +23,26 @@ Results
 - The 10 random logbooks: 4 B flags in 1,866 pages, no A.
 - Effort: about 185,000 tokens per agent for 38 sheets (roughly 400 tokens per page), 90 seconds each.
 
-Open: reading of the B flags; transcription and novelty audit of the Kygarnee vocabulary; recall on
-unflagged pages (a random sample of unflagged pages has not been read).
+Reading the flags (`data/work/logbooks/pilot/flags_read.json`)
+- 23 flagged logbook pages were read at full size (the other 7 flags are the planted pages). 5 hold word
+  lists (all in ms220log212); 12 hold other non-English writing (KWM-72, Hawaiian verse and letter text);
+  the rest are accounts, crew lists and tables of positions.
+- The random logbooks produced no word lists.
+
+The Rob Roy vocabulary
+- Leaves 68-72 transcribed (`src/kygarnee_ms.py`; 436 rows) and published as three tables: Haida as used in
+  trade (WTL-0060a, 253 entries), Tlingit (WTL-0060b, 105), "Newettee" (WTL-0060c, 77).
+- Identification against modern word lists: the first column matches Northern Haida, the second Tlingit.
+  The Newettee column gives no usable match; it mixes Wakashan numerals with trade-jargon words.
+- Novelty audit (`data/work/novelty/kygarnee.json`): verdict "mentioned". A note in Archaeologia Americana 2
+  (1836) describes a manuscript journal of Capt. William Bryant, 1820-7, with vocabularies of several
+  dialects, including one "which he terms Newettee or Nooitty". Gallatin credits his Queen Charlotte's
+  Island list to "Sturgis; Bryant", but the printed words are not in this manuscript's spellings. No
+  printing of these columns was found, and no use of them by linguists. Historians cite the journal
+  (Gibson 1992; Galois 2003; Kan 2015, which credits Malloy 2006 with naming Bryant as the keeper).
+  Not established: whether Log 212 is the journal the 1836 committee held (the dates differ). Not seen:
+  Malloy, Howay, Enrico's Haida dictionary, Lillard & Glavin.
+
+Open: recall on unflagged pages (a random sample of unflagged pages has not been read). Running the triage
+over the whole corpus needs an API key; at about 400 tokens per page the 426,000 pages come to roughly
+170 million input tokens.

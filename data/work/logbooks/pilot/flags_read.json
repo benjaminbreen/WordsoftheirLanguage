@@ -1,0 +1,298 @@
+[
+ {
+  "id": "journalofkutusof00kutu",
+  "leaf": 144,
+  "grade": "B",
+  "class": "English list",
+  "language": "English",
+  "description": "Upside-down family record dated Jan 14 [18]92: 'In the family now' with bracketed names (Leonard D., Helen J., Geo. L. Brownson [surname reading uncertain] etc., labelled father/daughter/son/son's wife) and a 'Died' group (mother, daughter, son); plus a pencil subtraction."
+ },
+ {
+  "id": "solonbarkofwestp00solo",
+  "leaf": 163,
+  "grade": "B",
+  "class": "English list",
+  "language": "English",
+  "description": "'A list of Provisions used on board of Bk Solon', 1858-59: dated columns of beef, pork, bread, flour, and notes of molasses, butter, sugar, apples taken out."
+ },
+ {
+  "id": "solonbarkofwestp00solo",
+  "leaf": 164,
+  "grade": "B",
+  "class": "English list",
+  "language": "English",
+  "description": "Top: account of towlines, rigging and sails used on bark Solon from July 1858. Bottom: provisions list continued, 1859-60."
+ },
+ {
+  "id": "europashipofedga00euro",
+  "leaf": 275,
+  "grade": "B",
+  "class": "English list",
+  "language": "English",
+  "description": "'Memoranda': oil left, exchanged, returned or sold at Talcahuano, Lahaina, Honolulu, Kauai, with gallons; then ordinary log entries (Aug 6-9, off Cape Lisburne)."
+ },
+ {
+  "id": "ms220log212",
+  "leaf": 45,
+  "grade": "B",
+  "class": "English list",
+  "language": "English",
+  "description": "Navigation notes (monsoons from Horsburgh, Brig Ann 1818, Grays Island, Falkland Islands 1821) and at foot a two-column list 'Vessels left at Woahoo' with captains (Paragon, Thaddeus, Inore, Cleopatra's Barge, Owhyhee, Superb etc.; king's vessels marked +)."
+ },
+ {
+  "id": "ms220log212",
+  "leaf": 74,
+  "grade": "B",
+  "class": "English list",
+  "language": "English",
+  "description": "Headed 'Henegar' [Kaigani?]: table of compass bearings and distances of rocks, ledges and points, then sailing directions for Clarence Strait, Port St John, Shebasties. No native words beyond place names."
+ },
+ {
+  "id": "ms220log212",
+  "leaf": 162,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Northwest Coast trade jargon (Nootka-jargon/Haida-type words mixed with English), written at Tumgass [Tongass], Sept 24-Oct 7",
+  "description": "Log remarks 'to the Coast of North West America' (gave chief Necoot a breaker of rum), then three faint pencil lines of quoted native phrases without glosses, mixed with English 'Carpenter', 'cooke'. Sample: 'potshittle cougeene warner tee seer nimscum'. Not a word list, but worth a closer look; no translations given."
+ },
+ {
+  "id": "ms220log212",
+  "leaf": 177,
+  "grade": "B",
+  "class": "English list",
+  "language": "English",
+  "description": "Log of ship Mentor from the Sandwich Islands, Dec 17-19 1824; at foot a list 'Vessels left at Woahoo' (Parthian, Rob Roy, Countess of Morley, Eliza Ann, Enterprise...) and vessels 'sailed in all Nov to Dec 1st' with masters."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 115,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Ordinary log, bark Eagle of New Bedford, Aug 5-6 1864 (log runs the opposite way up to the Hawaiian)."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 116,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Ordinary log, Aug 7-8 1864."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 117,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Two short passages (3 and 4 lines) of aloha address, verse-like, each ending in a signature-like line; syllables written spaced apart. 'Bark Eagle' written large the other way up. Sample: 'Aloha wale ana oe e ka pua ...'. No glosses."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 118,
+  "grade": "context",
+  "class": "other",
+  "language": "",
+  "description": "Blank."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 119,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Headed 'Ianuali 12 1863'; four short passages of verse-like text (aloha, moku, lole), last line dated 1863. 'Bark Eagle of New Bedford' written across the other way up. Sample: 'I aloha no wau i apua kale'."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 120,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Ordinary log, Aug 9-10 1864."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 121,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "One line only at head of otherwise blank page (reads roughly 'Aloha ka pa mana inoa'); red crayon outline below."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 122,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Headed 'Apelila' (April); three lines: 'Aloha oe e ka hau anu ka lei hau le ...'. Rest blank."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 123,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Six lines of aloha verse ('I aloha no wau i ka ua nui ...', repeated 'aloha'), above a red crayon drawing of a ship lettered 'BRONO'/'DROMO'."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 124,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Ordinary log, Aug 11-12 1864."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 125,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Ordinary log, Aug 13-14 1864; single word 'Kapa' at head, the other way up."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 126,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Ordinary log, Aug 15-16 1864."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 127,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Ordinary log, Aug 17-18 1864."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 128,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Ordinary log, Aug 19-20 1864 (last log entries at this end)."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 129,
+  "grade": "context",
+  "class": "other",
+  "language": "",
+  "description": "Whale stamps with barrel counts."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 130,
+  "grade": "context",
+  "class": "other",
+  "language": "",
+  "description": "Column of whale stamps."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 131,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "One line only: roughly 'O naona hi hi loi i ka uwa'. Rest blank."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 132,
+  "grade": "context",
+  "class": "other",
+  "language": "",
+  "description": "Blank."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 133,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Two lines ('... ika i ma u na / a ka ka no ka u') above whale stamps with barrel counts and a red crayon whale."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 134,
+  "grade": "context",
+  "class": "other",
+  "language": "",
+  "description": "Blank."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 135,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Whale stamps, some with barrel counts; 'Blackfish'."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 136,
+  "grade": "context",
+  "class": "other",
+  "language": "English",
+  "description": "Whale stamps with barrel counts (L.B., W.B., B.B.)."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 137,
+  "grade": "context",
+  "class": "other",
+  "language": "",
+  "description": "Five ship stamps, one labelled 'Bruno'(?)."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 138,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Headed 'A Pelila' (April); three lines of text above a pencil drawing of a ship. Sample: 'Na wa paha nui keia puke kau ...' (reading uncertain)."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 139,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Three lines of aloha verse above a pencil drawing of a full-rigged ship. Sample: 'Aloha mai ka hoa hi pualo ... hoi mai ke aloha'."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 140,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Two three-line passages of aloha verse, with crossings-out, above a pencil drawing of a schooner. Sample: 'Aloha wa u oe i ka ha uanu ka lei'."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 141,
+  "grade": "B",
+  "class": "non-English text",
+  "language": "Hawaiian",
+  "description": "Full page, 23 lines of continuous text addressed to a friend, a love letter or lament ('aloha' in nearly every line). Sample: 'aloha nui oe ku u hoa aloha'. Longest piece in the volume."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 142,
+  "grade": "context",
+  "class": "other",
+  "language": "",
+  "description": "Nearly blank: 'Al' and a corner of a pencil sketch."
+ },
+ {
+  "id": "KWM-72",
+  "leaf": 143,
+  "grade": "context",
+  "class": "other",
+  "language": "",
+  "description": "Pencil drawing of a full-rigged ship; no text. Leaves 144-146 are an ink ship drawing, a blank and the back endpaper."
+ }
+]

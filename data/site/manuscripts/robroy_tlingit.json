@@ -1,0 +1,887 @@
+{
+ "archive": {
+  "url": "https://archive.org/details/ms220log212",
+  "scan_url": "https://archive.org/details/ms220log212/page/n",
+  "source": "Internet Archive",
+  "rights": "Nantucket Historical Association; image via Internet Archive"
+ },
+ "pages": [
+  {
+   "scan": "68",
+   "w": 1800,
+   "h": 2481,
+   "sm": "/scans/robroy/0068-900.webp",
+   "lg": "/scans/robroy/0068-1800.webp"
+  },
+  {
+   "scan": "69",
+   "w": 1800,
+   "h": 2532,
+   "sm": "/scans/robroy/0069-900.webp",
+   "lg": "/scans/robroy/0069-1800.webp"
+  },
+  {
+   "scan": "70",
+   "w": 1800,
+   "h": 2424,
+   "sm": "/scans/robroy/0070-900.webp",
+   "lg": "/scans/robroy/0070-1800.webp"
+  },
+  {
+   "scan": "71",
+   "w": 1800,
+   "h": 2495,
+   "sm": "/scans/robroy/0071-900.webp",
+   "lg": "/scans/robroy/0071-1800.webp"
+  },
+  {
+   "scan": "72",
+   "w": 1800,
+   "h": 2466,
+   "sm": "/scans/robroy/0072-900.webp",
+   "lg": "/scans/robroy/0072-1800.webp"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "hw": "Tas-zu-a",
+   "gloss": "Speak or talk",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 2,
+   "hw": "Coun-cer",
+   "gloss": "how many or how much",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 3,
+   "hw": "Har.coo",
+   "gloss": "Come here",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 4,
+   "hw": "Couch ta",
+   "gloss": "go",
+   "en": "",
+   "note": "final a altered",
+   "page": 1
+  },
+  {
+   "n": 5,
+   "hw": "Cha Clake",
+   "gloss": "One",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 6,
+   "hw": "Ta-er",
+   "gloss": "2",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 7,
+   "hw": "Nutchk",
+   "gloss": "3",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 8,
+   "hw": "Tarcoon",
+   "gloss": "4",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 9,
+   "hw": "Cha Chin",
+   "gloss": "5",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 10,
+   "hw": "Clu too sou",
+   "gloss": "6",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 11,
+   "hw": "Tock-a too sou",
+   "gloss": "7",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 12,
+   "hw": "Nutchk a too sou",
+   "gloss": "8",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 13,
+   "hw": "Coo Shock",
+   "gloss": "9",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 14,
+   "hw": "Chin Cart",
+   "gloss": "10",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 15,
+   "hw": "Ter hoon",
+   "gloss": "Trade",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 16,
+   "hw": "Ci-uke & clock yock",
+   "gloss": "Quick quick",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 17,
+   "hw": "Ocklain Yock",
+   "gloss": "Vessel",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 18,
+   "hw": "Ocklain",
+   "gloss": "Large",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 19,
+   "hw": "Euch",
+   "gloss": "Prime Sea Otter",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 20,
+   "hw": "Coust er",
+   "gloss": "Ld otter",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 21,
+   "hw": "Euch lit te",
+   "gloss": "Prime Tail",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 22,
+   "hw": "Sicata",
+   "gloss": "Beaver",
+   "en": "",
+   "note": "in fainter ink, added",
+   "page": 1
+  },
+  {
+   "n": 23,
+   "hw": "Shar wott",
+   "gloss": "Woman",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 24,
+   "hw": "Clinket",
+   "gloss": "Man",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 25,
+   "hw": "Ee yartch ka",
+   "gloss": "Understand",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 26,
+   "hw": "Hut",
+   "gloss": "1st Person",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 27,
+   "hw": "Wier",
+   "gloss": "2d \"",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 28,
+   "hw": "An,cow",
+   "gloss": "Chief",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 29,
+   "hw": "the Same",
+   "gloss": "Axe",
+   "en": "",
+   "note": "English: same as the Kigarnee word",
+   "page": 1
+  },
+  {
+   "n": 30,
+   "hw": "Ouner",
+   "gloss": "Musket",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 31,
+   "hw": "Ouner tuck en, ee",
+   "gloss": "Powder",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 32,
+   "hw": "Ouner tuck en, ee",
+   "gloss": "Shot",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 33,
+   "hw": "Siper",
+   "gloss": "India Cott",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 34,
+   "hw": "Coo",
+   "gloss": "Rice",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 35,
+   "hw": "Molss Hean",
+   "gloss": "Molss",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 36,
+   "hw": "Say",
+   "gloss": "by & by",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 37,
+   "hw": "Washer too sack",
+   "gloss": "What is your name",
+   "en": "",
+   "note": "",
+   "page": 1
+  },
+  {
+   "n": 38,
+   "hw": "Cous kee",
+   "gloss": "Is it not",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 39,
+   "hw": "Tarck",
+   "gloss": "Shore or land",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 40,
+   "hw": "Cow sha",
+   "gloss": "I dont know",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 41,
+   "hw": "O",
+   "gloss": "yes",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 42,
+   "hw": "Claik",
+   "gloss": "no",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 43,
+   "hw": "Ar kar",
+   "gloss": "good",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 44,
+   "hw": "Chick er to hen",
+   "gloss": "plenty",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 45,
+   "hw": "Eastack",
+   "gloss": "give or Present",
+   "en": "",
+   "note": "Eastack / Eastock",
+   "page": 2
+  },
+  {
+   "n": 46,
+   "hw": "Hean",
+   "gloss": "Water",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 47,
+   "hw": "catch er",
+   "gloss": "Rock",
+   "en": "",
+   "note": "stands level with Cla har; could belong to White or Afraid",
+   "page": 2
+  },
+  {
+   "n": 48,
+   "hw": "chark",
+   "gloss": "Sometime ago",
+   "en": "",
+   "note": "stands level with Awoortal, opposite 'Afraid' in the English column, which runs a line low here",
+   "page": 2
+  },
+  {
+   "n": 49,
+   "hw": "Pishac!",
+   "gloss": "not good",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 50,
+   "hw": "Cunge",
+   "gloss": "Tobacco",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 51,
+   "hw": "Clicker",
+   "gloss": "file",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 52,
+   "hw": "Chuck ta cut",
+   "gloss": "all the same",
+   "en": "",
+   "note": "whole form struck through; reading uncertain",
+   "page": 2
+  },
+  {
+   "n": 53,
+   "hw": "Hain er",
+   "gloss": "The other side",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 54,
+   "hw": "Catarnah",
+   "gloss": "very nice",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 55,
+   "hw": "Cartal",
+   "gloss": "Bread",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 56,
+   "hw": "Cowwoot",
+   "gloss": "Beads",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 57,
+   "hw": "Kill char",
+   "gloss": "Wind",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 58,
+   "hw": "Sar nack",
+   "gloss": "S Easter",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 59,
+   "hw": "Tom Diu",
+   "gloss": "Small Pox",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 60,
+   "hw": "E, tut",
+   "gloss": "now",
+   "en": "",
+   "note": "preceded by a struck letter (D?)",
+   "page": 2
+  },
+  {
+   "n": 61,
+   "hw": "Chib ta cut",
+   "gloss": "the Whole – all",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 62,
+   "hw": "Ark wetts cg",
+   "gloss": "Small",
+   "en": "",
+   "note": "ending uncertain; letters struck after wetts",
+   "page": 2
+  },
+  {
+   "n": 63,
+   "hw": "Toutch",
+   "gloss": "Black or Blue",
+   "en": "",
+   "note": "preceded by 'Touch', underlined or struck",
+   "page": 2
+  },
+  {
+   "n": 64,
+   "hw": "do",
+   "gloss": "Surtout",
+   "en": "",
+   "note": "ditto: same as the Kigarnee word",
+   "page": 2
+  },
+  {
+   "n": 65,
+   "hw": "Seam",
+   "gloss": "Rain",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 66,
+   "hw": "Clate",
+   "gloss": "Snow",
+   "en": "",
+   "note": "",
+   "page": 2
+  },
+  {
+   "n": 67,
+   "hw": "Tar Kittle",
+   "gloss": "Needle",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 68,
+   "hw": "Yar tar or you too",
+   "gloss": "this or that",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 69,
+   "hw": "he — he — he",
+   "gloss": "distant or far off",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 70,
+   "hw": "Cooke",
+   "gloss": "Paper",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 71,
+   "hw": "Cle",
+   "gloss": "Stop",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 72,
+   "hw": "do",
+   "gloss": "Change",
+   "en": "",
+   "note": "ditto: same as the Kigarnee word",
+   "page": 3
+  },
+  {
+   "n": 73,
+   "hw": "Ouner Oclain",
+   "gloss": "Cannon",
+   "en": "",
+   "note": "first letter of second word overwritten: O / A",
+   "page": 3
+  },
+  {
+   "n": 74,
+   "hw": "Tart",
+   "gloss": "Night",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 75,
+   "hw": "Neas, or na",
+   "gloss": "you or I say",
+   "en": "",
+   "note": "first word uncertain",
+   "page": 3
+  },
+  {
+   "n": 76,
+   "hw": "Sark",
+   "gloss": "Hat",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 77,
+   "hw": "Carne",
+   "gloss": "fire",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 78,
+   "hw": "Tiss",
+   "gloss": "Moon",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 79,
+   "hw": "Arkeek",
+   "gloss": "Brother",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 80,
+   "hw": "Cock se teen",
+   "gloss": "See",
+   "en": "",
+   "note": "'se' written above a struck 'ter'",
+   "page": 3
+  },
+  {
+   "n": 81,
+   "hw": "Ar neeke",
+   "gloss": "Sick",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 82,
+   "hw": "Se, wot",
+   "gloss": "Cold",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 83,
+   "hw": "At kar",
+   "gloss": "Eat",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 84,
+   "hw": "Boston quarn-a",
+   "gloss": "Americans",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 85,
+   "hw": "Cogurin",
+   "gloss": "Deer",
+   "en": "",
+   "note": "middle letters uncertain: Cogurin / Coquin",
+   "page": 3
+  },
+  {
+   "n": 86,
+   "hw": "Cock let seen",
+   "gloss": "Stingey",
+   "en": "",
+   "note": "preceded by a struck form (Cluck let seen?)",
+   "page": 3
+  },
+  {
+   "n": 87,
+   "hw": "Seam",
+   "gloss": "Rain",
+   "en": "",
+   "note": "row struck through (all three cells)",
+   "page": 3
+  },
+  {
+   "n": 88,
+   "hw": "Tick",
+   "gloss": "Rope",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 89,
+   "hw": "do . do",
+   "gloss": "Poor",
+   "en": "",
+   "note": "ditto marks",
+   "page": 3
+  },
+  {
+   "n": 90,
+   "hw": "ee",
+   "gloss": "a word of Contempt",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 91,
+   "hw": "Carne",
+   "gloss": "Mad",
+   "en": "",
+   "note": "small, written between this line and the next; may belong with 'sha too' below",
+   "page": 3
+  },
+  {
+   "n": 92,
+   "hw": "sha too,",
+   "gloss": "This Place, or that",
+   "en": "",
+   "note": "followed by a struck 'cut'",
+   "page": 3
+  },
+  {
+   "n": 93,
+   "hw": "Ease Ere",
+   "gloss": "Father",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 94,
+   "hw": "Cock le syeatt",
+   "gloss": "You lie",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 95,
+   "hw": "Cuss",
+   "gloss": "Slave",
+   "en": "",
+   "note": "",
+   "page": 3
+  },
+  {
+   "n": 96,
+   "hw": "Secund",
+   "gloss": "tomorrow",
+   "en": "",
+   "note": "second letter e / a",
+   "page": 3
+  },
+  {
+   "n": 97,
+   "hw": "Shan Coom",
+   "gloss": "Blanket",
+   "en": "",
+   "note": "first word uncertain",
+   "page": 4
+  },
+  {
+   "n": 98,
+   "hw": "Cous Cum",
+   "gloss": "Duffil",
+   "en": "",
+   "note": "",
+   "page": 4
+  },
+  {
+   "n": 99,
+   "hw": "tow",
+   "gloss": "Steal",
+   "en": "",
+   "note": "preceded by a struck 'tow'",
+   "page": 4
+  },
+  {
+   "n": 100,
+   "hw": "Show why le",
+   "gloss": "full",
+   "en": "",
+   "note": "",
+   "page": 4
+  },
+  {
+   "n": 101,
+   "hw": "Nassar",
+   "gloss": "Box or Bucket",
+   "en": "",
+   "note": "ending uncertain (Nassar / Nassart)",
+   "page": 4
+  },
+  {
+   "n": 102,
+   "hw": "Use de hi",
+   "gloss": "Cask",
+   "en": "",
+   "note": "",
+   "page": 4
+  },
+  {
+   "n": 103,
+   "hw": "Klitter",
+   "gloss": "Knife",
+   "en": "",
+   "note": "",
+   "page": 4
+  },
+  {
+   "n": 104,
+   "hw": "Cartle",
+   "gloss": "Bread",
+   "en": "",
+   "note": "",
+   "page": 4
+  },
+  {
+   "n": 105,
+   "hw": "Carn Clee",
+   "gloss": "Red cloth",
+   "en": "",
+   "note": "",
+   "page": 4
+  }
+ ]
+}

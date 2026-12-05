@@ -177,6 +177,36 @@ T = {
                    imprint="Manuscript, before 1636",
                    holder="Bayerische Staatsbibliothek, Munich", archive="Cod.icon. 140, fol. 74v",
                    transcription="Transcribed from the manuscript; spellings kept as written"),
+    "robroy_haida": dict(kind="manuscript", src="data/site/manuscripts/robroy_haida.json", cover="robroy",
+                   about="A trader's vocabulary in the journal of the brig Rob Roy, written after entries dated at Kigarnee in February and March 1822: a page headed ‘Kygarnee Language’, then the first column of a comparative table, headed on one page ‘Kigarnee Language as it is spoken in conversation with Americans’. A note in Gallatin's Synopsis of the Indian Tribes (Archaeologia Americana 2, 1836) describes a manuscript journal of Capt. William Bryant, kept on the coast in 1820–7, with vocabularies of several dialects.",
+                   lang="Haida (Kaigani trade language)", glotto="nort2938", labels=["Kygarnee Language", "Kigarnee Skitegates, Cum she wars &c"],
+                   heading="Kygarnee Language", place="Kaigani, Skidegate and Cumshewa",
+                   region="North America", short="Journal of a Voyage Round the World in the Brig Rob Roy",
+                   author="kept on the brig Rob Roy of Boston (catalogued as William Bryant)", collector="the keeper of the journal",
+                   heard="1822–24", printed=1824, tcp="", title="Journal of a Voyage Round the World in the Year 1821. 1822. 1823 & 1824, brig Rob Roy, Daniel Cross commander",
+                   imprint="Manuscript, north-west coast of America, 1821–24",
+                   holder="Nantucket Historical Association", archive="MS220 Log 212, leaves 68–72",
+                   transcription="Transcribed from the manuscript; spellings kept as written"),
+    "robroy_tlingit": dict(kind="manuscript", src="data/site/manuscripts/robroy_tlingit.json", cover="robroy",
+                   about="The second column of the comparative table in the journal of the brig Rob Roy, headed ‘Chatham Straits Stickeens, Henegar &c’ and on other pages ‘Tumgarse & Chatham Straits &c’.",
+                   lang="Tlingit", glotto="tlin1245", labels=["Chatham Straits Stickeens, Henegar &c", "Tumgarse & Chatham Straits &c"],
+                   heading="Chatham Straits Stickeens, Henegar &c", place="Chatham Strait, Stikine, Henya and Tongass",
+                   region="North America", short="Journal of a Voyage Round the World in the Brig Rob Roy",
+                   author="kept on the brig Rob Roy of Boston (catalogued as William Bryant)", collector="the keeper of the journal",
+                   heard="1822–24", printed=1824, tcp="", title="Journal of a Voyage Round the World in the Year 1821. 1822. 1823 & 1824, brig Rob Roy, Daniel Cross commander",
+                   imprint="Manuscript, north-west coast of America, 1821–24",
+                   holder="Nantucket Historical Association", archive="MS220 Log 212, leaves 68–72",
+                   transcription="Transcribed from the manuscript; spellings kept as written"),
+    "robroy_newettee": dict(kind="manuscript", src="data/site/manuscripts/robroy_newettee.json", cover="robroy",
+                   about="The fourth column of the comparative table in the journal of the brig Rob Roy, headed ‘Newettee’. The note on Capt. William Bryant's journal in Archaeologia Americana 2 (1836) reports a language at the north-west end of Vancouver Island ‘which he terms Newettee or Nooitty, and of which he has preserved a specimen’.",
+                   lang="“Newettee”", glotto="", labels=["Newettee"],
+                   heading="Newettee", place="Nahwitti, north end of Vancouver Island",
+                   region="North America", short="Journal of a Voyage Round the World in the Brig Rob Roy",
+                   author="kept on the brig Rob Roy of Boston (catalogued as William Bryant)", collector="the keeper of the journal",
+                   heard="1822–24", printed=1824, tcp="", title="Journal of a Voyage Round the World in the Year 1821. 1822. 1823 & 1824, brig Rob Roy, Daniel Cross commander",
+                   imprint="Manuscript, north-west coast of America, 1821–24",
+                   holder="Nantucket Historical Association", archive="MS220 Log 212, leaves 68–72",
+                   transcription="Transcribed from the manuscript; spellings kept as written"),
     "gollenesse": dict(about="Appended to Stein van Gollenesse's memoir for his successor at Cochin, Reinicus Siersma, 1743: ‘some notes in the form of a dictionary of the chief kingdoms, lands, towns, bazaars, pagodas, rivers, festivals and names in Malabar arranged in alphabetical order.’ Left out of the Madras printing of the memoir (1908) and marked ‘[missing]’ in Galletti's translation (1911); printed from this manuscript by Ph. S. van Ronkel in 1942 (Mededeelingen der Nederlandsche Akademie van Wetenschappen, afd. Letterkunde, n.r. 5 no. 11). This copy ends ‘Accordeert, P. D. Swouse, Clerq’.", kind="manuscript", labels=["Mallabaars"], src="data/site/manuscripts/gollenesse.json", cover="gollenesse",
                        region="Asia", lang="Malayalam", glotto="mala1464", heading="Een Mallabars woordenboek",
                        short="Mallabars woordenboek", author="Julius Valentijn Stein van Gollenesse",
@@ -189,7 +219,8 @@ T = {
 
 # Permanent ids for tables added after the first 23 (dict order is not a stable source of ids).
 WTL = {"gollenesse": "WTL-0023", "kavalan": "WTL-0024", "tobi": "WTL-0025", "ngarigu": "WTL-0026",
-       "tasmania": "WTL-0027", "dudley": "WTL-0028"}
+       "tasmania": "WTL-0027", "dudley": "WTL-0028",
+       "robroy_haida": "WTL-0060a", "robroy_tlingit": "WTL-0060b", "robroy_newettee": "WTL-0060c"}
 
 # Tables added through the registry: one record per table (see data/site/extra_tables.json).
 if os.path.exists("data/site/extra_tables.json"):
@@ -278,6 +309,20 @@ def interpolate(entries, pages):
                                      w=max(A["w"], B["w"]), h=A["h"], approx=True)
 
 
+def make_idn(idv):
+    """Identification record for the site from an identify2 result."""
+    if not idv:
+        return None
+    i_ = idv["ident"]
+    return dict(status=i_["status"], path=[h[0].replace(" [single witness]", "") for h in i_["hierarchy"]],
+                support=[h[1] for h in i_["hierarchy"]], concepts=i_["n_concepts"],
+                excluded=idv.get("excluded", []), leading=i_.get("leading"),
+                candidates=[dict(name=k["name"], db=k["source"], family=(k["path"] or [""])[0],
+                                 path=k["path"][:4], z=k["z"], n=k["n"]) for k in i_["candidates"][:8]],
+                evidence=[dict(concept=e_["concept"].lower(), form=e_["form"], ref=e_["ref"], d=e_["dist"])
+                          for e_ in (i_["candidates"][0].get("evidence") or [])[:12]] if i_["candidates"] else [])
+
+
 def manuscript(tid, c):
     """Entries and pages for a manuscript table from its edition file (see src/gollenesse_merge.py)."""
     g = json.load(open(c["src"], encoding="utf-8"))
@@ -332,7 +377,8 @@ def main():
                 scan=dict(ia="", url=g["archive"]["url"], holder=c["holder"], note=c["archive"],
                           source=g["archive"].get("source", "Nationaal Archief"), rights=g["archive"].get("rights", "")),
                 transcription=c["transcription"], about=c.get("about"),
-                pages=pages, entries=entries, identification=None,
+                pages=pages, entries=entries,
+                identification=make_idn(dict(ident=ident_extra[tid], excluded=[])) if tid in ident_extra else None,
                 stats=dict(entries=len(entries), notes=sum(1 for e in entries if e.get("note")), located=0), partial=None, relation=None)
             json.dump(rec, open(f"{OUT}/tables/{tid}.json", "w"), ensure_ascii=False, indent=1)
             catalog.append(dict(id=tid, wtl=rec["wtl"], heading=c["heading"], language=c["lang"], family=rec["language"]["family"],
@@ -410,17 +456,7 @@ def main():
         idv = ident.get(c["ident"]) if c.get("ident") else None
         if not idv and tid in ident_extra:
             idv = dict(ident=ident_extra[tid], excluded=[])
-        idn = None
-        if idv:
-            i_ = idv["ident"]
-            idn = dict(status=i_["status"], path=[h[0].replace(" [single witness]", "") for h in i_["hierarchy"]],
-                       support=[h[1] for h in i_["hierarchy"]], concepts=i_["n_concepts"],
-                       excluded=idv.get("excluded", []),
-                       leading=i_.get("leading"),
-                       candidates=[dict(name=k["name"], db=k["source"], family=(k["path"] or [""])[0],
-                                        path=k["path"][:4], z=k["z"], n=k["n"]) for k in i_["candidates"][:8]],
-                       evidence=[dict(concept=e_["concept"].lower(), form=e_["form"], ref=e_["ref"], d=e_["dist"])
-                                 for e_ in (i_["candidates"][0].get("evidence") or [])[:12]] if i_["candidates"] else [])
+        idn = make_idn(idv)
         fam = glottolog.path_names(c["glotto"]) if c.get("glotto") else []
         m = md.get(c["tcp"], {})
         notes_n = sum(1 for e in entries if e.get("note"))

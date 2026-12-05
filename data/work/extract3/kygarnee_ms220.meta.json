@@ -1,0 +1,52 @@
+{
+ "ia": "ms220log212",
+ "leaves": [
+  68,
+  69,
+  70,
+  71,
+  72
+ ],
+ "holder": "Nantucket Historical Association",
+ "shelfmark": "MS220 Log 212",
+ "title": "MS220 Log 212, Logs of the brig Rob Roy, the ship Mentor, and the brig Lascar",
+ "title_as_written": "Journal of a Voyage Round the World in the Year 1821. 1822. 1823 & 1824 in the [...] N W Coast of America [...] Rob Roy [...] Daniel Cross Commander (leaf 2); later cover label: Journal of a Voyage Round the World in the Brig \"Rob Roy\" in the years 1821-1822 1823-1824 by The Author. Brig \"Rob Roy\" sailed Aug 16th 1821 Atlantic Ocean from Boston to the N. W. Coast of America. Last entry Nov 3. 1824. Daniel Cross, Master.",
+ "author": "William Bryant (keeper according to the Nantucket Historical Association catalogue record; the title page carries the signature 'Wm Bryant 1821' among other names and pen trials; the vocabulary itself is unsigned)",
+ "ship": "Brig Rob Roy of Boston, Daniel Cross master, owners Bryant and Sturgis",
+ "dates": "Rob Roy log 16 August 1821 – 6 March 1823 and 24 July 1823 – 3 November 1824 (catalogue record); journal entries on leaf 66, just before the vocabulary, are dated at Kigarnee 26 February – 5 March 1822",
+ "place": "North-west coast of America: Kigarnee (Kaigani), with columns for Skidegate and Cumshewa, Chatham Strait, Stikine, Tongass and Henegar, and Newettee",
+ "heading_as_printed": "Kygarnee Language",
+ "column_headings_by_leaf": {
+  "68": [
+   "Kygarnee Language"
+  ],
+  "69": [
+   "Kigarnee Language as it is spoken in conversation with Americans",
+   "Tumgarse & Chatham Straits &c",
+   "My own as near as I can recollect",
+   "Newettee"
+  ],
+  "70": [
+   "Kigarnee Skitegates, Cum she wars &c",
+   "Chatham Straits Stickeens, Henegar &c",
+   "",
+   "Newettee"
+  ],
+  "71": [
+   "Kigarnee &c",
+   "Tumgarse &c",
+   "Boston Couson",
+   "Newettee"
+  ],
+  "72": [
+   "Kigarnee Comshewars Skitegates & Casarn",
+   "Chatham Straits",
+   "",
+   ""
+  ]
+ },
+ "heard": "1822–24",
+ "collector": "William Bryant (as catalogued)",
+ "about": "Manuscript word lists written into the journal of the Boston brig Rob Roy on the north-west coast of America, giving the Kigarnee trade language \"as it is spoken in conversation with Americans\" with equivalents headed Tumgarse and Chatham Straits, Stickeens and Henegar, and Newettee, and the keeper's English (\"My own as near as I can recollect\").",
+ "notes": "form_language_label_as_printed uses the leaf 70 headings for all table leaves; the headings vary from leaf to leaf (see column_headings_by_leaf). One form on leaf 69 is labelled Nass in the manuscript. Leaf 72 also carries an unrelated crew list in the right margin. Leaf 67 has notes on the Kigarnee, Cocklane and Nass tribes; leaf 73 has a note on the Rob Roy's cargo; leaf 74 has bearings at Henegar."
+}

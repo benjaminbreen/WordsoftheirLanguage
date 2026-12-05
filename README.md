@@ -9,7 +9,7 @@ The title comes from Stephen Burrough's 1557 account of the Kola coast, printed 
 
 ## What is here now
 
-89 tables in 86 languages (12,699 entries), dated 1580–1900.
+92 tables in 89 languages (13,134 entries), dated 1580–1900.
 
 | ID | Language | Source | Date |
 |---|---|---|---|
@@ -50,6 +50,9 @@ The title comes from Stephen Burrough's 1557 account of the Kola coast, printed 
 | WTL-0038 | Swahili | Samuel K. Masury, *A Vocabulary of the Soahili Language* | 1846 |
 | WTL-0059a | Tasawaq (Emghedesíe) | Heinrich Barth (ed. A. Petermann), *Progress of the African Mission to Central Africa* | 1851 |
 | WTL-0059b | Buduma | Heinrich Barth (ed. A. Petermann), *Progress of the African Mission to Central Africa* | 1851 |
+| WTL-0060a | Haida (Kaigani trade language) | Journal of the brig Rob Roy, Nantucket Historical Association MS220 Log 212 (manuscript) | 1822–24 |
+| WTL-0060b | Tlingit | Journal of the brig Rob Roy (manuscript) | 1822–24 |
+| WTL-0060c | “Newettee” (north end of Vancouver Island) | Journal of the brig Rob Roy (manuscript) | 1822–24 |
 | WTL-0056a | Ditidaht (Nitinaht) | W. Colquhoun Grant, *Description of Vancouver Island* | 1857 |
 | WTL-0056b | Klallam | W. Colquhoun Grant, *Description of Vancouver Island* | 1857 |
 | WTL-0035a | Kafir (Nuristani) | Ernest Trumpp, *On the Language of the So-called Kafirs of the Indian Caucasus* | 1862 |

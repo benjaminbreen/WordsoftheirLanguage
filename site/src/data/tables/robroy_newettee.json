@@ -1,0 +1,862 @@
+{
+ "schema": 1,
+ "id": "robroy_newettee",
+ "wtl": "WTL-0060c",
+ "heading": "Newettee",
+ "headings": [],
+ "language": {
+  "name": "“Newettee”",
+  "glottocode": "",
+  "family": null,
+  "path": [],
+  "labels": [
+   "Newettee"
+  ]
+ },
+ "region": "North America",
+ "book": {
+  "short": "Journal of a Voyage Round the World in the Brig Rob Roy",
+  "title": "Journal of a Voyage Round the World in the Year 1821. 1822. 1823 & 1824, brig Rob Roy, Daniel Cross commander",
+  "author": "kept on the brig Rob Roy of Boston (catalogued as William Bryant)",
+  "printed": 1824,
+  "imprint": "Manuscript, north-west coast of America, 1821–24",
+  "tcp": "",
+  "cover": "robroy",
+  "kind": "manuscript"
+ },
+ "provenance": {
+  "collector": "the keeper of the journal",
+  "place": "Nahwitti, north end of Vancouver Island",
+  "heard": "1822–24"
+ },
+ "scan": {
+  "ia": "",
+  "url": "https://archive.org/details/ms220log212",
+  "holder": "Nantucket Historical Association",
+  "note": "MS220 Log 212, leaves 68–72",
+  "source": "Internet Archive",
+  "rights": "Nantucket Historical Association; image via Internet Archive"
+ },
+ "transcription": "Transcribed from the manuscript; spellings kept as written",
+ "about": "The fourth column of the comparative table in the journal of the brig Rob Roy, headed ‘Newettee’. The note on Capt. William Bryant's journal in Archaeologia Americana 2 (1836) reports a language at the north-west end of Vancouver Island ‘which he terms Newettee or Nooitty, and of which he has preserved a specimen’.",
+ "pages": [
+  {
+   "leaf": 0,
+   "w": 1800,
+   "h": 2481,
+   "sm": "/scans/robroy/0068-900.webp",
+   "lg": "/scans/robroy/0068-1800.webp",
+   "href": "https://archive.org/details/ms220log212/page/n68",
+   "label": "scan 68"
+  },
+  {
+   "leaf": 1,
+   "w": 1800,
+   "h": 2532,
+   "sm": "/scans/robroy/0069-900.webp",
+   "lg": "/scans/robroy/0069-1800.webp",
+   "href": "https://archive.org/details/ms220log212/page/n69",
+   "label": "scan 69"
+  },
+  {
+   "leaf": 2,
+   "w": 1800,
+   "h": 2424,
+   "sm": "/scans/robroy/0070-900.webp",
+   "lg": "/scans/robroy/0070-1800.webp",
+   "href": "https://archive.org/details/ms220log212/page/n70",
+   "label": "scan 70"
+  },
+  {
+   "leaf": 3,
+   "w": 1800,
+   "h": 2495,
+   "sm": "/scans/robroy/0071-900.webp",
+   "lg": "/scans/robroy/0071-1800.webp",
+   "href": "https://archive.org/details/ms220log212/page/n71",
+   "label": "scan 71"
+  },
+  {
+   "leaf": 4,
+   "w": 1800,
+   "h": 2466,
+   "sm": "/scans/robroy/0072-900.webp",
+   "lg": "/scans/robroy/0072-1800.webp",
+   "href": "https://archive.org/details/ms220log212/page/n72",
+   "label": "scan 72"
+  }
+ ],
+ "entries": [
+  {
+   "n": 1,
+   "form": "She, char . nee",
+   "gloss": "Speak or talk",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 2,
+   "form": "Kin sey",
+   "gloss": "how many or how much",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 3,
+   "form": "Chu M. koo",
+   "gloss": "Come here",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 4,
+   "form": "Chat-a-war",
+   "gloss": "go",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 5,
+   "form": "Nim Skum",
+   "gloss": "One",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 6,
+   "form": "Atlee",
+   "gloss": "2",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 7,
+   "form": "You ter",
+   "gloss": "3",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 8,
+   "form": "Moos, cum",
+   "gloss": "4",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 9,
+   "form": "Se, garte, cum",
+   "gloss": "5",
+   "section": "",
+   "p": 1,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "first letter S / L",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 10,
+   "form": "Kittescum",
+   "gloss": "6",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 11,
+   "form": "Atler pooscum",
+   "gloss": "7",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 12,
+   "form": "Mutt, co, nascum",
+   "gloss": "8",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 13,
+   "form": "Nar nimscum",
+   "gloss": "9",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 14,
+   "form": "Hi,u",
+   "gloss": "10",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 15,
+   "form": "Mar cook",
+   "gloss": "Trade",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 16,
+   "form": "Use nick",
+   "gloss": "Quick quick",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 17,
+   "form": "Mar mot tel",
+   "gloss": "Vessel",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 18,
+   "form": "Quot luck",
+   "gloss": "Prime Sea Otter",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 19,
+   "form": "Hoom too mer",
+   "gloss": "Ld otter",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 20,
+   "form": "Watchee",
+   "gloss": "Beaver",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 21,
+   "form": "Cushmer or Clush a mer",
+   "gloss": "Woman",
+   "section": "",
+   "p": 1,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "'or' uncertain",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 22,
+   "form": "Tinker de Tie",
+   "gloss": "Child",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 23,
+   "form": "Cumetax",
+   "gloss": "Understand",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 24,
+   "form": "Seer",
+   "gloss": "1st Person",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 25,
+   "form": "Sire",
+   "gloss": "2d \"",
+   "section": "",
+   "p": 1,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "preceded by struck 'Seer'",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 26,
+   "form": "Ti,ee",
+   "gloss": "Chief",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 27,
+   "form": "Supy you Supi You",
+   "gloss": "Axe",
+   "section": "",
+   "p": 1,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "a struck 'Supi' before, and a struck word between 'Supy' and 'you'; two attempts at the same word",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 28,
+   "form": "poo",
+   "gloss": "Musket",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 29,
+   "form": "Paul-al,ly",
+   "gloss": "Powder",
+   "section": "",
+   "p": 1,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "letters after al uncertain",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 30,
+   "form": "Han, ac, claw, so you",
+   "gloss": "Iron Pott",
+   "section": "",
+   "p": 1,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "'so' may be struck",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 31,
+   "form": "Win e pee",
+   "gloss": "by & by",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 32,
+   "form": "Awasher",
+   "gloss": "What",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 33,
+   "form": "A washer am i ty seer",
+   "gloss": "What is your name",
+   "section": "",
+   "p": 1,
+   "trans": ""
+  },
+  {
+   "n": 34,
+   "form": "Le Whuler",
+   "gloss": "All gone",
+   "section": "",
+   "p": 1,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "'Le' written in the margin of the English column",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 35,
+   "form": "Mars",
+   "gloss": "Shore or land",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 36,
+   "form": "O",
+   "gloss": "yes",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 37,
+   "form": "Week",
+   "gloss": "no",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 38,
+   "form": "Clush",
+   "gloss": "good",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 39,
+   "form": "Iyah,",
+   "gloss": "plenty",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "first letter I / S",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 40,
+   "form": "Pote Shittle",
+   "gloss": "give or Present",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 41,
+   "form": "Pishack",
+   "gloss": "Dirty or Bad",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss: a struck 'do' between Dirty and or",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 42,
+   "form": "Warp",
+   "gloss": "Water",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 43,
+   "form": "Mar.mook",
+   "gloss": "Work",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 44,
+   "form": "Pishack",
+   "gloss": "not good",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 45,
+   "form": "Cluck a mish",
+   "gloss": "Oil",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 46,
+   "form": "Cock a guah",
+   "gloss": "all the same",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "last word uncertain",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 47,
+   "form": "Clush",
+   "gloss": "very nice",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 48,
+   "form": "do",
+   "gloss": "Good",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "ditto: same as the line above (Clush)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 49,
+   "form": "Co, cook, sum",
+   "gloss": "Bread",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "preceded by a struck 'Coo'",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 50,
+   "form": "Watch.er",
+   "gloss": "Dog",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 51,
+   "form": "yer yawl er",
+   "gloss": "Wind",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "preceded by a struck 'Yaul'",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 52,
+   "form": "Cock shittle",
+   "gloss": "Dead",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 53,
+   "form": "Le Weeler",
+   "gloss": "the Whole – all",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "second word uncertain; cf. 'Le Whuler' All gone on leaf 69",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 54,
+   "form": "Ike, nar ch.es",
+   "gloss": "Small",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "first letter uncertain (I / T / S)",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 55,
+   "form": "Ee Qualms",
+   "gloss": "Red coller or Vermillion",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "first word uncertain",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 56,
+   "form": "Poo, ler, ker, las, cum",
+   "gloss": "Blankets or Cloth",
+   "section": "",
+   "p": 2,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "gloss: 'pr of Duffil' struck after Blankets",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 57,
+   "form": "War cash",
+   "gloss": "friendship or how do you do",
+   "section": "",
+   "p": 2,
+   "trans": ""
+  },
+  {
+   "n": 58,
+   "form": "Ke ni you",
+   "gloss": "Needle",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 59,
+   "form": "Si, ah",
+   "gloss": "distant or far off",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 60,
+   "form": "Mars",
+   "gloss": "Land or country",
+   "section": "",
+   "p": 3,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "preceded by struck words ('some time ago') running over from the English column",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 61,
+   "form": "Worner",
+   "gloss": "Change",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 62,
+   "form": "tice poo",
+   "gloss": "Cannon",
+   "section": "",
+   "p": 3,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "preceded by a struck 'po'",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 63,
+   "form": "Why, ee, chey",
+   "gloss": "Night",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 64,
+   "form": "Nan.a, nich",
+   "gloss": "See",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 65,
+   "form": "Muck a muck",
+   "gloss": "Eat",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 66,
+   "form": "watcha",
+   "gloss": "Deer",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 67,
+   "form": "Chim, er",
+   "gloss": "Fish Hook",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 68,
+   "form": "Nor, carty",
+   "gloss": "Stingey",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 69,
+   "form": "tin um",
+   "gloss": "Rope",
+   "section": "",
+   "p": 3,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "uncertain",
+    "compare": null,
+    "checked": false
+   }
+  },
+  {
+   "n": 70,
+   "form": "Hi titte",
+   "gloss": "You lie",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 71,
+   "form": "Mish, chim, ish",
+   "gloss": "Slave",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 72,
+   "form": "Nim skum Why ee, che",
+   "gloss": "tomorrow",
+   "section": "",
+   "p": 3,
+   "trans": ""
+  },
+  {
+   "n": 73,
+   "form": "Poo, ler, ker, las, cum",
+   "gloss": "Blanket",
+   "section": "",
+   "p": 4,
+   "trans": ""
+  },
+  {
+   "n": 74,
+   "form": "Coo, ler, ka, las, cum",
+   "gloss": "Duffil",
+   "section": "",
+   "p": 4,
+   "trans": ""
+  },
+  {
+   "n": 75,
+   "form": "Pox, a, wall, er",
+   "gloss": "Steal",
+   "section": "",
+   "p": 4,
+   "trans": ""
+  },
+  {
+   "n": 76,
+   "form": "Woxes tattow",
+   "gloss": "Box or Bucket",
+   "section": "",
+   "p": 4,
+   "trans": ""
+  },
+  {
+   "n": 77,
+   "form": "coot um",
+   "gloss": "Bread",
+   "section": "",
+   "p": 4,
+   "trans": "",
+   "note": {
+    "kind": "compare",
+    "label": "Note",
+    "text": "preceded by a struck 'Coo'; coot / cook uncertain",
+    "compare": null,
+    "checked": false
+   }
+  }
+ ],
+ "identification": null,
+ "stats": {
+  "entries": 77,
+  "notes": 21,
+  "located": 0
+ },
+ "partial": null,
+ "relation": null
+}
