@@ -43,6 +43,31 @@ The Rob Roy vocabulary
   Not established: whether Log 212 is the journal the 1836 committee held (the dates differ). Not seen:
   Malloy, Howay, Enrico's Haida dictionary, Lillard & Glavin.
 
-Open: recall on unflagged pages (a random sample of unflagged pages has not been read). Running the triage
-over the whole corpus needs an API key; at about 400 tokens per page the 426,000 pages come to roughly
-170 million input tokens.
+Recall (`src/logbook_round2.py recall`; `data/work/logbooks/recall/result.json`)
+- 300 pages drawn at random from the 2,232 pilot pages that no reader flagged, shown two to a sheet at
+  1,000 pixels and read by 5 agents.
+- No word lists and no running text in another language. 10 pages have a stray loanword or one glossed
+  word in English prose ("Kanaka" on six; "Chi,co a word which they use..." in the Rob Roy journal).
+- With 0 misses in 300, the share of unflagged pages holding a word list is below about 1% at 95%
+  confidence. The sample held no list written as prose, the kind of page the pilot's one miss was.
+
+Round 2: logbooks picked from catalogue descriptions (`src/logbook_round2.py flagged`; `data/work/logbooks/round2/`)
+- 16 logbooks, 2,829 pages on 236 sheets, read by 6 agents: 9 whose descriptions mention language
+  material and 7 whose descriptions mention dealings with Inuit, Maori or Marquesan speakers.
+- 16 flags (3 A, 13 B). Flagged pages read at full size:
+  - journalofcanonic00cano (bark Canonicus, gold-rush voyage 1849), leaf 33: "Kanacker Words", 11 Hawaiian
+    words and phrases as sailors used them (Mitti - very good; Pow pow - all gone; Pickininne - a baby;
+    Ourie - no), beside about 24 "Spanish Words".
+  - NBW-1476 (diary, 1862-67): a learner's Spanish verb lists and exercises.
+  - ms10ab549: the catalogue's "list of vocabulary" is hard English words copied as spelling practice.
+  - KWM-742: "Collection of Vulgarisms & Yankeeisms", English.
+  - The rest are meal tables, an enigma, a key to a whale diagram and tallies.
+- The Portuguese vocabulary sheet that the catalogue places inside the front cover of the Dunbarton log
+  was not flagged and is not on the first leaves of the scan.
+- The 7 logbooks chosen for contact with other peoples produced no word lists.
+
+Over both rounds: 5,085 logbook pages from 28 logbooks; word lists in 2 (Rob Roy, Canonicus), both of them
+logbooks whose catalogue descriptions mention language material.
+
+Open: running the triage over the whole corpus needs an API key; at about 400 tokens per page the 426,000
+pages come to roughly 170 million input tokens.

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "KWM-123",
+  "pages": 168,
+  "kind": "language"
+ },
+ {
+  "id": "KWM-243",
+  "pages": 178,
+  "kind": "language"
+ },
+ {
+  "id": "KWM-742",
+  "pages": 206,
+  "kind": "language"
+ },
+ {
+  "id": "NBW-1476",
+  "pages": 148,
+  "kind": "language"
+ },
+ {
+  "id": "dunbartonbarkofn00dunb",
+  "pages": 283,
+  "kind": "language"
+ },
+ {
+  "id": "maryesimmonsscho00mary_3",
+  "pages": 160,
+  "kind": "language"
+ },
+ {
+  "id": "journalofcanonic00cano",
+  "pages": 44,
+  "kind": "language"
+ },
+ {
+  "id": "ms10ab549",
+  "pages": 379,
+  "kind": "language"
+ },
+ {
+  "id": "sarahwhuntschoon00sara",
+  "pages": 102,
+  "kind": "language"
+ },
+ {
+  "id": "KWM-1000",
+  "pages": 288,
+  "kind": "contact"
+ },
+ {
+  "id": "KWM-366",
+  "pages": 204,
+  "kind": "contact"
+ },
+ {
+  "id": "KWM-496",
+  "pages": 178,
+  "kind": "contact"
+ },
+ {
+  "id": "KWM-720",
+  "pages": 112,
+  "kind": "contact"
+ },
+ {
+  "id": "KWM-743",
+  "pages": 104,
+  "kind": "contact"
+ },
+ {
+  "id": "KWM-549",
+  "pages": 136,
+  "kind": "contact"
+ },
+ {
+  "id": "NBW-1298",
+  "pages": 139,
+  "kind": "contact"
+ }
+]

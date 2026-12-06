@@ -1,0 +1,130 @@
+[
+ {
+  "sheet": 39,
+  "cell": 2,
+  "grade": "B",
+  "why": "headed Collection of Vulgarisms & Yankeeisms; paired \"X for Y\" items, English dialect not a foreign language",
+  "id": "KWM-742",
+  "leaf": 123
+ },
+ {
+  "sheet": 46,
+  "cell": 3,
+  "grade": "A",
+  "why": "flyleaf: paired column of words, foreign verb = 'to ...' (Spanish/Portuguese-looking)",
+  "id": "NBW-1476",
+  "leaf": 2
+ },
+ {
+  "sheet": 53,
+  "cell": 12,
+  "grade": "B",
+  "why": "page of short non-English (Spanish) phrases, one per line, no visible translations",
+  "id": "NBW-1476",
+  "leaf": 95
+ },
+ {
+  "sheet": 55,
+  "cell": 9,
+  "grade": "B",
+  "why": "short non-English-looking lines at foot of diary page",
+  "id": "NBW-1476",
+  "leaf": 116
+ },
+ {
+  "sheet": 55,
+  "cell": 12,
+  "grade": "B",
+  "why": "block of Spanish phrases under a heading in diary page",
+  "id": "NBW-1476",
+  "leaf": 119
+ },
+ {
+  "sheet": 56,
+  "cell": 11,
+  "grade": "B",
+  "why": "Spanish exercise incl. run of day names; prose layout",
+  "id": "NBW-1476",
+  "leaf": 130
+ },
+ {
+  "sheet": 58,
+  "cell": 2,
+  "grade": "B",
+  "why": "endpaper scribbles with a few word = 'to ...' pairs among names",
+  "id": "NBW-1476",
+  "leaf": 145
+ },
+ {
+  "sheet": 58,
+  "cell": 3,
+  "grade": "A",
+  "why": "endpaper: short paired list, foreign verb = 'to ...', plus sums",
+  "id": "NBW-1476",
+  "leaf": 146
+ },
+ {
+  "sheet": 98,
+  "cell": 1,
+  "grade": "A",
+  "why": "headed 'Kanacker Words' and 'Spanish Words'; paired word = gloss columns (below crew list)",
+  "id": "journalofcanonic00cano",
+  "leaf": 33
+ },
+ {
+  "sheet": 99,
+  "cell": 4,
+  "grade": "B",
+  "why": "list of words with short definitions (looks like English glossary) above dated farm notes",
+  "id": "ms10ab549",
+  "leaf": 4
+ },
+ {
+  "sheet": 99,
+  "cell": 3,
+  "grade": "B",
+  "why": "few isolated words listed at top of page above dated notes",
+  "id": "ms10ab549",
+  "leaf": 3
+ },
+ {
+  "sheet": 166,
+  "cell": 7,
+  "grade": "B",
+  "why": "rotated ruled table by weekday, headed Breakfast/Dinner/Supper; likely English bill of fare",
+  "id": "KWM-366",
+  "leaf": 42
+ },
+ {
+  "sheet": 167,
+  "cell": 5,
+  "grade": "B",
+  "why": "list of number strings each paired with a short phrase, plus line of symbols; likely English numerical enigma/cipher",
+  "id": "KWM-366",
+  "leaf": 52
+ },
+ {
+  "sheet": 174,
+  "cell": 3,
+  "grade": "B",
+  "why": "numbered list No.1-13 of short items; heading reads as explanation of whale diagram, likely English",
+  "id": "KWM-366",
+  "leaf": 134
+ },
+ {
+  "sheet": 221,
+  "cell": 6,
+  "grade": "B",
+  "why": "multi-column list of short items with tallies on damaged end leaf; probably a tally or account, not clearly a log table",
+  "id": "KWM-549",
+  "leaf": 103
+ },
+ {
+  "sheet": 221,
+  "cell": 4,
+  "grade": "B",
+  "why": "top block of short columned entries above log prose; looks numeric (barrels), low likelihood",
+  "id": "KWM-549",
+  "leaf": 101
+ }
+]
